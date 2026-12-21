@@ -1,0 +1,8 @@
+{
+  "name": "ic-sqrt-min2",
+  "min_match": 2,
+  "hit_ks": [1, 3, 5],
+  "record_top_n": 10,
+  "exclusion_min_shared_symptoms": 1,
+  "exclusion_max_cases_per_disease": 3
+}

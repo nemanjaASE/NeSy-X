@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.0",
+  "dataset_version": "disease-symptom-profiles-v1",
+  "created_at": "2026-09-29T09:31:14.211187+00:00",
+  "status": "frozen_snapshot",
+  "files": {
+    "disease-profiles.json": "97901f6861b99869bd0392dd6fde1e8997f6ad496d8a15ca64bbae5f769f759a"
+  },
+  "statistics": {
+    "diseases_with_symptoms": 864,
+    "symptom_nodes": 1019,
+    "weighted_symptoms": 305,
+    "has_symptom_edges": 2259,
+    "graph_disease_count": 14460,
+    "identical_profile_groups": 69,
+    "diseases_in_identical_profile_groups": 471,
+    "profile_size_distribution": {
+      "1": 440,
+      "2": 116,
+      "3": 78,
+      "4": 69,
+      "5": 61,
+      "6": 32,
+      "7": 29,
+      "8": 12,
+      "9": 6,
+      "10": 12,
+      "11": 5,
+      "12": 2,
+      "13": 1,
+      "15": 1
+    }
+  },
+  "pipeline_query_sha256": "3dfa25b4396ad9e2072a226c7cf37711a4de6796d7f8b1863ca5c7244301aeb5",
+  "parity": {
+    "cases": 7535,
+    "mismatched_cases": 0,
+    "examples": [],
+    "compared_fields": [
+      "disease set",
+      "passed_filter",
+      "match_count",
+      "matched_symptoms",
+      "blocking_symptoms",
+      "normalized_score"
+    ],
+    "score_tolerance": 1e-09,
+    "min_match": 2
+  }
+}
