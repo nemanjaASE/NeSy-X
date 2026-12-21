@@ -3,6 +3,7 @@ exclude: |
     notebooks/pipeline/execution/tests/.*|
     notebooks/pipeline/execution/results/.*|
     notebooks/benchmarks/[^/]+/(datasets|results|comparisons)/.*|
+    notebooks/shared/inference/queries/.*|
     notebooks/demos/results/.*|
     data/.*|
     backend/uv\.lock|

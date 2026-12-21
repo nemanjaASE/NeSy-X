@@ -1,0 +1,1956 @@
+{
+  "schema_version": "disease-inference-result-v1",
+  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
+  "created_at": "2026-12-21T17:14:51.025434+00:00",
+  "mapping": {
+    "matched_symptoms": "pipeline/execution/results/semantic-mapping/matched_symptoms.json",
+    "mapping_sha256": "c436e327672f11627041d4a4c78413e5aea20d84bb6dba798fbc6611ea0e1c6f",
+    "trace_verified": true
+  },
+  "inference": {
+    "query_file": "shared/inference/queries/disease-inference.cyp",
+    "query_sha256": "3dfa25b4396ad9e2072a226c7cf37711a4de6796d7f8b1863ca5c7244301aeb5",
+    "has_symptom": "http://purl.obolibrary.org/obo/RO_0002452",
+    "min_match": 2,
+    "tie_tolerance": 1e-09
+  },
+  "inputs": {
+    "present_symptoms": [
+      "abdominal pain",
+      "rash",
+      "fever",
+      "bloodshot eye",
+      "chills",
+      "shock"
+    ],
+    "absent_symptoms": [
+      "backache"
+    ]
+  },
+  "knowledge": {
+    "symptom_disease_counts": {
+      "http://purl.obolibrary.org/obo/SYMP_0000006": 11,
+      "http://purl.obolibrary.org/obo/SYMP_0000446": 19,
+      "http://purl.obolibrary.org/obo/SYMP_0000450": 11,
+      "http://purl.obolibrary.org/obo/SYMP_0000457": 42,
+      "http://purl.obolibrary.org/obo/SYMP_0000487": 31,
+      "http://purl.obolibrary.org/obo/SYMP_0000613": 153,
+      "http://purl.obolibrary.org/obo/SYMP_0019174": 37
+    },
+    "symptom_weights": {
+      "abdominal cramp": 7.181246222914385,
+      "backache": 7.094234845924755,
+      "confusion": 6.74592815165654,
+      "joint pain": 6.0527809710965945,
+      "muscle cramp": 8.88599431515281,
+      "pain": 6.246936985537552,
+      "abdominal discomfort": 7.787382026484701,
+      "diffuse rash": null,
+      "eye discharge": null,
+      "inflamed eyes": null,
+      "stupor": 7.969703583278656,
+      "bloodshot eye": 6.583409222158765,
+      "shock": 7.094234845924755,
+      "abdominal pain": 5.817941380019193,
+      "abdominal symptom": null,
+      "abdominal tenderness": 8.480529207044645,
+      "rash": 6.113405592913029,
+      "palpitation": 8.480529207044645,
+      "fever": 4.542188893299127,
+      "papular rash": 8.88599431515281,
+      "ankle rash": null,
+      "purpuric rash": null,
+      "shakes": null,
+      "neck pain": 8.88599431515281,
+      "icteric eyes": null,
+      "prolonged fever": null,
+      "mild fever": null,
+      "high fever": 7.181246222914385,
+      "very high fever": null,
+      "anaphylactic shock": 8.88599431515281,
+      "muscle pain": 6.634702516546315,
+      "eye symptom": null,
+      "chills": 5.9415553359863695
+    }
+  },
+  "counts": {
+    "included": 60,
+    "excluded": 4,
+    "top_tie_size": 1
+  },
+  "included": [
+    {
+      "disease": "septicemic plague",
+      "uri": "http://purl.obolibrary.org/obo/DOID_3481",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever",
+        "shock",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "prostration",
+        "hemorrhage into skin"
+      ],
+      "match_count": 4,
+      "total_symptom_count": 6,
+      "total_score": 23.395920455229444,
+      "normalized_score": 9.551344529675944,
+      "disease_coverage": 66.7,
+      "input_coverage": 66.7,
+      "rank_best": 1,
+      "rank_worst": 1,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "ornithosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_11262",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 4,
+      "total_score": 16.597149822198524,
+      "normalized_score": 8.298574911099262,
+      "disease_coverage": 75.0,
+      "input_coverage": 50.0,
+      "rank_best": 2,
+      "rank_worst": 3,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_13238"
+      ]
+    },
+    {
+      "disease": "Haverhill fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_13238",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "joint pain"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 4,
+      "total_score": 16.597149822198524,
+      "normalized_score": 8.298574911099262,
+      "disease_coverage": 75.0,
+      "input_coverage": 50.0,
+      "rank_best": 2,
+      "rank_worst": 3,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_11262"
+      ]
+    },
+    {
+      "disease": "schistosomiasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_1395",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "abdominal pain",
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "hepatomegaly",
+        "nausea",
+        "malaise",
+        "hematuria",
+        "splenomegaly"
+      ],
+      "match_count": 4,
+      "total_symptom_count": 10,
+      "total_score": 22.415091202217717,
+      "normalized_score": 7.088274215940986,
+      "disease_coverage": 40.0,
+      "input_coverage": 66.7,
+      "rank_best": 4,
+      "rank_worst": 4,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "toxic shock syndrome",
+      "uri": "http://purl.obolibrary.org/obo/DOID_14115",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever",
+        "shock"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "headache",
+        "vomiting",
+        "hypotension",
+        "skin desquamation"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 8,
+      "total_score": 17.749829332136912,
+      "normalized_score": 6.275512342828948,
+      "disease_coverage": 37.5,
+      "input_coverage": 50.0,
+      "rank_best": 5,
+      "rank_worst": 5,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "endemic typhus",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050481",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "cough",
+        "vomiting",
+        "nausea"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 7,
+      "total_score": 16.597149822198524,
+      "normalized_score": 6.273132986002454,
+      "disease_coverage": 42.9,
+      "input_coverage": 50.0,
+      "rank_best": 6,
+      "rank_worst": 6,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "hantavirus pulmonary syndrome",
+      "uri": "http://purl.obolibrary.org/obo/DOID_14472",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "shock",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "cough",
+        "vomiting",
+        "muscle pain",
+        "pulmonary edema"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 8,
+      "total_score": 17.57797907521025,
+      "normalized_score": 6.214754101818203,
+      "disease_coverage": 37.5,
+      "input_coverage": 50.0,
+      "rank_best": 7,
+      "rank_worst": 7,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Barmah Forest virus disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050517",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 3,
+      "total_score": 10.655594486212156,
+      "normalized_score": 6.152010344990081,
+      "disease_coverage": 66.7,
+      "input_coverage": 33.3,
+      "rank_best": 8,
+      "rank_worst": 10,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050518",
+        "http://purl.obolibrary.org/obo/DOID_3298"
+      ]
+    },
+    {
+      "disease": "Ross River fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050518",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 3,
+      "total_score": 10.655594486212156,
+      "normalized_score": 6.152010344990081,
+      "disease_coverage": 66.7,
+      "input_coverage": 33.3,
+      "rank_best": 8,
+      "rank_worst": 10,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050517",
+        "http://purl.obolibrary.org/obo/DOID_3298"
+      ]
+    },
+    {
+      "disease": "vaccinia",
+      "uri": "http://purl.obolibrary.org/obo/DOID_3298",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "body ache"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 3,
+      "total_score": 10.655594486212156,
+      "normalized_score": 6.152010344990081,
+      "disease_coverage": 66.7,
+      "input_coverage": 33.3,
+      "rank_best": 8,
+      "rank_worst": 10,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050517",
+        "http://purl.obolibrary.org/obo/DOID_0050518"
+      ]
+    },
+    {
+      "disease": "rickettsialpox",
+      "uri": "http://purl.obolibrary.org/obo/DOID_11103",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 3,
+      "total_score": 10.483744229285495,
+      "normalized_score": 6.052792552893167,
+      "disease_coverage": 66.7,
+      "input_coverage": 33.3,
+      "rank_best": 11,
+      "rank_worst": 12,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_10457"
+      ]
+    },
+    {
+      "disease": "Legionnaires' disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_10457",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "cough"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 3,
+      "total_score": 10.483744229285495,
+      "normalized_score": 6.052792552893167,
+      "disease_coverage": 66.7,
+      "input_coverage": 33.3,
+      "rank_best": 11,
+      "rank_worst": 12,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_11103"
+      ]
+    },
+    {
+      "disease": "sodoku disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_12096",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "relapsing fever"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 12.054960928899398,
+      "normalized_score": 6.027480464449699,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 13,
+      "rank_worst": 13,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Rickettsia parkeri spotted fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050051",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "eschar"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.655594486212156,
+      "normalized_score": 5.327797243106078,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 14,
+      "rank_worst": 19,
+      "tie_size": 6,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050026",
+        "http://purl.obolibrary.org/obo/DOID_0060478",
+        "http://purl.obolibrary.org/obo/DOID_0050025",
+        "http://purl.obolibrary.org/obo/DOID_0050516",
+        "http://purl.obolibrary.org/obo/DOID_10881"
+      ]
+    },
+    {
+      "disease": "human monocytic ehrlichiosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050026",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "fatigue"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.655594486212156,
+      "normalized_score": 5.327797243106078,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 14,
+      "rank_worst": 19,
+      "tie_size": 6,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050051",
+        "http://purl.obolibrary.org/obo/DOID_0060478",
+        "http://purl.obolibrary.org/obo/DOID_0050025",
+        "http://purl.obolibrary.org/obo/DOID_0050516",
+        "http://purl.obolibrary.org/obo/DOID_10881"
+      ]
+    },
+    {
+      "disease": "Zika fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0060478",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "joint pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.655594486212156,
+      "normalized_score": 5.327797243106078,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 14,
+      "rank_worst": 19,
+      "tie_size": 6,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050051",
+        "http://purl.obolibrary.org/obo/DOID_0050026",
+        "http://purl.obolibrary.org/obo/DOID_0050025",
+        "http://purl.obolibrary.org/obo/DOID_0050516",
+        "http://purl.obolibrary.org/obo/DOID_10881"
+      ]
+    },
+    {
+      "disease": "human granulocytic anaplasmosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050025",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "fatigue"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.655594486212156,
+      "normalized_score": 5.327797243106078,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 14,
+      "rank_worst": 19,
+      "tie_size": 6,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050051",
+        "http://purl.obolibrary.org/obo/DOID_0050026",
+        "http://purl.obolibrary.org/obo/DOID_0060478",
+        "http://purl.obolibrary.org/obo/DOID_0050516",
+        "http://purl.obolibrary.org/obo/DOID_10881"
+      ]
+    },
+    {
+      "disease": "O'nyong-nyong fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050516",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "lymphadenitis"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.655594486212156,
+      "normalized_score": 5.327797243106078,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 14,
+      "rank_worst": 19,
+      "tie_size": 6,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050051",
+        "http://purl.obolibrary.org/obo/DOID_0050026",
+        "http://purl.obolibrary.org/obo/DOID_0060478",
+        "http://purl.obolibrary.org/obo/DOID_0050025",
+        "http://purl.obolibrary.org/obo/DOID_10881"
+      ]
+    },
+    {
+      "disease": "hand, foot and mouth disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_10881",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "pharynx inflammation",
+        "malaise"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.655594486212156,
+      "normalized_score": 5.327797243106078,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 14,
+      "rank_worst": 19,
+      "tie_size": 6,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050051",
+        "http://purl.obolibrary.org/obo/DOID_0050026",
+        "http://purl.obolibrary.org/obo/DOID_0060478",
+        "http://purl.obolibrary.org/obo/DOID_0050025",
+        "http://purl.obolibrary.org/obo/DOID_0050516"
+      ]
+    },
+    {
+      "disease": "pneumonic plague",
+      "uri": "http://purl.obolibrary.org/obo/DOID_10398",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "cough",
+        "breathing problems"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.483744229285495,
+      "normalized_score": 5.241872114642748,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 20,
+      "rank_worst": 22,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050383",
+        "http://purl.obolibrary.org/obo/DOID_10773"
+      ]
+    },
+    {
+      "disease": "typhoidal tularemia",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050383",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "malaise",
+        "weight loss"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.483744229285495,
+      "normalized_score": 5.241872114642748,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 20,
+      "rank_worst": 22,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_10398",
+        "http://purl.obolibrary.org/obo/DOID_10773"
+      ]
+    },
+    {
+      "disease": "bubonic plague",
+      "uri": "http://purl.obolibrary.org/obo/DOID_10773",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "lymphadenitis",
+        "prostration"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.483744229285495,
+      "normalized_score": 5.241872114642748,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 20,
+      "rank_worst": 22,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_10398",
+        "http://purl.obolibrary.org/obo/DOID_0050383"
+      ]
+    },
+    {
+      "disease": "Ebola virus disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_4325",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever",
+        "bloodshot eye"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "headache",
+        "pharynx inflammation",
+        "joint pain",
+        "vomiting",
+        "bleeding",
+        "weakness",
+        "muscle weakness"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 11,
+      "total_score": 17.23900370837092,
+      "normalized_score": 5.197755187291969,
+      "disease_coverage": 27.3,
+      "input_coverage": 50.0,
+      "rank_best": 23,
+      "rank_worst": 23,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "campylobacteriosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_13622",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "abdominal cramp"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 10.360130273318319,
+      "normalized_score": 5.1800651366591595,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 24,
+      "rank_worst": 24,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Brazilian hemorrhagic fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050197",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "bloodshot eye"
+      ],
+      "missing_symptoms": [
+        "fatigue",
+        "bleeding",
+        "dizziness"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 11.12559811545789,
+      "normalized_score": 4.975518735301479,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 25,
+      "rank_worst": 25,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Marburg hemorrhagic fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_4327",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "headache",
+        "pharynx inflammation",
+        "maculopapular rash",
+        "vomiting",
+        "bleeding",
+        "nausea",
+        "chest pain"
+      ],
+      "match_count": 3,
+      "total_symptom_count": 11,
+      "total_score": 16.301685609304688,
+      "normalized_score": 4.915143146945436,
+      "disease_coverage": 27.3,
+      "input_coverage": 50.0,
+      "rank_best": 26,
+      "rank_worst": 26,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Ritter's disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_9063",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "necrosis",
+        "irritability",
+        "skin peeling"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.655594486212156,
+      "normalized_score": 4.7653267223684646,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 27,
+      "rank_worst": 27,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "glanders",
+      "uri": "http://purl.obolibrary.org/obo/DOID_13444",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "muscle tightness",
+        "chest pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.483744229285495,
+      "normalized_score": 4.688472951080701,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 28,
+      "rank_worst": 30,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_14239",
+        "http://purl.obolibrary.org/obo/DOID_9584"
+      ]
+    },
+    {
+      "disease": "gastrointestinal tularemia",
+      "uri": "http://purl.obolibrary.org/obo/DOID_14239",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "vomiting",
+        "malaise",
+        "lymphadenitis"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.483744229285495,
+      "normalized_score": 4.688472951080701,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 28,
+      "rank_worst": 30,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_13444",
+        "http://purl.obolibrary.org/obo/DOID_9584"
+      ]
+    },
+    {
+      "disease": "Venezuelan equine encephalitis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_9584",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "malaise",
+        "photophobia",
+        "severe headache"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.483744229285495,
+      "normalized_score": 4.688472951080701,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 28,
+      "rank_worst": 30,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_13444",
+        "http://purl.obolibrary.org/obo/DOID_14239"
+      ]
+    },
+    {
+      "disease": "echinostomiasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_1218",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "vomiting",
+        "nausea"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.360130273318319,
+      "normalized_score": 4.6331911093786475,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 31,
+      "rank_worst": 34,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_888",
+        "http://purl.obolibrary.org/obo/DOID_0050052",
+        "http://purl.obolibrary.org/obo/DOID_407"
+      ]
+    },
+    {
+      "disease": "fasciolopsiasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_888",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "ascites",
+        "anasarca"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.360130273318319,
+      "normalized_score": 4.6331911093786475,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 31,
+      "rank_worst": 34,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_1218",
+        "http://purl.obolibrary.org/obo/DOID_0050052",
+        "http://purl.obolibrary.org/obo/DOID_407"
+      ]
+    },
+    {
+      "disease": "Rocky Mountain spotted fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050052",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "maculopapular rash",
+        "papular rash"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.360130273318319,
+      "normalized_score": 4.6331911093786475,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 31,
+      "rank_worst": 34,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_1218",
+        "http://purl.obolibrary.org/obo/DOID_888",
+        "http://purl.obolibrary.org/obo/DOID_407"
+      ]
+    },
+    {
+      "disease": "hepatic tuberculosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_407",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "anorexia",
+        "jaundice",
+        "weight loss"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 5,
+      "total_score": 10.360130273318319,
+      "normalized_score": 4.6331911093786475,
+      "disease_coverage": 40.0,
+      "input_coverage": 33.3,
+      "rank_best": 31,
+      "rank_worst": 34,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_1218",
+        "http://purl.obolibrary.org/obo/DOID_888",
+        "http://purl.obolibrary.org/obo/DOID_0050052"
+      ]
+    },
+    {
+      "disease": "epidemic typhus",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050480",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "cough",
+        "high fever",
+        "photophobia",
+        "delirium",
+        "stupor"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 12.054960928899398,
+      "normalized_score": 4.556346954638285,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 35,
+      "rank_worst": 35,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Mycoplasma pneumoniae pneumonia",
+      "uri": "http://purl.obolibrary.org/obo/DOID_13276",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "pharynx inflammation",
+        "dry cough",
+        "chest pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 6,
+      "total_score": 10.483744229285495,
+      "normalized_score": 4.279970659266193,
+      "disease_coverage": 33.3,
+      "input_coverage": 33.3,
+      "rank_best": 36,
+      "rank_worst": 38,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_14457",
+        "http://purl.obolibrary.org/obo/DOID_2297"
+      ]
+    },
+    {
+      "disease": "Brucella abortus brucellosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_14457",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "joint pain",
+        "malaise",
+        "weight loss"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 6,
+      "total_score": 10.483744229285495,
+      "normalized_score": 4.279970659266193,
+      "disease_coverage": 33.3,
+      "input_coverage": 33.3,
+      "rank_best": 36,
+      "rank_worst": 38,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_13276",
+        "http://purl.obolibrary.org/obo/DOID_2297"
+      ]
+    },
+    {
+      "disease": "leptospirosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_2297",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "hepatomegaly",
+        "muscle pain",
+        "jaundice",
+        "left upper quadrant abdominal rigidity"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 6,
+      "total_score": 10.483744229285495,
+      "normalized_score": 4.279970659266193,
+      "disease_coverage": 33.3,
+      "input_coverage": 33.3,
+      "rank_best": 36,
+      "rank_worst": 38,
+      "tie_size": 3,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_13276",
+        "http://purl.obolibrary.org/obo/DOID_14457"
+      ]
+    },
+    {
+      "disease": "peritonitis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_8283",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "vomiting",
+        "nausea",
+        "abdominal tenderness",
+        "oliguria"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 6,
+      "total_score": 10.360130273318319,
+      "normalized_score": 4.229505473065118,
+      "disease_coverage": 33.3,
+      "input_coverage": 33.3,
+      "rank_best": 39,
+      "rank_worst": 39,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "dengue disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_12205",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "bleeding",
+        "muscle pain",
+        "severe headache",
+        "bone pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.655594486212156,
+      "normalized_score": 4.0274361545812045,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 40,
+      "rank_worst": 41,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_9790"
+      ]
+    },
+    {
+      "disease": "toxocariasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_9790",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "cough",
+        "anorexia",
+        "hepatosplenomegaly",
+        "weight loss",
+        "wheezing"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.655594486212156,
+      "normalized_score": 4.0274361545812045,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 40,
+      "rank_worst": 41,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_12205"
+      ]
+    },
+    {
+      "disease": "tonsillitis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_10456",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "inflammation",
+        "headache",
+        "pharynx inflammation",
+        "dysphagia",
+        "cough"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.962482862785419,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 42,
+      "rank_worst": 43,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050521"
+      ]
+    },
+    {
+      "disease": "Oropouche fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050521",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "joint pain",
+        "vomiting",
+        "anorexia",
+        "muscle pain"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.962482862785419,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 42,
+      "rank_worst": 43,
+      "tie_size": 2,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_10456"
+      ]
+    },
+    {
+      "disease": "intestinal schistosomiasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050597",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "cough",
+        "hepatosplenomegaly",
+        "hematochezia",
+        "rectorrhagia"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.9157611790616995,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 44,
+      "rank_worst": 48,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_10699",
+        "http://purl.obolibrary.org/obo/DOID_1733",
+        "http://purl.obolibrary.org/obo/DOID_0050204",
+        "http://purl.obolibrary.org/obo/DOID_404"
+      ]
+    },
+    {
+      "disease": "paragonimiasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_10699",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "cough",
+        "hepatosplenomegaly",
+        "hemoptysis",
+        "urticaria"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.9157611790616995,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 44,
+      "rank_worst": 48,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050597",
+        "http://purl.obolibrary.org/obo/DOID_1733",
+        "http://purl.obolibrary.org/obo/DOID_0050204",
+        "http://purl.obolibrary.org/obo/DOID_404"
+      ]
+    },
+    {
+      "disease": "cryptosporidiosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_1733",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "vomiting",
+        "nausea",
+        "weight loss",
+        "dehydration"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.9157611790616995,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 44,
+      "rank_worst": 48,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050597",
+        "http://purl.obolibrary.org/obo/DOID_10699",
+        "http://purl.obolibrary.org/obo/DOID_0050204",
+        "http://purl.obolibrary.org/obo/DOID_404"
+      ]
+    },
+    {
+      "disease": "Epstein-Barr virus hepatitis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050204",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "fatigue",
+        "nausea",
+        "jaundice",
+        "liver inflammation"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.9157611790616995,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 44,
+      "rank_worst": 48,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050597",
+        "http://purl.obolibrary.org/obo/DOID_10699",
+        "http://purl.obolibrary.org/obo/DOID_1733",
+        "http://purl.obolibrary.org/obo/DOID_404"
+      ]
+    },
+    {
+      "disease": "gastrointestinal tuberculosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_404",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "constipation",
+        "vomiting",
+        "anorexia",
+        "nausea",
+        "weight loss"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 7,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.9157611790616995,
+      "disease_coverage": 28.6,
+      "input_coverage": 33.3,
+      "rank_best": 44,
+      "rank_worst": 48,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050597",
+        "http://purl.obolibrary.org/obo/DOID_10699",
+        "http://purl.obolibrary.org/obo/DOID_1733",
+        "http://purl.obolibrary.org/obo/DOID_0050204"
+      ]
+    },
+    {
+      "disease": "Brucella suis brucellosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_11076",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "joint pain",
+        "fatigue",
+        "anorexia",
+        "malaise",
+        "diaphoresis"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 8,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.706563318376554,
+      "disease_coverage": 25.0,
+      "input_coverage": 33.3,
+      "rank_best": 49,
+      "rank_worst": 53,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_992",
+        "http://purl.obolibrary.org/obo/DOID_0070527",
+        "http://purl.obolibrary.org/obo/DOID_8469",
+        "http://purl.obolibrary.org/obo/DOID_841"
+      ]
+    },
+    {
+      "disease": "Omsk hemorrhagic fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_992",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "stiff neck",
+        "hemoptysis",
+        "hematuria",
+        "cervical lymphadenopathy",
+        "conjunctival suffusion"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 8,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.706563318376554,
+      "disease_coverage": 25.0,
+      "input_coverage": 33.3,
+      "rank_best": 49,
+      "rank_worst": 53,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_11076",
+        "http://purl.obolibrary.org/obo/DOID_0070527",
+        "http://purl.obolibrary.org/obo/DOID_8469",
+        "http://purl.obolibrary.org/obo/DOID_841"
+      ]
+    },
+    {
+      "disease": "Borrelia miyamotoi disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0070527",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "joint pain",
+        "fatigue",
+        "nausea",
+        "muscle pain",
+        "asthenia"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 8,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.706563318376554,
+      "disease_coverage": 25.0,
+      "input_coverage": 33.3,
+      "rank_best": 49,
+      "rank_worst": 53,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_11076",
+        "http://purl.obolibrary.org/obo/DOID_992",
+        "http://purl.obolibrary.org/obo/DOID_8469",
+        "http://purl.obolibrary.org/obo/DOID_841"
+      ]
+    },
+    {
+      "disease": "influenza",
+      "uri": "http://purl.obolibrary.org/obo/DOID_8469",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "pharynx inflammation",
+        "cough",
+        "muscle pain",
+        "rhinorrhea",
+        "weakness",
+        "severe headache"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 8,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.706563318376554,
+      "disease_coverage": 25.0,
+      "input_coverage": 33.3,
+      "rank_best": 49,
+      "rank_worst": 53,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_11076",
+        "http://purl.obolibrary.org/obo/DOID_992",
+        "http://purl.obolibrary.org/obo/DOID_0070527",
+        "http://purl.obolibrary.org/obo/DOID_841"
+      ]
+    },
+    {
+      "disease": "extrinsic allergic alveolitis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_841",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "cough",
+        "dyspnea",
+        "loss of appetite",
+        "allergic reaction",
+        "malaise",
+        "weight loss"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 8,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.706563318376554,
+      "disease_coverage": 25.0,
+      "input_coverage": 33.3,
+      "rank_best": 49,
+      "rank_worst": 53,
+      "tie_size": 5,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_11076",
+        "http://purl.obolibrary.org/obo/DOID_992",
+        "http://purl.obolibrary.org/obo/DOID_0070527",
+        "http://purl.obolibrary.org/obo/DOID_8469"
+      ]
+    },
+    {
+      "disease": "Chagas disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_12140",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "rash",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "myocarditis",
+        "diarrhea",
+        "headache",
+        "fatigue",
+        "loss of appetite",
+        "vomiting",
+        "body ache"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 9,
+      "total_score": 10.655594486212156,
+      "normalized_score": 3.551864828737385,
+      "disease_coverage": 22.2,
+      "input_coverage": 33.3,
+      "rank_best": 54,
+      "rank_worst": 54,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "paratyphoid fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_3055",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "cough",
+        "constipation",
+        "anorexia",
+        "hepatosplenomegaly",
+        "malaise",
+        "bradycardia"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 9,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.453376757772773,
+      "disease_coverage": 22.2,
+      "input_coverage": 33.3,
+      "rank_best": 55,
+      "rank_worst": 55,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "acanthocephaliasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050254",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "constipation",
+        "vomiting",
+        "decreased appetite",
+        "abdominal distention",
+        "bloody stool",
+        "nausea",
+        "weight loss"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 10,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.2761608519748644,
+      "disease_coverage": 20.0,
+      "input_coverage": 33.3,
+      "rank_best": 56,
+      "rank_worst": 59,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_12549",
+        "http://purl.obolibrary.org/obo/DOID_2043",
+        "http://purl.obolibrary.org/obo/DOID_1883"
+      ]
+    },
+    {
+      "disease": "hepatitis A",
+      "uri": "http://purl.obolibrary.org/obo/DOID_12549",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "fatigue",
+        "loss of appetite",
+        "vomiting",
+        "nausea",
+        "jaundice",
+        "liver inflammation",
+        "acholic stool"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 10,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.2761608519748644,
+      "disease_coverage": 20.0,
+      "input_coverage": 33.3,
+      "rank_best": 56,
+      "rank_worst": 59,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050254",
+        "http://purl.obolibrary.org/obo/DOID_2043",
+        "http://purl.obolibrary.org/obo/DOID_1883"
+      ]
+    },
+    {
+      "disease": "hepatitis B",
+      "uri": "http://purl.obolibrary.org/obo/DOID_2043",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "fatigue",
+        "loss of appetite",
+        "vomiting",
+        "nausea",
+        "jaundice",
+        "liver inflammation",
+        "acholic stool"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 10,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.2761608519748644,
+      "disease_coverage": 20.0,
+      "input_coverage": 33.3,
+      "rank_best": 56,
+      "rank_worst": 59,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050254",
+        "http://purl.obolibrary.org/obo/DOID_12549",
+        "http://purl.obolibrary.org/obo/DOID_1883"
+      ]
+    },
+    {
+      "disease": "hepatitis C",
+      "uri": "http://purl.obolibrary.org/obo/DOID_1883",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "fatigue",
+        "loss of appetite",
+        "vomiting",
+        "nausea",
+        "jaundice",
+        "liver inflammation",
+        "acholic stool"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 10,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.2761608519748644,
+      "disease_coverage": 20.0,
+      "input_coverage": 33.3,
+      "rank_best": 56,
+      "rank_worst": 59,
+      "tie_size": 4,
+      "tied_with": [
+        "http://purl.obolibrary.org/obo/DOID_0050254",
+        "http://purl.obolibrary.org/obo/DOID_12549",
+        "http://purl.obolibrary.org/obo/DOID_2043"
+      ]
+    },
+    {
+      "disease": "hepatitis E",
+      "uri": "http://purl.obolibrary.org/obo/DOID_4411",
+      "passed_filter": true,
+      "blocking_symptoms": [],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "joint pain",
+        "fatigue",
+        "loss of appetite",
+        "vomiting",
+        "nausea",
+        "jaundice",
+        "liver inflammation",
+        "acholic stool",
+        "dark urine"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 11,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.123696808709,
+      "disease_coverage": 18.2,
+      "input_coverage": 33.3,
+      "rank_best": 60,
+      "rank_worst": 60,
+      "tie_size": 1,
+      "tied_with": []
+    }
+  ],
+  "excluded": [
+    {
+      "disease": "Korean hemorrhagic fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050200",
+      "passed_filter": false,
+      "blocking_symptoms": [
+        "backache"
+      ],
+      "matched_symptoms": [
+        "rash",
+        "abdominal pain",
+        "fever",
+        "bloodshot eye",
+        "shock",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "backache",
+        "flushing",
+        "low blood pressure",
+        "nausea",
+        "hypotension"
+      ],
+      "match_count": 6,
+      "total_symptom_count": 12,
+      "total_score": 36.09273527030124,
+      "normalized_score": 10.419075212049162,
+      "disease_coverage": 50.0,
+      "input_coverage": 100.0,
+      "rank_best": 1,
+      "rank_worst": 1,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "cat-scratch disease",
+      "uri": "http://purl.obolibrary.org/obo/DOID_11258",
+      "passed_filter": false,
+      "blocking_symptoms": [
+        "backache"
+      ],
+      "matched_symptoms": [
+        "abdominal pain",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "backache"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 4,
+      "total_score": 11.759496716005563,
+      "normalized_score": 5.879748358002781,
+      "disease_coverage": 50.0,
+      "input_coverage": 33.3,
+      "rank_best": 2,
+      "rank_worst": 2,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "sennetsu fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050485",
+      "passed_filter": false,
+      "blocking_symptoms": [
+        "backache"
+      ],
+      "matched_symptoms": [
+        "fever",
+        "chills"
+      ],
+      "missing_symptoms": [
+        "headache",
+        "backache",
+        "fatigue",
+        "anorexia",
+        "hepatosplenomegaly",
+        "malaise",
+        "enlargement of lymph nodes",
+        "lymphadenopathy"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 10,
+      "total_score": 10.483744229285495,
+      "normalized_score": 3.3152510171188685,
+      "disease_coverage": 20.0,
+      "input_coverage": 33.3,
+      "rank_best": 3,
+      "rank_worst": 3,
+      "tie_size": 1,
+      "tied_with": []
+    },
+    {
+      "disease": "Lassa fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_9537",
+      "passed_filter": false,
+      "blocking_symptoms": [
+        "backache"
+      ],
+      "matched_symptoms": [
+        "abdominal pain",
+        "fever"
+      ],
+      "missing_symptoms": [
+        "diarrhea",
+        "backache",
+        "pharynx inflammation",
+        "cough",
+        "vomiting",
+        "bleeding",
+        "proteinuria",
+        "conjunctivitis",
+        "abdominal swelling"
+      ],
+      "match_count": 2,
+      "total_symptom_count": 11,
+      "total_score": 10.360130273318319,
+      "normalized_score": 3.123696808709,
+      "disease_coverage": 18.2,
+      "input_coverage": 33.3,
+      "rank_best": 4,
+      "rank_worst": 4,
+      "tie_size": 1,
+      "tied_with": []
+    }
+  ]
+}
