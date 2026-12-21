@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "semantic-mapping-active-catalogue-v1",
+  "created_at": "2026-09-28T19:04:34.975757+00:00",
+  "status": "retrospective_exploratory",
+  "change": "Exclude obsolete-label candidates and their EXACT controls; preserve every retained case and partition assignment.",
+  "filter_rule": "label.strip().casefold().startswith('obsolete ')",
+  "filter_evidence": "Graph checks reported by the project author: obsolete Symptom nodes have no RO_0002452 disease links, and no replacement property was found on the inspected nodes. Details: obsolete-exclusions.json graph_checks.",
+  "ontology_count": 894,
+  "case_count": 4920,
+  "group_counts": {
+    "EXACT": 894,
+    "SYNONYM": 243,
+    "TYPO": 3576,
+    "PARAPHRASE": 151,
+    "NO_MATCH": 56
+  },
+  "partition_counts": {
+    "development": {
+      "SYNONYM": 165,
+      "TYPO": 2504,
+      "PARAPHRASE": 100,
+      "NO_MATCH": 39
+    },
+    "test": {
+      "SYNONYM": 78,
+      "TYPO": 1072,
+      "PARAPHRASE": 51,
+      "NO_MATCH": 17
+    },
+    "control": {
+      "EXACT": 894
+    }
+  },
+  "input_files": {
+    "symptom-full-test.json": {
+      "sha256": "41542bc0bece10c36e21beee3d1607b7deef91f472efc37cec3d401096b804d3"
+    },
+    "ontology-symptoms.json": {
+      "sha256": "7d39847da09b8f1d10bf6ea78ff02caf15d8f9f45686ac5d571ac5d412c6238f"
+    },
+    "concept-split.json": {
+      "sha256": "dc570136c20f829fb047a8a31d068d4338ce09bf8055c20004daae322247c210"
+    },
+    "obsolete-exclusions.json": {
+      "sha256": "2a208f6f378d96da08146c8b7e7e963aa277c44ad38c104c882959eb89ecf8a5"
+    }
+  },
+  "previous_snapshot": {
+    "directory": "datasets/versions/20260928-before-obsolete-cleanup",
+    "file_sha256": {
+      "datasets/versions/20260928-before-obsolete-cleanup/symptom-full-test.json": "28ccda471ea1f822a0ae7e0ceaddccbe0ec194fd14d1d2fa2ffccaa6d1fe4fa8",
+      "datasets/versions/20260928-before-obsolete-cleanup/ontology-symptoms.json": "145071c37922263ade6e6caab3eaaf22ab8b0187d5cd89330df0938e97cf8155",
+      "datasets/versions/20260928-before-obsolete-cleanup/concept-split.json": "485d28be6455caf440d6b1b51bfcf9b09f044b7bb43960fc05d0c09185eaf6ec",
+      "datasets/versions/20260928-before-obsolete-cleanup/README.md": "aed53c69f55d3701151171bff6449e1138ad2c94f39febcd4a26aaf45ae28528",
+      "datasets/versions/20260928-before-obsolete-cleanup/README.sr.md": "47bffb2019d626dd4e4f91a53174af9b6db0cd4dd5ee34bfe7c0ab7146d0e7b2"
+    }
+  },
+  "retained_case_ids_preserved": true,
+  "development_test_assignments_preserved": true,
+  "concept_family_holdout_applied": false,
+  "no_match_reannotation_applied": false,
+  "model_inference_rerun": false
+}

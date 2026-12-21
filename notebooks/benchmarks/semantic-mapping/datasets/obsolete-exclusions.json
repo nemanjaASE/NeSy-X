@@ -1,0 +1,903 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "semantic-mapping-active-catalogue-v1",
+  "selection_rule": "label.strip().casefold().startswith('obsolete ')",
+  "evidence": "Label prefix in the frozen catalogue. A subsequent Neo4j check reported by the project author found no RO_0002452 disease links to obsolete Symptom nodes and no imported replacement ('term replaced by') property on the inspected nodes.",
+  "graph_checks": [
+    {
+      "question": "Are obsolete Symptom nodes linked to any disease through has_symptom?",
+      "query": "MATCH (s:Symptom) WHERE s.n4sch__label[0] STARTS WITH 'obsolete' OPTIONAL MATCH (d:Disease)-[r:n4sch__SCO_RESTRICTION]->(s) WHERE r.onPropertyURI = 'http://purl.obolibrary.org/obo/RO_0002452' RETURN count(DISTINCT s) AS obsolete_symptoms, count(DISTINCT d) AS linked_diseases",
+      "scope": "all Symptom nodes whose first label starts with 'obsolete'",
+      "reported_result": "linked_diseases = 0",
+      "reported_by": "project author"
+    },
+    {
+      "question": "Does the graph store the replacement concept of obsolete Symptom nodes?",
+      "query": "MATCH (s:Symptom) WHERE s.n4sch__label[0] STARTS WITH 'obsolete' RETURN s.uri, s.n4sch__label[0] AS label, keys(s) AS properties LIMIT 10",
+      "scope": "sample of at most 10 obsolete Symptom nodes",
+      "reported_result": "no IAO_0100001 or replacement-related property",
+      "reported_by": "project author"
+    }
+  ],
+  "graph_checks_recorded_at": "2026-09-28",
+  "graph_checks_note": "Results were reported by the project author and were not re-executed when this file was edited. The replacement-property check covered a sample of nodes, not the complete set.",
+  "removed_concept_count": 125,
+  "removed_case_count": 125,
+  "removed_concepts": [
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000003",
+      "label": "obsolete acute enteritis in newborns",
+      "removed_case_ids": [
+        "EXACT_004"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000004",
+      "label": "obsolete arrested moulting",
+      "removed_case_ids": [
+        "EXACT_005"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000010",
+      "label": "obsolete bloody diarrhea",
+      "removed_case_ids": [
+        "EXACT_011"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000011",
+      "label": "obsolete bloody exudate",
+      "removed_case_ids": [
+        "EXACT_012"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000013",
+      "label": "obsolete capillary leakage",
+      "removed_case_ids": [
+        "EXACT_014"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000014",
+      "label": "obsolete cardiomyocyte destruction",
+      "removed_case_ids": [
+        "EXACT_015"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000026",
+      "label": "obsolete epidermal proliferation",
+      "removed_case_ids": [
+        "EXACT_027"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000027",
+      "label": "obsolete excess mucus in bronchi",
+      "removed_case_ids": [
+        "EXACT_028"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000028",
+      "label": "obsolete exophthalmia",
+      "removed_case_ids": [
+        "EXACT_029"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000029",
+      "label": "obsolete feather loss",
+      "removed_case_ids": [
+        "EXACT_030"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000031",
+      "label": "obsolete flaccid limb paralysis",
+      "removed_case_ids": [
+        "EXACT_032"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000034",
+      "label": "obsolete fluid in pericardial sac",
+      "removed_case_ids": [
+        "EXACT_035"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000035",
+      "label": "obsolete fragile bones",
+      "removed_case_ids": [
+        "EXACT_036"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000037",
+      "label": "obsolete catarrhal enteritis",
+      "removed_case_ids": [
+        "EXACT_038"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000042",
+      "label": "obsolete hemorrhagic enteritis",
+      "removed_case_ids": [
+        "EXACT_043"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000043",
+      "label": "obsolete hemorrhagic meningitis",
+      "removed_case_ids": [
+        "EXACT_044"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000044",
+      "label": "obsolete hemorrhagic thoracic lymphadenitis",
+      "removed_case_ids": [
+        "EXACT_045"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000048",
+      "label": "obsolete high fever",
+      "removed_case_ids": [
+        "EXACT_049"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000049",
+      "label": "obsolete hind limb paralysis",
+      "removed_case_ids": [
+        "EXACT_050"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000050",
+      "label": "obsolete hunched posture",
+      "removed_case_ids": [
+        "EXACT_051"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000052",
+      "label": "obsolete hyperemic liver",
+      "removed_case_ids": [
+        "EXACT_053"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000053",
+      "label": "obsolete hyperemic spleen",
+      "removed_case_ids": [
+        "EXACT_054"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000055",
+      "label": "obsolete hyperkeratotic plaques of surface of foot",
+      "removed_case_ids": [
+        "EXACT_056"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000057",
+      "label": "obsolete hyperplastic alveolar nodules",
+      "removed_case_ids": [
+        "EXACT_058"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000060",
+      "label": "obsolete ill-thrift",
+      "removed_case_ids": [
+        "EXACT_061"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000062",
+      "label": "obsolete inflammation of meninges",
+      "removed_case_ids": [
+        "EXACT_063"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000065",
+      "label": "obsolete joint swelling",
+      "removed_case_ids": [
+        "EXACT_066"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000067",
+      "label": "obsolete lameness",
+      "removed_case_ids": [
+        "EXACT_068"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000071",
+      "label": "obsolete lesions in respiratory tract",
+      "removed_case_ids": [
+        "EXACT_072"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000072",
+      "label": "obsolete lesions in spleen",
+      "removed_case_ids": [
+        "EXACT_073"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000073",
+      "label": "obsolete lesions in thymus",
+      "removed_case_ids": [
+        "EXACT_074"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000074",
+      "label": "obsolete lesions in swim bladder",
+      "removed_case_ids": [
+        "EXACT_075"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000077",
+      "label": "obsolete localized cutaneous lesions",
+      "removed_case_ids": [
+        "EXACT_078"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000078",
+      "label": "obsolete loose droppings",
+      "removed_case_ids": [
+        "EXACT_079"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000080",
+      "label": "obsolete loss of coordination",
+      "removed_case_ids": [
+        "EXACT_081"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000081",
+      "label": "obsolete low grade fever",
+      "removed_case_ids": [
+        "EXACT_082"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000085",
+      "label": "obsolete lymphocytic hyperplasia",
+      "removed_case_ids": [
+        "EXACT_086"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000088",
+      "label": "obsolete massive lymphadenopathy",
+      "removed_case_ids": [
+        "EXACT_089"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000096",
+      "label": "obsolete nasal discharge",
+      "removed_case_ids": [
+        "EXACT_097"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000097",
+      "label": "obsolete neck swelling",
+      "removed_case_ids": [
+        "EXACT_098"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000101",
+      "label": "obsolete partial paralysis",
+      "removed_case_ids": [
+        "EXACT_102"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000103",
+      "label": "obsolete persistent lymphocytosis",
+      "removed_case_ids": [
+        "EXACT_104"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000104",
+      "label": "obsolete petechial hemorrhages",
+      "removed_case_ids": [
+        "EXACT_105"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000105",
+      "label": "obsolete photosensitivity",
+      "removed_case_ids": [
+        "EXACT_106"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000108",
+      "label": "obsolete portal hepatitis",
+      "removed_case_ids": [
+        "EXACT_109"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000110",
+      "label": "obsolete proliferative mouth papules",
+      "removed_case_ids": [
+        "EXACT_111"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000111",
+      "label": "obsolete proliferative skin lesions",
+      "removed_case_ids": [
+        "EXACT_112"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000113",
+      "label": "obsolete proliferative tracheitis",
+      "removed_case_ids": [
+        "EXACT_114"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000115",
+      "label": "obsolete prolonged thrombocytopenia",
+      "removed_case_ids": [
+        "EXACT_116"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000117",
+      "label": "obsolete pustular skin lesions",
+      "removed_case_ids": [
+        "EXACT_118"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000119",
+      "label": "obsolete reddening",
+      "removed_case_ids": [
+        "EXACT_120"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000120",
+      "label": "obsolete retinal inflammation",
+      "removed_case_ids": [
+        "EXACT_121"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000121",
+      "label": "obsolete rhinitis",
+      "removed_case_ids": [
+        "EXACT_122"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000122",
+      "label": "obsolete salivary gland swelling",
+      "removed_case_ids": [
+        "EXACT_123"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000123",
+      "label": "obsolete sclerodermoid plaques",
+      "removed_case_ids": [
+        "EXACT_124"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000126",
+      "label": "obsolete self-limiting liver inflammation",
+      "removed_case_ids": [
+        "EXACT_127"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000135",
+      "label": "obsolete skin papules",
+      "removed_case_ids": [
+        "EXACT_136"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000137",
+      "label": "obsolete slight cough",
+      "removed_case_ids": [
+        "EXACT_138"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000138",
+      "label": "obsolete slight pyrexia",
+      "removed_case_ids": [
+        "EXACT_139"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000140",
+      "label": "obsolete spastic paralysis",
+      "removed_case_ids": [
+        "EXACT_141"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000142",
+      "label": "obsolete spleen hemorrhages",
+      "removed_case_ids": [
+        "EXACT_143"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000143",
+      "label": "obsolete spleen infiltrates",
+      "removed_case_ids": [
+        "EXACT_144"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000144",
+      "label": "obsolete bronchopneumonia",
+      "removed_case_ids": [
+        "EXACT_145"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000145",
+      "label": "obsolete splitting of tissues",
+      "removed_case_ids": [
+        "EXACT_146"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000148",
+      "label": "obsolete sudden onset of fever",
+      "removed_case_ids": [
+        "EXACT_149"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000149",
+      "label": "obsolete sudden onset of severe chills",
+      "removed_case_ids": [
+        "EXACT_150"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000150",
+      "label": "obsolete swollen cervical lymphnodes",
+      "removed_case_ids": [
+        "EXACT_151"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000151",
+      "label": "obsolete systemic infection",
+      "removed_case_ids": [
+        "EXACT_152"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000152",
+      "label": "obsolete systemic necrosis",
+      "removed_case_ids": [
+        "EXACT_153"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000154",
+      "label": "obsolete systemic vasculitis",
+      "removed_case_ids": [
+        "EXACT_155"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000155",
+      "label": "obsolete tarry droppings",
+      "removed_case_ids": [
+        "EXACT_156"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000159",
+      "label": "obsolete thymus atrophy",
+      "removed_case_ids": [
+        "EXACT_160"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000161",
+      "label": "obsolete transient fever",
+      "removed_case_ids": [
+        "EXACT_162"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000163",
+      "label": "obsolete ulcerative dermal vesicles",
+      "removed_case_ids": [
+        "EXACT_164"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000165",
+      "label": "obsolete upper respiratory distress",
+      "removed_case_ids": [
+        "EXACT_166"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000166",
+      "label": "obsolete vascular lesions",
+      "removed_case_ids": [
+        "EXACT_167"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000167",
+      "label": "obsolete vascular necrosis",
+      "removed_case_ids": [
+        "EXACT_168"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000168",
+      "label": "obsolete vein swelling",
+      "removed_case_ids": [
+        "EXACT_169"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000169",
+      "label": "obsolete vesicles on feet",
+      "removed_case_ids": [
+        "EXACT_170"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000170",
+      "label": "obsolete vesicles on hoof corona",
+      "removed_case_ids": [
+        "EXACT_171"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000171",
+      "label": "obsolete vesicles on mouth",
+      "removed_case_ids": [
+        "EXACT_172"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000172",
+      "label": "obsolete vesicles on teats",
+      "removed_case_ids": [
+        "EXACT_173"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000173",
+      "label": "obsolete vesicular lesions on lip border",
+      "removed_case_ids": [
+        "EXACT_174"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000175",
+      "label": "obsolete watery diarrhea",
+      "removed_case_ids": [
+        "EXACT_176"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000176",
+      "label": "obsolete watery ocular discharge",
+      "removed_case_ids": [
+        "EXACT_177"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000179",
+      "label": "obsolete wet droppings",
+      "removed_case_ids": [
+        "EXACT_180"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000181",
+      "label": "obsolete yellow liver",
+      "removed_case_ids": [
+        "EXACT_182"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000191",
+      "label": "obsolete hemistanding",
+      "removed_case_ids": [
+        "EXACT_192"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000192",
+      "label": "obsolete hemiwalking",
+      "removed_case_ids": [
+        "EXACT_193"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000203",
+      "label": "obsolete acute respiratory distress",
+      "removed_case_ids": [
+        "EXACT_204"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000204",
+      "label": "obsolete acute suppurative lesions",
+      "removed_case_ids": [
+        "EXACT_205"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000265",
+      "label": "obsolete absence seizure",
+      "removed_case_ids": [
+        "EXACT_266"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000276",
+      "label": "obsolete excess pericardial fluid",
+      "removed_case_ids": [
+        "EXACT_277"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000286",
+      "label": "obsolete floppy head",
+      "removed_case_ids": [
+        "EXACT_287"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000288",
+      "label": "obsolete fluctuation of heart rate",
+      "removed_case_ids": [
+        "EXACT_289"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000317",
+      "label": "obsolete leukopenia",
+      "removed_case_ids": [
+        "EXACT_318"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000341",
+      "label": "obsolete ophthalmoplegia",
+      "removed_case_ids": [
+        "EXACT_342"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000351",
+      "label": "obsolete partial paralysis of the limbs",
+      "removed_case_ids": [
+        "EXACT_352"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000377",
+      "label": "obsolete mastitis",
+      "removed_case_ids": [
+        "EXACT_378"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000378",
+      "label": "obsolete severe mastitis",
+      "removed_case_ids": [
+        "EXACT_379"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000380",
+      "label": "obsolete severe pneumonia",
+      "removed_case_ids": [
+        "EXACT_381"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000427",
+      "label": "obsolete impotence",
+      "removed_case_ids": [
+        "EXACT_428"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000439",
+      "label": "obsolete heartburn",
+      "removed_case_ids": [
+        "EXACT_440"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000445",
+      "label": "obsolete faint",
+      "removed_case_ids": [
+        "EXACT_446"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000474",
+      "label": "obsolete abnormal loss of weight and underweight",
+      "removed_case_ids": [
+        "EXACT_475"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000476",
+      "label": "obsolete loss of weight",
+      "removed_case_ids": [
+        "EXACT_477"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000615",
+      "label": "obsolete lack of coordination",
+      "removed_case_ids": [
+        "EXACT_616"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000624",
+      "label": "obsolete appendicitis",
+      "removed_case_ids": [
+        "EXACT_625"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000626",
+      "label": "obsolete myalgia",
+      "removed_case_ids": [
+        "EXACT_627"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000642",
+      "label": "obsolete respiratory distress",
+      "removed_case_ids": [
+        "EXACT_643"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000645",
+      "label": "obsolete ankle swelling",
+      "removed_case_ids": [
+        "EXACT_646"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000667",
+      "label": "obsolete heart rhythm symptom",
+      "removed_case_ids": [
+        "EXACT_668"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000668",
+      "label": "obsolete abnormal heart rhythms",
+      "removed_case_ids": [
+        "EXACT_669"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000683",
+      "label": "obsolete tachypnoea",
+      "removed_case_ids": [
+        "EXACT_684"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000687",
+      "label": "obsolete chronic fatigue syndrome",
+      "removed_case_ids": [
+        "EXACT_688"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000708",
+      "label": "obsolete gas production",
+      "removed_case_ids": [
+        "EXACT_709"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000734",
+      "label": "obsolete stroke",
+      "removed_case_ids": [
+        "EXACT_735"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000735",
+      "label": "obsolete suppurative pneumonia",
+      "removed_case_ids": [
+        "EXACT_736"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000884",
+      "label": "obsolete recurrent fever",
+      "removed_case_ids": [
+        "EXACT_885"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000885",
+      "label": "obsolete severe temperature increase",
+      "removed_case_ids": [
+        "EXACT_886"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0019150",
+      "label": "obsolete pharyngitis",
+      "removed_case_ids": [
+        "EXACT_915"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0019166",
+      "label": "obsolete ulcerations",
+      "removed_case_ids": [
+        "EXACT_930"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0019168",
+      "label": "obsolete pneumonia",
+      "removed_case_ids": [
+        "EXACT_932"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0019170",
+      "label": "obsolete osteomyelitis",
+      "removed_case_ids": [
+        "EXACT_934"
+      ]
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0020015",
+      "label": "obsolete gain of weight",
+      "removed_case_ids": [
+        "EXACT_970"
+      ]
+    }
+  ]
+}

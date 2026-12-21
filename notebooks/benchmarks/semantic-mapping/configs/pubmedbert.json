@@ -1,0 +1,12 @@
+{
+  "name": "pubmedbert",
+  "model_name": "NeuML/pubmedbert-base-embeddings",
+  "model_revision": "b79526d6ef3645e0df4530322e266f24c829f5ef",
+  "input_prefix": "",
+  "ontology_prefix": "",
+  "normalize_embeddings": false,
+  "threshold": 0.9,
+  "batch_size": 32,
+  "mapping_batch_size": 128,
+  "max_seq_length": 512
+}

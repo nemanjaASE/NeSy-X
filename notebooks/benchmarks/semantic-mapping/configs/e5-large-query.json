@@ -1,0 +1,12 @@
+{
+  "name": "e5-large-query",
+  "model_name": "intfloat/multilingual-e5-large",
+  "model_revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+  "input_prefix": "query: ",
+  "ontology_prefix": "query: ",
+  "normalize_embeddings": false,
+  "threshold": 0.9,
+  "batch_size": 32,
+  "mapping_batch_size": 128,
+  "max_seq_length": 512
+}

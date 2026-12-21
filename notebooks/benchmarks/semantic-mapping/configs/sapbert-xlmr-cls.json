@@ -1,0 +1,13 @@
+{
+  "name": "sapbert-xlmr-cls",
+  "model_name": "cambridgeltl/SapBERT-UMLS-2020AB-all-lang-from-XLMR",
+  "model_revision": "47b6bd041ba61311584bb2494edfda5c7d9b719f",
+  "pooling": "cls",
+  "input_prefix": "",
+  "ontology_prefix": "",
+  "normalize_embeddings": false,
+  "threshold": 0.9,
+  "batch_size": 32,
+  "mapping_batch_size": 128,
+  "max_seq_length": 512
+}

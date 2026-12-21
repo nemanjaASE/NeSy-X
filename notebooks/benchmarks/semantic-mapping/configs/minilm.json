@@ -1,0 +1,12 @@
+{
+  "name": "minilm",
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "input_prefix": "",
+  "ontology_prefix": "",
+  "normalize_embeddings": false,
+  "threshold": 0.9,
+  "batch_size": 32,
+  "mapping_batch_size": 128,
+  "max_seq_length": 256
+}

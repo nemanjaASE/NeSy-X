@@ -1,0 +1,12 @@
+{
+  "name": "harrier-0-6b",
+  "model_name": "microsoft/harrier-oss-v1-0.6b",
+  "model_revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+  "input_prefix": "Instruct: Given a symptom expression, retrieve the symptom concept with the same meaning\nQuery: ",
+  "ontology_prefix": "",
+  "normalize_embeddings": false,
+  "threshold": 0.9,
+  "batch_size": 32,
+  "mapping_batch_size": 128,
+  "max_seq_length": 512
+}

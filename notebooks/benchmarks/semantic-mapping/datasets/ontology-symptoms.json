@@ -1,0 +1,3578 @@
+[
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000000",
+    "label": "cellulitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000001",
+    "label": "abdominal cramp"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000002",
+    "label": "abdominal distention"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000005",
+    "label": "ataxia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000006",
+    "label": "backache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000007",
+    "label": "bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000008",
+    "label": "blindness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000009",
+    "label": "blister"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000012",
+    "label": "blurred vision"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000015",
+    "label": "giddiness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000016",
+    "label": "confusion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000017",
+    "label": "crinkle"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000018",
+    "label": "darkening of skin"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000019",
+    "label": "deafness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000020",
+    "label": "dehydration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000021",
+    "label": "delirium"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000022",
+    "label": "depression"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000023",
+    "label": "disorientation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000024",
+    "label": "drowsiness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000025",
+    "label": "dry cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000030",
+    "label": "paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000032",
+    "label": "flaccidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000033",
+    "label": "flat keratotic capsule"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000036",
+    "label": "hemorrhagic gastroenteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000038",
+    "label": "dyspneic enteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000039",
+    "label": "enteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000040",
+    "label": "hematuria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000041",
+    "label": "hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000045",
+    "label": "hepatic necrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000046",
+    "label": "hepatitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000047",
+    "label": "hepatosplenomegaly"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000051",
+    "label": "hydrocephalus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000054",
+    "label": "hypergammaglobulinemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000056",
+    "label": "hyperpigmentation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000058",
+    "label": "hyperreflexia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000059",
+    "label": "hypotension"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000061",
+    "label": "inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000063",
+    "label": "intestinal hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000064",
+    "label": "joint pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000066",
+    "label": "keratotic nodules of the skin"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000068",
+    "label": "laryngitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000069",
+    "label": "laryngotracheitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000070",
+    "label": "lesions in myocardium"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000075",
+    "label": "lethargy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000076",
+    "label": "listlessness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000079",
+    "label": "coordination symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000082",
+    "label": "lesions in lung"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000083",
+    "label": "lymphangitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000084",
+    "label": "lymphoblastoma"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000086",
+    "label": "lymphopenia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000087",
+    "label": "massive hepatic necrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000089",
+    "label": "meningoencephalitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000090",
+    "label": "encephalitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000091",
+    "label": "mild encephalitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000092",
+    "label": "skin lesion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000093",
+    "label": "muscle cramp"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000094",
+    "label": "muscle weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000095",
+    "label": "myocarditis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000098",
+    "label": "nephritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000099",
+    "label": "pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000100",
+    "label": "lesions in pancreas"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000102",
+    "label": "peritonitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000106",
+    "label": "plasmacytosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000107",
+    "label": "pleural effusion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000109",
+    "label": "mouth papules"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000112",
+    "label": "tracheitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000114",
+    "label": "thrombocytopenia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000116",
+    "label": "prostration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000118",
+    "label": "rales"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000124",
+    "label": "seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000125",
+    "label": "liver inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000127",
+    "label": "severe backache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000128",
+    "label": "conjunctivitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000129",
+    "label": "severe conjunctivitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000130",
+    "label": "severe headache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000131",
+    "label": "severe joint pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000132",
+    "label": "necrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000133",
+    "label": "severe necrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000134",
+    "label": "sinusitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000136",
+    "label": "skin ulcer"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000139",
+    "label": "sneezing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000141",
+    "label": "spasticity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000146",
+    "label": "feces and droppings symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000147",
+    "label": "steatorrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000153",
+    "label": "vasculitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000156",
+    "label": "thirst"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000157",
+    "label": "thymus symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000158",
+    "label": "spleen symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000160",
+    "label": "tracheobronchitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000162",
+    "label": "tremor"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000164",
+    "label": "incoordination"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000174",
+    "label": "wasting"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000177",
+    "label": "weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000178",
+    "label": "weight loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000180",
+    "label": "liver symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000182",
+    "label": "bubo"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000183",
+    "label": "muscle symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000184",
+    "label": "change in skin color"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000185",
+    "label": "weariness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000186",
+    "label": "exhaustion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000187",
+    "label": "tiredness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000188",
+    "label": "abdominal discomfort"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000189",
+    "label": "postural reaction"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000190",
+    "label": "wheelbarrowing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000193",
+    "label": "hopping"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000194",
+    "label": "conscious proprioception"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000195",
+    "label": "abnormal hemiwalking hemistanding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000196",
+    "label": "reproductive system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000197",
+    "label": "abortion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000198",
+    "label": "miscarriage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000199",
+    "label": "spontaneous abortion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000200",
+    "label": "acute arthritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000201",
+    "label": "acute meningoencephalitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000202",
+    "label": "acute painful vision loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000205",
+    "label": "salivary gland symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000206",
+    "label": "acute suppurative parotiditis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000207",
+    "label": "afebrile"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000208",
+    "label": "anemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000209",
+    "label": "ischemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000210",
+    "label": "photophobia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000211",
+    "label": "asthenopia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000212",
+    "label": "eye strain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000213",
+    "label": "agraphia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000214",
+    "label": "anomia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000215",
+    "label": "inability to comprehend speech"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000216",
+    "label": "inability to speak"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000217",
+    "label": "inability to form words"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000218",
+    "label": "poor enunciation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000219",
+    "label": "receptive aphasia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000220",
+    "label": "areflexia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000221",
+    "label": "absence of knee jerk reflex"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000222",
+    "label": "limb weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000223",
+    "label": "arm weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000224",
+    "label": "leg weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000225",
+    "label": "asthenia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000226",
+    "label": "atrial fibrillation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000227",
+    "label": "blood vessel infection"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000228",
+    "label": "hemorrhagic diarrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000229",
+    "label": "bloody stool"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000230",
+    "label": "body ache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000231",
+    "label": "bradycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000232",
+    "label": "bronchiolitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000233",
+    "label": "inability to think clearly"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000234",
+    "label": "cloudy cornea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000235",
+    "label": "colic"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000236",
+    "label": "colicky pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000237",
+    "label": "congestion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000238",
+    "label": "continuous profuse salivation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000239",
+    "label": "cornea symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000240",
+    "label": "corneal opacity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000241",
+    "label": "corneal ulcers"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000242",
+    "label": "cough with bloody sputum"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000243",
+    "label": "cyclic fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000244",
+    "label": "alteration of appetite"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000245",
+    "label": "decreased appetite"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000246",
+    "label": "increased appetite"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000247",
+    "label": "proprioception symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000248",
+    "label": "decreased conscious proprioception"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000249",
+    "label": "reflex symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000250",
+    "label": "decreased flexor withdrawal reflex"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000251",
+    "label": "dermal abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000252",
+    "label": "diffuse rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000253",
+    "label": "anisocoria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000254",
+    "label": "dilated pupil"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000255",
+    "label": "diminished gastro-intestinal motility"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000256",
+    "label": "diminished gag reflex"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000257",
+    "label": "absent gag reflex"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000258",
+    "label": "double vision"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000259",
+    "label": "dry hacking cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000260",
+    "label": "dry mouth"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000261",
+    "label": "dry mucous membrane"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000262",
+    "label": "endocarditis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000263",
+    "label": "epididymitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000264",
+    "label": "epididymorchitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000266",
+    "label": "focal seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000267",
+    "label": "generalized seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000268",
+    "label": "tonic-clonic seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000269",
+    "label": "epileptic seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000270",
+    "label": "simple partial seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000271",
+    "label": "complex partial seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000272",
+    "label": "myoclonic seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000273",
+    "label": "clonic seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000274",
+    "label": "tonic seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000275",
+    "label": "atonic seizure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000277",
+    "label": "excess salivation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000278",
+    "label": "extensive ulcer"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000279",
+    "label": "extreme exhaustion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000280",
+    "label": "extreme fatigue"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000281",
+    "label": "eye discharge"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000282",
+    "label": "fixed dilated pupils"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000283",
+    "label": "facial paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000284",
+    "label": "fixed pupil"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000285",
+    "label": "flaccid paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000287",
+    "label": "arrhythmia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000289",
+    "label": "eczema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000290",
+    "label": "belching"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000291",
+    "label": "gas pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000292",
+    "label": "heart failure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000293",
+    "label": "hemiparesis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000294",
+    "label": "hemolysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000295",
+    "label": "hepatic abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000296",
+    "label": "hepatic dysfunction"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000297",
+    "label": "hilar lymphadenitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000298",
+    "label": "hoarse voice"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000299",
+    "label": "hyperemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000300",
+    "label": "hyperesthesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000301",
+    "label": "hypopyon"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000302",
+    "label": "hypothermia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000303",
+    "label": "hypoxemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000304",
+    "label": "impaired coordination"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000305",
+    "label": "impaired gag reflex"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000306",
+    "label": "inability to feed"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000307",
+    "label": "inibility to stand"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000308",
+    "label": "inability to swallow"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000309",
+    "label": "loss of appetite"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000310",
+    "label": "inflamed eyes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000311",
+    "label": "intestinal hypermotility"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000312",
+    "label": "joint symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000313",
+    "label": "joint inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000314",
+    "label": "keratitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000315",
+    "label": "lateroventral deviation of the head"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000316",
+    "label": "leg cramp"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000318",
+    "label": "loss of balance"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000319",
+    "label": "loss of tendon reflex"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000320",
+    "label": "vision symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000321",
+    "label": "loss of vision"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000322",
+    "label": "low birth weight"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000323",
+    "label": "melena"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000324",
+    "label": "bronchitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000325",
+    "label": "mild bronchitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000326",
+    "label": "mild hypotension"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000327",
+    "label": "tetanic convulsion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000328",
+    "label": "mild tetanic convulsion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000329",
+    "label": "motor weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000330",
+    "label": "mouth sore"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000331",
+    "label": "muscle ache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000332",
+    "label": "muscle soreness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000333",
+    "label": "muscle tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000334",
+    "label": "muscle necrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000335",
+    "label": "neck weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000336",
+    "label": "neurological dysfunction"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000337",
+    "label": "night sweats"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000338",
+    "label": "nystagmus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000339",
+    "label": "occasional diplopia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000340",
+    "label": "limb edema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000342",
+    "label": "slurred speech"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000343",
+    "label": "painful lymph glands"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000344",
+    "label": "palpebral edema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000345",
+    "label": "panting respiration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000346",
+    "label": "papule"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000347",
+    "label": "lip paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000348",
+    "label": "throat muscle paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000349",
+    "label": "paraplegia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000350",
+    "label": "parotid abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000352",
+    "label": "peripheral muscle weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000353",
+    "label": "phlegm"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000354",
+    "label": "pneumonitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000355",
+    "label": "poor feeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000356",
+    "label": "phlebitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000357",
+    "label": "postphlebitic ulcer"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000358",
+    "label": "premature labor"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000359",
+    "label": "profound weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000360",
+    "label": "emaciation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000361",
+    "label": "progressive emaciation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000362",
+    "label": "progressive prostration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000363",
+    "label": "progressive weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000364",
+    "label": "prostate symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000365",
+    "label": "prostatic abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000366",
+    "label": "prostatic infection"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000367",
+    "label": "proteinuria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000368",
+    "label": "proximal paralysis of arm and leg"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000369",
+    "label": "ptosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000370",
+    "label": "renal abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000371",
+    "label": "respiratory paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000372",
+    "label": "rhinorrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000373",
+    "label": "salivation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000374",
+    "label": "scrotal abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000375",
+    "label": "severe abdominal cramp"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000376",
+    "label": "severe diarrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000379",
+    "label": "severe myalgia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000381",
+    "label": "spleen abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000382",
+    "label": "staggering gait"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000383",
+    "label": "stiff neck"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000384",
+    "label": "neck symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000385",
+    "label": "throat symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000386",
+    "label": "mouth symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000387",
+    "label": "head symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000388",
+    "label": "nose symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000389",
+    "label": "stupor"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000390",
+    "label": "thyroid symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000391",
+    "label": "thyroid abscesses"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000392",
+    "label": "ear symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000393",
+    "label": "tinnitus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000394",
+    "label": "muscle twitching"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000395",
+    "label": "facial muscle twitching"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000396",
+    "label": "mydriasis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000397",
+    "label": "unreactive mydriasis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000398",
+    "label": "vaginal discharge"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000399",
+    "label": "vertigo"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000400",
+    "label": "weak cry"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000401",
+    "label": "wobble"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000402",
+    "label": "cachexia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000403",
+    "label": "weight gain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000404",
+    "label": "dyspareunia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000405",
+    "label": "vaginismus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000406",
+    "label": "bruise"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000407",
+    "label": "syncope"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000408",
+    "label": "cataplexy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000409",
+    "label": "hyperthermia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000410",
+    "label": "neurological and physiological symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000411",
+    "label": "infant symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000412",
+    "label": "anxiety"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000413",
+    "label": "catatonia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000414",
+    "label": "dysarthria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000415",
+    "label": "amaurosis fugax"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000416",
+    "label": "amaurosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000417",
+    "label": "pupil symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000418",
+    "label": "contracted pupil"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000419",
+    "label": "miosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000420",
+    "label": "bloating"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000421",
+    "label": "hematochezia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000422",
+    "label": "dyspepsia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000423",
+    "label": "pyrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000424",
+    "label": "claudication"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000425",
+    "label": "reticulocytosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000426",
+    "label": "macrocytosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000428",
+    "label": "hypoventilation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000429",
+    "label": "bradypnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000430",
+    "label": "pleuritic chest pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000431",
+    "label": "sputum"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000432",
+    "label": "itching"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000433",
+    "label": "anasarca"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000434",
+    "label": "urticaria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000435",
+    "label": "paresthesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000436",
+    "label": "abnormal vaginal bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000437",
+    "label": "earache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000438",
+    "label": "toothache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000440",
+    "label": "hair loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000441",
+    "label": "elbow pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000442",
+    "label": "knee pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000443",
+    "label": "shoulder pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000444",
+    "label": "nail discoloration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
+    "label": "bloodshot eye"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000447",
+    "label": "bloody sputum"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000448",
+    "label": "epistaxis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000449",
+    "label": "cardiogenic shock"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000450",
+    "label": "shock"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000451",
+    "label": "septic shock"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000452",
+    "label": "abnormal sputum"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000453",
+    "label": "right upper quadrant abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000454",
+    "label": "abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000455",
+    "label": "abnormal weight gain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000456",
+    "label": "left upper quadrant abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
+    "label": "abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000458",
+    "label": "nausea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000459",
+    "label": "digestive system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000460",
+    "label": "hepatomegaly"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000461",
+    "label": "abdominal symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000462",
+    "label": "symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000463",
+    "label": "lack of normal physiological development"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000464",
+    "label": "lack of expected normal physiological development in childhood"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000465",
+    "label": "failure to thrive"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000466",
+    "label": "delayed milestones"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000467",
+    "label": "right lower quadrant abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000468",
+    "label": "generalized abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000469",
+    "label": "epigastric abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000470",
+    "label": "left upper quadrant abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000471",
+    "label": "multiple sites abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000472",
+    "label": "early satiety"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000473",
+    "label": "nutrition, metabolism, and development symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000475",
+    "label": "underweight"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000477",
+    "label": "epigastric abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000478",
+    "label": "abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000479",
+    "label": "abnormality of gait"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000480",
+    "label": "nervous system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000481",
+    "label": "persistent vegetative state"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000482",
+    "label": "alteration of consciousness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000483",
+    "label": "left lower quadrant abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000484",
+    "label": "abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000485",
+    "label": "dysuria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000486",
+    "label": "urinary system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
+    "label": "rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000488",
+    "label": "skin and integumentary tissue symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000489",
+    "label": "abnormal bowel sound"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000490",
+    "label": "multiple sites abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000491",
+    "label": "continuous leakage of urine"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000492",
+    "label": "urinary incontinence"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000493",
+    "label": "dysphagia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000494",
+    "label": "renal colic"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000495",
+    "label": "urethral discharge"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000496",
+    "label": "epigastric abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000497",
+    "label": "periumbilic abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000498",
+    "label": "generalized abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000499",
+    "label": "right upper quadrant abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000500",
+    "label": "right lower quadrant abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000501",
+    "label": "left lower quadrant abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000502",
+    "label": "mixed incontinence (female) (male)"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000503",
+    "label": "adult failure to thrive"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000504",
+    "label": "headache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000505",
+    "label": "throat pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000506",
+    "label": "hemorrhage from throat"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000507",
+    "label": "head swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000508",
+    "label": "aphasia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000509",
+    "label": "flatulence"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000510",
+    "label": "pallor"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000511",
+    "label": "flushing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000512",
+    "label": "male stress incontinence"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000513",
+    "label": "stridor"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000514",
+    "label": "respiratory system and chest symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000515",
+    "label": "hiccough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000516",
+    "label": "lump in chest"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000517",
+    "label": "hemoptysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000518",
+    "label": "generalized abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000519",
+    "label": "abnormal feces"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000520",
+    "label": "visible peristalsis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000521",
+    "label": "enlargement of lymph nodes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000522",
+    "label": "feeding difficulties and mismanagement"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000523",
+    "label": "anorexia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000524",
+    "label": "polyphagia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000525",
+    "label": "transient alteration of awareness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000526",
+    "label": "ascites"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000527",
+    "label": "undiagnosed cardiac murmur"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000528",
+    "label": "cardiovascular system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000529",
+    "label": "tachycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000530",
+    "label": "palpitation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000531",
+    "label": "splenomegaly"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000532",
+    "label": "urge incontinence"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000533",
+    "label": "post-void dribbling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000534",
+    "label": "spontaneous ecchymoses"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000535",
+    "label": "change in skin texture"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000536",
+    "label": "disturbance of skin sensation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000537",
+    "label": "cyanosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000538",
+    "label": "edema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000539",
+    "label": "jaundice"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000540",
+    "label": "painful respiration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000541",
+    "label": "periumbilic abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000542",
+    "label": "epigastric abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000543",
+    "label": "memory loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000544",
+    "label": "transient paralysis of limb"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000545",
+    "label": "multiple sites abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000546",
+    "label": "right lower quadrant abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000547",
+    "label": "right upper quadrant abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000548",
+    "label": "right lower quadrant abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000549",
+    "label": "generalized abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000550",
+    "label": "clubbing of fingers"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000551",
+    "label": "disturbances of sensation of smell and taste"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000552",
+    "label": "meningismus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000553",
+    "label": "neurologic neglect syndrome"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000554",
+    "label": "left lower quadrant abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000555",
+    "label": "left upper quadrant abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000556",
+    "label": "localized superficial lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000557",
+    "label": "urinary retention"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000558",
+    "label": "incomplete bladder emptying"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000559",
+    "label": "voice disturbance"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000560",
+    "label": "polydipsia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000561",
+    "label": "multiple sites abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000562",
+    "label": "right upper quadrant abdominal swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000563",
+    "label": "urinary frequency"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000564",
+    "label": "nocturia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000565",
+    "label": "polyuria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000566",
+    "label": "sleep disturbance"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000567",
+    "label": "general symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000568",
+    "label": "short stature"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000569",
+    "label": "oliguria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000570",
+    "label": "diarrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000571",
+    "label": "insomnia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000572",
+    "label": "splitting of urinary stream"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000573",
+    "label": "urinary stream symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000574",
+    "label": "aphonia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000575",
+    "label": "precordial pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000576",
+    "label": "chest pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000577",
+    "label": "fussy infant"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000578",
+    "label": "incontinence without sensory awareness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000579",
+    "label": "insomnia with sleep apnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000580",
+    "label": "dysfunctions associated with sleep stages"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000581",
+    "label": "sleep apnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000582",
+    "label": "hypersomnia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000583",
+    "label": "hypersomnia with sleep apnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000584",
+    "label": "disruptions of 24-hour sleep-wake cycle"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000585",
+    "label": "sleep related movement disorder"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000586",
+    "label": "overflow incontinence"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000587",
+    "label": "abnormal chest sound"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000588",
+    "label": "extravasation of urine"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000589",
+    "label": "slowing of urinary stream"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000590",
+    "label": "urinary urgency"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000591",
+    "label": "left upper quadrant abdominal tenderness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000592",
+    "label": "excessive crying of infant"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000593",
+    "label": "gangrene"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000594",
+    "label": "abnormal involuntary movement"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000595",
+    "label": "febrile convulsion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000596",
+    "label": "convulsion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000597",
+    "label": "head and neck symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000598",
+    "label": "respiratory abnormality"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000599",
+    "label": "cheyne-stokes respiration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000600",
+    "label": "apnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000601",
+    "label": "hyperventilation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000602",
+    "label": "orthopnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000603",
+    "label": "tachypnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000604",
+    "label": "wheezing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000605",
+    "label": "coma"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000606",
+    "label": "nocturnal enuresis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000607",
+    "label": "hallucination"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000608",
+    "label": "syncope and collapse"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000609",
+    "label": "generalized hyperhidrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000610",
+    "label": "dizziness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000611",
+    "label": "periumbilic abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000612",
+    "label": "periumbilic abdominal rigidity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000613",
+    "label": "fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000614",
+    "label": "cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000616",
+    "label": "loss of height"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000617",
+    "label": "torticollis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000618",
+    "label": "abnormal posture"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000619",
+    "label": "tetany"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000620",
+    "label": "left lower quadrant abdominal pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000621",
+    "label": "alexia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000622",
+    "label": "acute mesenteric lymphadenitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000623",
+    "label": "acute renal failure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000625",
+    "label": "conscious disturbance"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000627",
+    "label": "disturbed vision"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000628",
+    "label": "vision distortion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000629",
+    "label": "exanthema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000630",
+    "label": "frontal headache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000631",
+    "label": "hemolytic anemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000632",
+    "label": "hip pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000633",
+    "label": "inflammatory low back pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000634",
+    "label": "leukocytosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000635",
+    "label": "low backache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000636",
+    "label": "maculopapular rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000637",
+    "label": "opisthotonus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000638",
+    "label": "papular rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000639",
+    "label": "rectorrhagia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000640",
+    "label": "ankle rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000641",
+    "label": "renal involvement"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000643",
+    "label": "respiratory failure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000644",
+    "label": "ruffled feather"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000646",
+    "label": "synovitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000647",
+    "label": "tache noire"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000648",
+    "label": "tenesmus"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000649",
+    "label": "terminal ileitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000650",
+    "label": "thick white exudate on tongue"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000651",
+    "label": "discharge"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000652",
+    "label": "wound discharge"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000653",
+    "label": "yellow dropping"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000654",
+    "label": "irritability"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000655",
+    "label": "mouth bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000656",
+    "label": "pale mucous membrane"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000657",
+    "label": "ischemic necrosis of jejunum"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000658",
+    "label": "extraocular muscles paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000659",
+    "label": "pareses"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000660",
+    "label": "purpuric rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000661",
+    "label": "recumbency"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000662",
+    "label": "shakes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000663",
+    "label": "uncoordinated gait"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000664",
+    "label": "yellow exudate from nose"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000665",
+    "label": "yellow exudate from eyes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000666",
+    "label": "abnormal behavior"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000669",
+    "label": "abnormal hemistanding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000670",
+    "label": "abnormal hemiwalking"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000671",
+    "label": "sudden onset of fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000672",
+    "label": "abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000673",
+    "label": "bradykinesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000674",
+    "label": "acute cranial nerve dysfunction"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000675",
+    "label": "acute diarrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000676",
+    "label": "acute enteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000677",
+    "label": "acute gastroenteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000678",
+    "label": "acute mental dysfunction"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000679",
+    "label": "acute dyspnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000680",
+    "label": "acute weight loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000681",
+    "label": "aggressive behavior"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000682",
+    "label": "altered mental status"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000684",
+    "label": "bifrontal headache"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000685",
+    "label": "brain cyst"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000686",
+    "label": "chronic cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000688",
+    "label": "circling movement"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000689",
+    "label": "cramp"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000690",
+    "label": "cranial nerve palsies"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000691",
+    "label": "cytopenia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000692",
+    "label": "low blood pressure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000693",
+    "label": "decreased facial sensation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000694",
+    "label": "decreased jaw tone"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000695",
+    "label": "decreased milk production"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000696",
+    "label": "decreased motor response"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000697",
+    "label": "decreased pharyngeal tone"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000698",
+    "label": "decreased sucking"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000699",
+    "label": "deltoid muscle weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000700",
+    "label": "diminished spontaneous movement"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000701",
+    "label": "nasal discharge"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000702",
+    "label": "distended loops of intestines on rectal"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000703",
+    "label": "droopy ears"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000704",
+    "label": "dysphonia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000705",
+    "label": "expressive aphasia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000706",
+    "label": "facial weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000707",
+    "label": "flaccid muscle tone"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000709",
+    "label": "granulomatous inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000710",
+    "label": "head pressing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000711",
+    "label": "hind limb paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000712",
+    "label": "infertility"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000713",
+    "label": "inability to lie flat"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000714",
+    "label": "intraretinal hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000715",
+    "label": "skin desquamation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000716",
+    "label": "swelling symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000717",
+    "label": "leg swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000718",
+    "label": "loss of consciousness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000719",
+    "label": "memory impairment"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000720",
+    "label": "microangiopathic hemolytic anemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000721",
+    "label": "moderate anemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000722",
+    "label": "moderate conjuctival injection"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000723",
+    "label": "multiple abscesses"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000724",
+    "label": "multiple organ failure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000725",
+    "label": "necrosis of jejunum"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000726",
+    "label": "painful reginal lymphadenopathy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000727",
+    "label": "palate weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000728",
+    "label": "partial hind limb paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000729",
+    "label": "pulmonary consolidation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000730",
+    "label": "rapid respiration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000731",
+    "label": "renal failure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000732",
+    "label": "sudden ataxis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000733",
+    "label": "sternocleidomastoid weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000736",
+    "label": "lymph gland swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000737",
+    "label": "respiratory tract mucosa ulcer"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000738",
+    "label": "yellowish green diarrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000739",
+    "label": "bronchopulmonary bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000740",
+    "label": "genitourinary hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000741",
+    "label": "nasal bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000742",
+    "label": "gum bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000743",
+    "label": "blotchy red rash"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000744",
+    "label": "cervical lymphadenopathy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000745",
+    "label": "change in body sensation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000746",
+    "label": "enanthem"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000747",
+    "label": "extreme prostration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000748",
+    "label": "facial edema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000749",
+    "label": "hemodynamic instability"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000750",
+    "label": "hemorrhage into mucous membrane"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000751",
+    "label": "hemorrhage into skin"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000752",
+    "label": "herpetic lesion on upper lip"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000753",
+    "label": "intense anxiety"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000754",
+    "label": "severe chest pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000755",
+    "label": "intense toxemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000756",
+    "label": "menorrhagia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000757",
+    "label": "mild conjunctivitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000758",
+    "label": "neurological alteration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000759",
+    "label": "parotid pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000760",
+    "label": "petechiae"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000761",
+    "label": "extracellular fluid alteration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000762",
+    "label": "excess lymphocytes in cerebrospinal fluid"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000763",
+    "label": "renal alteration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000764",
+    "label": "retrobulbar pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000765",
+    "label": "sensory disturbance"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000766",
+    "label": "slow pulse"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000767",
+    "label": "subconjunctival bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000768",
+    "label": "testicular pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000769",
+    "label": "vascular alteration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000770",
+    "label": "pelvic symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000771",
+    "label": "pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000772",
+    "label": "pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000773",
+    "label": "pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000774",
+    "label": "generalized pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000775",
+    "label": "right lower quadrant pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000776",
+    "label": "epigastric pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000777",
+    "label": "left lower quadrant pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000778",
+    "label": "left upper quadrant pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000779",
+    "label": "right upper quadrant pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000780",
+    "label": "multiple sites pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000781",
+    "label": "periumbilic pelvic lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000782",
+    "label": "right upper quadrant pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000783",
+    "label": "left lower quadrant pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000784",
+    "label": "epigastric pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000785",
+    "label": "left upper quadrant pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000786",
+    "label": "generalized pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000787",
+    "label": "periumbilic pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000788",
+    "label": "multiple sites pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000789",
+    "label": "right lower quadrant pelvic mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000790",
+    "label": "multiple sites pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000791",
+    "label": "generalized pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000792",
+    "label": "epigastric pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000793",
+    "label": "left lower quadrant pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000794",
+    "label": "left upper quadrant pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000795",
+    "label": "periumbilic pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000796",
+    "label": "right lower quadrant pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000797",
+    "label": "right upper quadrant pelvic swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000798",
+    "label": "abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000799",
+    "label": "abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000800",
+    "label": "left upper quadrant abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000801",
+    "label": "left lower quadrant abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000802",
+    "label": "epigastric abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000803",
+    "label": "multiple sites abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000804",
+    "label": "generalized abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000805",
+    "label": "periumbilic abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000806",
+    "label": "right lower quadrant abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000807",
+    "label": "right upper quadrant abdominal mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000808",
+    "label": "multiple sites abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000809",
+    "label": "periumbilic abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000810",
+    "label": "epigastric abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000811",
+    "label": "left upper quadrant abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000812",
+    "label": "right lower quadrant abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000813",
+    "label": "right upper quadrant abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000814",
+    "label": "generalized abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000815",
+    "label": "left lower quadrant abdominal lump"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000816",
+    "label": "dysfunctions associated with arousal from sleep"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000817",
+    "label": "inability to concentrate"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000818",
+    "label": "localized superficial mass"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000819",
+    "label": "localized superficial swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000820",
+    "label": "mass in chest"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000821",
+    "label": "swelling in chest"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000822",
+    "label": "chronic enteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000823",
+    "label": "sinus bradycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000824",
+    "label": "junctional tachycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000825",
+    "label": "paroxysmal tachycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000826",
+    "label": "sinus tachycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000827",
+    "label": "ventricular tachycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000828",
+    "label": "sore eyes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000829",
+    "label": "neck pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000830",
+    "label": "phantom pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000831",
+    "label": "nociceptive pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000832",
+    "label": "neuropathic pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000833",
+    "label": "visceral pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000834",
+    "label": "hypoesthesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000835",
+    "label": "hypoalgesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000836",
+    "label": "hyperalgesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000837",
+    "label": "chronic pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000838",
+    "label": "breakthrough pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000839",
+    "label": "acute pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000840",
+    "label": "allodynia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000841",
+    "label": "reactive hyperemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000842",
+    "label": "active hyperemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000843",
+    "label": "functional hyperemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000844",
+    "label": "face hyperemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000845",
+    "label": "hyperemia of the neck"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000846",
+    "label": "chest hyperemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000847",
+    "label": "spastic paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000848",
+    "label": "motor paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000849",
+    "label": "stillbirth"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000850",
+    "label": "congested sclera"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000851",
+    "label": "gross hematuria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000852",
+    "label": "anuria"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000853",
+    "label": "stress incontinence"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000854",
+    "label": "hypermenorrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000855",
+    "label": "metrorrhagia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000856",
+    "label": "subjective vertigo"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000857",
+    "label": "objective vertigo"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000858",
+    "label": "hypokinesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000859",
+    "label": "rigidity hypokinesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000860",
+    "label": "postural instability hypokinesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000861",
+    "label": "freezing hypokinesia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000862",
+    "label": "referred pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000863",
+    "label": "facial tremor"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000864",
+    "label": "lesions in oropharynx"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000865",
+    "label": "lesions in mouth"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000866",
+    "label": "cervical edema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000867",
+    "label": "gastrointestinal bleeding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000868",
+    "label": "breathing problems"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000869",
+    "label": "nasal congestion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000870",
+    "label": "icteric eyes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000871",
+    "label": "icteric mucous membrane"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000872",
+    "label": "icteric skin"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000873",
+    "label": "otitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000874",
+    "label": "hematoma"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000875",
+    "label": "lameness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000876",
+    "label": "pericardial effusion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000877",
+    "label": "decreased tongue tone"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000878",
+    "label": "transient fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000879",
+    "label": "low-grade fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000880",
+    "label": "prolonged fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000881",
+    "label": "mild fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000882",
+    "label": "high fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000883",
+    "label": "very high fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000886",
+    "label": "hyperpyrexia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000887",
+    "label": "Pel-Epstein fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000888",
+    "label": "continuous fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000889",
+    "label": "remittent fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000890",
+    "label": "relapsing fever"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000891",
+    "label": "musculoskeletal system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000892",
+    "label": "sensation perception"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000893",
+    "label": "hypotensive"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000894",
+    "label": "cold clammy skin"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000895",
+    "label": "anaphylactic shock"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000896",
+    "label": "exophthalmos"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000897",
+    "label": "ventricular bradycardia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000898",
+    "label": "cardiac fibrillation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000899",
+    "label": "ventricular fibrillation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0000900",
+    "label": "allergic reaction"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0017795",
+    "label": "hemic and immune system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019138",
+    "label": "immune system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019139",
+    "label": "hemic system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019140",
+    "label": "hematopoietic system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019141",
+    "label": "lymphatic system symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019142",
+    "label": "lymphadenopathy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019143",
+    "label": "coagulopathy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019144",
+    "label": "microangiopathy"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019145",
+    "label": "vomiting"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019146",
+    "label": "hyponatremia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019147",
+    "label": "hematemesis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019148",
+    "label": "septicemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019149",
+    "label": "toxemia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019151",
+    "label": "pulmonary edema"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019152",
+    "label": "diaphoresis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019153",
+    "label": "dyspnea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019154",
+    "label": "hemorrhagic mediastinitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019155",
+    "label": "lymphadenitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019156",
+    "label": "hematogenous"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019158",
+    "label": "eschar"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019159",
+    "label": "gastroenteritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019160",
+    "label": "boil"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019161",
+    "label": "muscle pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019162",
+    "label": "muscle tightness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019163",
+    "label": "eye symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019164",
+    "label": "excessive tearing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019165",
+    "label": "light sensitivity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019167",
+    "label": "pustule"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019169",
+    "label": "arthritis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019171",
+    "label": "spondylitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019172",
+    "label": "ocular lesion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019173",
+    "label": "meningitis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019174",
+    "label": "chills"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019175",
+    "label": "sweaty"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019176",
+    "label": "malaise"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019177",
+    "label": "fatigue"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019178",
+    "label": "necrotic lesion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019179",
+    "label": "lightheadedness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019180",
+    "label": "constipation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019181",
+    "label": "hoarseness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019182",
+    "label": "behavioral symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019183",
+    "label": "hyperactivity"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019184",
+    "label": "limited attention"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019185",
+    "label": "communication difficulty"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019186",
+    "label": "obsessive interests"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019187",
+    "label": "repetitive behavior"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019188",
+    "label": "intracranial hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019189",
+    "label": "intracerebral hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0019190",
+    "label": "subdural hemorrhage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020000",
+    "label": "airway stenosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020001",
+    "label": "apthous ulcer"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020002",
+    "label": "anal abscess"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020003",
+    "label": "acholic stool"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020004",
+    "label": "ageusia"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020005",
+    "label": "acquired color vision deficiency"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020006",
+    "label": "agitation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020007",
+    "label": "anterior scleral inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020008",
+    "label": "barking croup cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020009",
+    "label": "blind spot"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020010",
+    "label": "blurred vision with haloes"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020011",
+    "label": "bloody diarrhea"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020012",
+    "label": "weight symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020013",
+    "label": "abnormal weight loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020014",
+    "label": "chronic weight loss"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020016",
+    "label": "acute weight gain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020017",
+    "label": "chronic weight gain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020018",
+    "label": "overweight"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020019",
+    "label": "postnasal drainage"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020020",
+    "label": "abnormal scar formation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020021",
+    "label": "abnormal wound healing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020022",
+    "label": "bone conduction hyperacusis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020023",
+    "label": "bone pain"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020024",
+    "label": "bronchospasm"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020025",
+    "label": "caseation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020026",
+    "label": "chronic inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020027",
+    "label": "wet cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020028",
+    "label": "poor wound healing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020029",
+    "label": "concentration difficulty"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020030",
+    "label": "patches of hair loss with a black dot pattern"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020031",
+    "label": "chest discomfort"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020032",
+    "label": "chest tightness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020033",
+    "label": "paroxysmal cough"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020034",
+    "label": "conjunctiva symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020035",
+    "label": "conjunctival congestion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020036",
+    "label": "conjunctival degeneration"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020037",
+    "label": "conjunctival suffusion"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020038",
+    "label": "conjunctival swelling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020039",
+    "label": "contracture"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020040",
+    "label": "hair symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020041",
+    "label": "corkscrew hair"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020042",
+    "label": "corneal scarring"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020043",
+    "label": "dark urine"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020044",
+    "label": "hair shedding"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020045",
+    "label": "balance symptom"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020046",
+    "label": "feeding problem"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020047",
+    "label": "descending muscle paralysis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020048",
+    "label": "skin peeling"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020049",
+    "label": "delayed psychomotor development"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020050",
+    "label": "decreased tearing"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020051",
+    "label": "decreased metabolism"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020052",
+    "label": "hand weakness"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020053",
+    "label": "mammary gland inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020054",
+    "label": "severe mammary gland inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020055",
+    "label": "pharynx inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020056",
+    "label": "cerebrovascular accident"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020057",
+    "label": "bronchiole inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020058",
+    "label": "severe bronchiole inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020059",
+    "label": "suppurative bronchiole inflammation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020060",
+    "label": "low white blood cell count"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020061",
+    "label": "outlet dysfunction constipation"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020062",
+    "label": "soft tissue necrosis"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020063",
+    "label": "blood pressure"
+  },
+  {
+    "uri": "http://purl.obolibrary.org/obo/SYMP_0020064",
+    "label": "high blood pressure"
+  }
+]
