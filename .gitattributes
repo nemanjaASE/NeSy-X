@@ -1,3 +1,6 @@
 *.ipynb filter=nbstripout
 *.zpln filter=nbstripout
 *.ipynb diff=ipynb
+
+# Pipeline results are linked by SHA-256 of their exact bytes: never convert line endings.
+notebooks/pipeline/execution/results/** -text

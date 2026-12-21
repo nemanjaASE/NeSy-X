@@ -1,0 +1,466 @@
+{
+  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
+  "conflicting_uris": [],
+  "counts": {
+    "extracted_count": 7,
+    "mapped_count": 7,
+    "unmapped_count": 0
+  },
+  "created_at": "2026-12-21T11:10:08.405123+00:00",
+  "decision_policy": {
+    "operator": ">=",
+    "polarity_mode": "polarity_specific_thresholds",
+    "policy_id": "top1-cosine-threshold-v1",
+    "score": "top1_cosine_similarity",
+    "source": {
+      "benchmark_run_id": null,
+      "criterion_id": "manual-reference-v1",
+      "kind": "manual_reference",
+      "selection_artifact_path": null,
+      "selection_artifact_sha256": null
+    },
+    "thresholds": {
+      "absent": 0.95,
+      "present": 0.9
+    }
+  },
+  "embedding_model": "intfloat/multilingual-e5-large",
+  "findings": [
+    {
+      "input_symptom": "abdominal pain",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "rash",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "fever",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "bloodshot eye",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "chills",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "shock",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "back pain",
+      "kind": "absent"
+    }
+  ],
+  "implementation_sha256": {
+    "mapping/matching.py": "b9153dea01103cf633d7b4fc606ca3837dacbc147b30bbce676e2641dd1f6091",
+    "mapping/trace.py": "d76a0e90bb06e6c5bd607e3b46c81c1f0c1281b4a590116698a8b2f8ccf2fc0f"
+  },
+  "input_encoder": {
+    "backbone_commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "catalogue_compatibility": "not_verified",
+    "default_prompt_name": null,
+    "effective_prompt": "",
+    "encoding_arguments": {},
+    "max_seq_length": 512,
+    "model_name": "intfloat/multilingual-e5-large",
+    "modules": [
+      {
+        "type": "sentence_transformers.models.Transformer.Transformer"
+      },
+      {
+        "configuration": {
+          "include_prompt": true,
+          "pooling_mode_cls_token": false,
+          "pooling_mode_lasttoken": false,
+          "pooling_mode_max_tokens": false,
+          "pooling_mode_mean_sqrt_len_tokens": false,
+          "pooling_mode_mean_tokens": true,
+          "pooling_mode_weightedmean_tokens": false,
+          "word_embedding_dimension": 1024
+        },
+        "type": "sentence_transformers.models.Pooling.Pooling"
+      },
+      {
+        "type": "sentence_transformers.models.Normalize.Normalize"
+      }
+    ],
+    "prompt_source": "model_default",
+    "requested_revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "revision_pinned": true,
+    "runtime_packages": {
+      "numpy": "2.4.3",
+      "scikit-learn": "1.8.0",
+      "sentence-transformers": "5.3.0",
+      "torch": "2.13.0",
+      "transformers": "5.16.1"
+    },
+    "status": "loaded"
+  },
+  "matches": [
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "abdominal pain",
+          "rank": 1,
+          "similarity": 0.9999999999998366,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000457"
+        },
+        {
+          "label": "abdominal cramp",
+          "rank": 2,
+          "similarity": 0.9652485733636694,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000001"
+        },
+        {
+          "label": "abdominal symptom",
+          "rank": 3,
+          "similarity": 0.9559480846111906,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000461"
+        },
+        {
+          "label": "abdominal discomfort",
+          "rank": 4,
+          "similarity": 0.9531802765217874,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000188"
+        },
+        {
+          "label": "abdominal tenderness",
+          "rank": 5,
+          "similarity": 0.9512990234953245,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000484"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "abdominal pain",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "abdominal pain",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
+      "mapping_margin": 0.03475142663616715,
+      "similarity": 0.9999999999998366
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "rash",
+          "rank": 1,
+          "similarity": 0.9999999999998606,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000487"
+        },
+        {
+          "label": "papular rash",
+          "rank": 2,
+          "similarity": 0.9209589334428492,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000638"
+        },
+        {
+          "label": "ankle rash",
+          "rank": 3,
+          "similarity": 0.9165405653810154,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000640"
+        },
+        {
+          "label": "diffuse rash",
+          "rank": 4,
+          "similarity": 0.9054478979954036,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000252"
+        },
+        {
+          "label": "purpuric rash",
+          "rank": 5,
+          "similarity": 0.9038554850450846,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000660"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "rash",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "rash",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
+      "mapping_margin": 0.07904106655701137,
+      "similarity": 0.9999999999998606
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "fever",
+          "rank": 1,
+          "similarity": 0.9999999999997521,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000613"
+        },
+        {
+          "label": "high fever",
+          "rank": 2,
+          "similarity": 0.9411099175799339,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000882"
+        },
+        {
+          "label": "very high fever",
+          "rank": 3,
+          "similarity": 0.9206116067212401,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000883"
+        },
+        {
+          "label": "prolonged fever",
+          "rank": 4,
+          "similarity": 0.9125256604110825,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000880"
+        },
+        {
+          "label": "mild fever",
+          "rank": 5,
+          "similarity": 0.9121502286077185,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000881"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "fever",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "fever",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000613",
+      "mapping_margin": 0.05889008241981819,
+      "similarity": 0.9999999999997521
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "bloodshot eye",
+          "rank": 1,
+          "similarity": 0.9999999999997504,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000446"
+        },
+        {
+          "label": "inflamed eyes",
+          "rank": 2,
+          "similarity": 0.9046508219554681,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000310"
+        },
+        {
+          "label": "eye symptom",
+          "rank": 3,
+          "similarity": 0.9026410561897542,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0019163"
+        },
+        {
+          "label": "eye discharge",
+          "rank": 4,
+          "similarity": 0.895386901142186,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000281"
+        },
+        {
+          "label": "icteric eyes",
+          "rank": 5,
+          "similarity": 0.8916259158105134,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000870"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "bloodshot eye",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "bloodshot eye",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
+      "mapping_margin": 0.09534917804428233,
+      "similarity": 0.9999999999997504
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "chills",
+          "rank": 1,
+          "similarity": 0.9999999999998616,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0019174"
+        },
+        {
+          "label": "shock",
+          "rank": 2,
+          "similarity": 0.8778508235447542,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000450"
+        },
+        {
+          "label": "pain",
+          "rank": 3,
+          "similarity": 0.8657440753396292,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000099"
+        },
+        {
+          "label": "palpitation",
+          "rank": 4,
+          "similarity": 0.8640519695434296,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000530"
+        },
+        {
+          "label": "shakes",
+          "rank": 5,
+          "similarity": 0.8630787630745096,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000662"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "chills",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "chills",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0019174",
+      "mapping_margin": 0.12214917645510737,
+      "similarity": 0.9999999999998616
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "shock",
+          "rank": 1,
+          "similarity": 0.9999999999998638,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000450"
+        },
+        {
+          "label": "confusion",
+          "rank": 2,
+          "similarity": 0.8869331668820613,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000016"
+        },
+        {
+          "label": "stupor",
+          "rank": 3,
+          "similarity": 0.8824024350524249,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000389"
+        },
+        {
+          "label": "pain",
+          "rank": 4,
+          "similarity": 0.8808773138294417,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000099"
+        },
+        {
+          "label": "anaphylactic shock",
+          "rank": 5,
+          "similarity": 0.8802851509043732,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000895"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "shock",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "shock",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000450",
+      "mapping_margin": 0.11306683311780252,
+      "similarity": 0.9999999999998638
+    },
+    {
+      "applied_threshold": 0.95,
+      "candidates": [
+        {
+          "label": "backache",
+          "rank": 1,
+          "similarity": 0.9597937028457459,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000006"
+        },
+        {
+          "label": "muscle pain",
+          "rank": 2,
+          "similarity": 0.9299536062384434,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0019161"
+        },
+        {
+          "label": "neck pain",
+          "rank": 3,
+          "similarity": 0.9253535472997865,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000829"
+        },
+        {
+          "label": "joint pain",
+          "rank": 4,
+          "similarity": 0.9236462213038185,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000064"
+        },
+        {
+          "label": "muscle cramp",
+          "rank": 5,
+          "similarity": 0.9184739223383873,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000093"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "back pain",
+      "is_match": true,
+      "kind": "absent",
+      "mapped_symptom": "backache",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000006",
+      "mapping_margin": 0.02984009660730258,
+      "similarity": 0.9597937028457459
+    }
+  ],
+  "ontology": {
+    "catalogue_hash_format": "uri-label-catalogue-v1",
+    "catalogue_sha256": "2be4e7512ee558a723e365057ebbc0732135d1689e15b46377e617a7119c7d30",
+    "concept_count": 894,
+    "embedding_dimension": 1024,
+    "embedding_provenance": {
+      "note": "Stored-vector model revision and encoding policy were not supplied.",
+      "status": "unverified"
+    },
+    "identity_version": "ontology-index-v1",
+    "index_hash_format": "ordered-cosine-index-v1",
+    "index_sha256": "97d3d90ce5ed275ac365566e93e4971f34efdb69aeafb0966770e4ed51e87dab",
+    "source": {
+      "backend": "neo4j",
+      "candidate_filter": {
+        "excluded": "obsolete",
+        "excluded_count": 125,
+        "excluded_uris_sha256": "43a8bbb4b5e41147a6a9714fba93d408eae4d8f7daf624602ad4ff9be82c7dbc",
+        "loaded_count": 1019,
+        "retained_count": 894,
+        "rule": "label.strip().casefold().startswith('obsolete ')"
+      },
+      "embedding_property": "embedding",
+      "label_expression": "n4sch__label[0]",
+      "node_label": "Symptom",
+      "order_by": "uri"
+    }
+  },
+  "original_input": {
+    "absent": [
+      "back pain"
+    ],
+    "present": [
+      "abdominal pain",
+      "rash",
+      "fever",
+      "bloodshot eye",
+      "chills",
+      "shock"
+    ]
+  },
+  "retrieval": {
+    "margin_definition": "top1_similarity - top2_similarity",
+    "margin_used_for_acceptance": false,
+    "score": "cosine_similarity",
+    "tie_break": "loaded_catalogue_order",
+    "top_k_requested": 5,
+    "top_k_retained": 5
+  },
+  "schema_version": "semantic-mapping-trace-v2",
+  "status": "completed",
+  "threshold": null,
+  "threshold_operator": ">="
+}

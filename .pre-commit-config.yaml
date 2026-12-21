@@ -1,6 +1,7 @@
 exclude: |
   (?x)^(
     notebooks/pipeline/execution/tests/.*|
+    notebooks/pipeline/execution/results/.*|
     notebooks/demos/results/.*|
     data/.*|
     backend/uv\.lock|

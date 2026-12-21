@@ -1,4 +1,7 @@
 {
+  "schema_version": "matched-symptoms-v2",
+  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
+  "mapping_sha256": "c436e327672f11627041d4a4c78413e5aea20d84bb6dba798fbc6611ea0e1c6f",
   "present_symptoms": [
     "abdominal pain",
     "rash",
@@ -9,5 +12,37 @@
   ],
   "absent_symptoms": [
     "backache"
+  ],
+  "present_concepts": [
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
+      "label": "abdominal pain"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
+      "label": "rash"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000613",
+      "label": "fever"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
+      "label": "bloodshot eye"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0019174",
+      "label": "chills"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000450",
+      "label": "shock"
+    }
+  ],
+  "absent_concepts": [
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000006",
+      "label": "backache"
+    }
   ]
 }
