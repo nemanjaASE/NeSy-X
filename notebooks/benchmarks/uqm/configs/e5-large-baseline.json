@@ -1,0 +1,11 @@
+{
+  "name": "e5-large-baseline",
+  "mapping_config": "e5-large-baseline",
+  "mapping_run": "20261221T113845Z-5142921f",
+  "mapping_thresholds": {
+    "present": 0.9,
+    "absent": 0.95
+  },
+  "min_match": 2,
+  "note": "Mapping decisions come from the saved e5-large-baseline run of the semantic-mapping benchmark: the same model, revision and encoding (no prefix) as pipeline notebook 02, whose polarity thresholds are used. On the expressions of the pipeline example case, the run reproduces the pipeline similarities to six decimals."
+}

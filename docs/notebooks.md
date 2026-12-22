@@ -55,6 +55,7 @@ Benchmarks evaluate one stage on a fixed dataset, independently of the single-ca
 
 - `benchmarks/semantic-mapping/` — compares embedding models and selects acceptance thresholds for symptom mapping.
 - `benchmarks/disease-inference/` — evaluates disease ranking and the absent-symptom filter on a frozen snapshot of the graph, reporting ties and abstentions explicitly.
+- `benchmarks/uqm/` — tests whether the UQM status separates correct from incorrect answers, on cases with a known answer.
 
 ## 🎨 4. `demos/` — Visual Aids
 

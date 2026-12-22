@@ -14,7 +14,7 @@ from typing import Any
 
 from ..presentation import CardSpec, ColumnSpec, TableSpec, render_report
 from .assessment import STATUSES
-from .checks import CHECKS
+from .checks import CHECKS, REASON_CHECK
 from .reasons import SEVERITY_ORDER
 
 Record = Mapping[str, Any]
@@ -37,12 +37,6 @@ CHECK_NAMES = {
     "recognition": "Recognition", "mapping_confidence": "Mapping confidence",
     "polarity_conflicts": "Polarity conflicts", "lead": "Lead", "evidence_amount": "Evidence amount",
     "exclusions": "Exclusions", "explained_symptoms": "Explained symptoms",
-}
-REASON_CHECK = {
-    "unrecognised_symptom": "recognition", "unrecognised_together": "recognition",
-    "uncertain_mapping": "mapping_confidence", "polarity_conflict": "polarity_conflicts",
-    "small_lead": "lead", "little_evidence": "evidence_amount",
-    "exclusion_changes_leader": "exclusions", "unexplained_symptoms": "explained_symptoms",
 }
 
 

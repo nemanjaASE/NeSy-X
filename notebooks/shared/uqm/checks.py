@@ -167,3 +167,11 @@ CHECKS = (
     Check("exclusions", "No uncertainly ruled-out disease would outrank the leader.", check_exclusions),
     Check("explained_symptoms", "The leading disease explains every reported symptom.", check_explained_symptoms),
 )
+
+# The check that adds each reason.
+REASON_CHECK = {
+    "unrecognised_symptom": "recognition", "unrecognised_together": "recognition",
+    "uncertain_mapping": "mapping_confidence", "polarity_conflict": "polarity_conflicts",
+    "small_lead": "lead", "little_evidence": "evidence_amount",
+    "exclusion_changes_leader": "exclusions", "unexplained_symptoms": "explained_symptoms",
+}

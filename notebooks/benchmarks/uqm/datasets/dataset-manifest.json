@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "uqm-cases-v1",
+  "created_at": "2026-09-29T21:41:57.770715+00:00",
+  "status": "retrospective_exploratory",
+  "files": {
+    "uqm-cases.json": "6123e93f7a5bdf6f7ac19d84b0052e4af9ffdfbdf8e4985b5f6d2a9c7631f995"
+  },
+  "parameters": {
+    "min_match": 2,
+    "development_fraction": 0.7,
+    "seed": 20260929,
+    "wordings": [
+      "exact",
+      "natural",
+      "typo"
+    ],
+    "completeness": [
+      "full",
+      "drop_1"
+    ],
+    "absent_variants": [
+      "none",
+      "competitor"
+    ]
+  },
+  "sources": {
+    "disease_snapshot": {
+      "disease-profiles.json": "97901f6861b99869bd0392dd6fde1e8997f6ad496d8a15ca64bbae5f769f759a"
+    },
+    "mapping_dataset_sha256": "41542bc0bece10c36e21beee3d1607b7deef91f472efc37cec3d401096b804d3",
+    "checked_mapping_run": {
+      "config_name": "e5-large-baseline",
+      "run_id": "20261221T113845Z-5142921f",
+      "model": "intfloat/multilingual-e5-large",
+      "expressions_used": 1510,
+      "ontology_count": 894
+    }
+  },
+  "statistics": {
+    "diseases_with_symptoms": 864,
+    "diseases_below_min_match": 440,
+    "target_diseases": 424,
+    "diseases_by_split": {
+      "development": 297,
+      "test": 127
+    },
+    "diseases_without_competitor": 91,
+    "cases": 12558,
+    "cases_by_split": {
+      "development": 8574,
+      "test": 3984
+    },
+    "cases_by_scenario": {
+      "exact/full/none": 424,
+      "natural/full/none": 424,
+      "typo/full/none": 424,
+      "exact/full/competitor": 333,
+      "natural/full/competitor": 333,
+      "typo/full/competitor": 333,
+      "exact/drop_1/none": 1819,
+      "natural/drop_1/none": 1819,
+      "typo/drop_1/none": 1819,
+      "exact/drop_1/competitor": 1610,
+      "natural/drop_1/competitor": 1610,
+      "typo/drop_1/competitor": 1610
+    },
+    "natural_expressions": {
+      "total": 21644,
+      "from_synonym_or_paraphrase": 14293,
+      "fallback_to_label": 7351
+    }
+  }
+}
