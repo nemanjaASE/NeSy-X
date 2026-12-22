@@ -1,13 +1,15 @@
 {
-  "version": "uqm-rules-v3",
-  "status": "provisional",
-  "note": "Starting values set by judgement, not fitted to data: the mapping limits from the similarity scale around the acceptance thresholds, the lead limit because the score gap best separated correct from wrong answers in the disease-inference benchmark, the evidence limit as one above MIN_MATCH. They are to be selected on development data before results are reported. Change the version by hand whenever a value changes.",
+  "version": "uqm-rules-v4",
+  "status": "Selected on development data",
+  "note": "Limits for present symptoms (C2) and the evidence limit (C5) were selected on the development part of the UQM benchmark by notebook benchmarks/uqm/02-limit-selection.ipynb, run 20261222T205510Z-c0acb3e6: among the settings correct at least 99% of the time when Reliable in every wording, the one that marks the most correct answers Reliable. The lead limit (C4) was fixed at 0.15 by judgement after a first search on the same part, because the criterion alone would switch the check off. The limits for absent symptoms keep the values set by judgement in v1 and were tested on misread absent symptoms. The test part was not used. Change the version by hand whenever a value changes.",
   "thresholds": {
-    "borderline_acceptance": 0.02,
-    "ambiguous_mapping_margin": 0.03,
-    "small_relative_lead": 0.2,
+    "borderline_acceptance": 0.005,
+    "ambiguous_mapping_margin": 0.005,
+    "absent_borderline_acceptance": 0.02,
+    "absent_ambiguous_mapping_margin": 0.03,
+    "small_relative_lead": 0.15,
     "few_matched_symptoms": 3
   },
   "max_follow_up_symptoms": 5,
-  "changes": "v2: an unrecognised or uncertainly read symptom is Medium only when another reading (no concept, or another stored candidate) would change the leading disease; otherwise Low. v3: ten checks reduced to seven. The candidates and tie_at_top checks repeated the first two status rules and were removed; disease_links was merged into explained_symptoms; an exclusion by a confidently read absent symptom is no longer a reason. Thresholds unchanged from v1."
+  "changes": "v2: an unrecognised or uncertainly read symptom is Medium only when another reading (no concept, or another stored candidate) would change the leading disease; otherwise Low. v3: ten checks reduced to seven. The candidates and tie_at_top checks repeated the first two status rules and were removed; disease_links was merged into explained_symptoms; an exclusion by a confidently read absent symptom is no longer a reason. Thresholds unchanged from v1. v4: absent symptoms have their own C2 limits; the limits for present symptoms and the lead limit were lowered (from 0.02, 0.03 and 0.2)."
 }

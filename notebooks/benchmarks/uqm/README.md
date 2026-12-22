@@ -22,7 +22,10 @@ uses the same module, `shared/uqm/`.
    using the saved mapping run and the polarity thresholds of the configuration,
    ranks the diseases on the snapshot, runs the UQM and compares the answer with
    the target. Evaluates one part per run: `development` while the UQM limits are
-   being chosen, `test` only for the final result.
+   being selected, `test` only once, for the final result.
+3. `02-limit-selection.ipynb` (no database, no model). Tries other values of the
+   UQM limits on the development part, selects one setting with a fixed
+   criterion and tests it on misread absent symptoms. It does not change the UQM rules.
 
 ## Layout
 
@@ -31,6 +34,7 @@ uses the same module, `shared/uqm/`.
 - `configs/<name>.json`: the mapping configuration and saved run to use, mapping thresholds by polarity and `min_match`.
 - `results/<config>/<run_id>/results.md`: part evaluated, rule version, limits and all summaries.
 - `results/<config>/<run_id>/uqm-benchmark-results.json`: the same summaries, fingerprints (cases, mapping run, UQM rules, implementation) and a compact record per case; not stored in git.
+- `limit-selection/<config>/<run_id>/`: `results.md` and `limit-selection.json` of notebook 02.
 
 ## Answers and figures
 
@@ -55,6 +59,29 @@ scenario and the mapping outcome per wording. To show what each check
 contributes, the status is decided again without any check, with only the two
 ranking checks (C4 and C5), and with each check left out in turn.
 
+## Limit selection
+
+Among all combinations of the values tried, a setting qualifies if its Reliable
+results are correct at least 99% of the time **in every wording**; of these, the
+one that marks the most correct answers Reliable is selected. Five-fold
+cross-validation over diseases shows whether the selection holds for diseases it
+has not seen.
+
+Two decisions are not left to the criterion. Both were made after a first search
+on the development part, before the test part was used:
+
+- C4 is fixed at 15%; the criterion alone would set it to 0% and switch it off.
+- The limits for absent symptoms keep their stricter values, set by judgement.
+
+The limits of `uqm-rules-v4` come from run `20261222T205510Z-c0acb3e6`.
+
+In the ordinary cases a denied symptom never rules out the target. **Stress
+cases** test that risk separately: the patient truthfully denies a symptom, the
+mapping run reads it as a symptom of the target, and the target is excluded. They
+are chosen because the mapping fails, so they show whether the UQM notices such
+errors, not how often they occur. They are derived when notebook 02 runs and are
+not part of `uqm-cases.json`.
+
 ## Cases
 
 Every disease with at least `min_match` symptoms is a target (424 of 864 with
@@ -75,7 +102,7 @@ the case identifier and the symptom.
 
 Targets are split into development (70%) and test (30%) parts with a fixed
 seed; diseases with identical symptom lists are kept in the same part. UQM
-limits are to be chosen on development cases and reported on test cases.
+limits are selected on development cases and reported on test cases.
 
 ## Configuration `e5-large-baseline`
 
@@ -95,6 +122,8 @@ pipeline uses.
 - Natural wording covers 134 of the 305 symptom concepts linked to diseases;
   other symptoms fall back to the label. Spelling errors are synthetic.
 - Absent symptoms are truthful denials and no case contradicts itself, so
-  polarity conflicts (C3) and uncertain exclusions (C6) are hardly tested.
+  polarity conflicts (C3) and uncertain exclusions (C6) are hardly tested by
+  notebook 01. Notebook 02 tests them on stress cases, most of which use a lower
+  acceptance threshold for absent symptoms (0.90) than the pipeline (0.95).
 - The mapping expressions were already inspected when the mapping thresholds
   were chosen; the mapping dataset's own split is retrospective.

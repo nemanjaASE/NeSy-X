@@ -122,21 +122,33 @@ result directly; they are not checks.
 ## Policy
 
 Thresholds and the rule version are stored in `shared/uqm/policy.json`
-(`uqm-rules-v3`); the checks, severities and status order are fixed in
+(`uqm-rules-v4`); the checks, severities and status order are fixed in
 `checks.py`, `reasons.py` and `assessment.py`.
 
 | Setting | Used by |
 |---|---|
-| `borderline_acceptance`, `ambiguous_mapping_margin` | C2; also C6 (an exclusion is a reason only when its absent symptom is uncertain under these limits). |
+| `borderline_acceptance`, `ambiguous_mapping_margin` | C2, for present symptoms. |
+| `absent_borderline_acceptance`, `absent_ambiguous_mapping_margin` | C2, for absent symptoms; also C6 (an exclusion is a reason only when its absent symptom is uncertain under these limits). |
 | `small_relative_lead` | C4. |
 | `few_matched_symptoms` | C5. |
 | `max_follow_up_symptoms` | Step 4: symptoms per question and diseases compared. Does not affect the status. |
 
-The current values are **provisional**: set by judgement, not fitted to data.
-They are to be selected on development data of a benchmark before results are
-reported. Thresholds on similarity and margin depend on the mapping model and
-its encoding settings. The version is not updated automatically; change it by
-hand whenever a value changes.
+Absent symptoms have separate limits because a misread absent symptom removes a
+disease from the ranking, while a misread present symptom only changes a score.
+
+The current values were set as follows; the test part of the benchmark was not
+used:
+
+| Limits | Value | How were they set? |
+|---|---|---|
+| C2, present symptoms | 0.005 and 0.005 | Selected on the development part of the [UQM benchmark](../../benchmarks/uqm/README.md). |
+| C5 | 3 | Selected in the same way. |
+| C4 | 0.15 | By judgement: the selection criterion alone would switch the check off. |
+| C2 and C6, absent symptoms | 0.02 and 0.03 | By judgement; tested on misread absent symptoms. |
+
+Limits on similarity and margin depend on the mapping model and its encoding
+settings. The version is not updated automatically; change it by hand whenever a
+value changes.
 
 ## Output (`uqm-result-v1`)
 

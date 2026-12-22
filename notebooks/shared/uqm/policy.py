@@ -11,8 +11,12 @@ from ..files import read_json
 POLICY_PATH = Path(__file__).resolve().with_name("policy.json")
 
 THRESHOLDS = {
-    "borderline_acceptance": "A mapping is borderline when its similarity exceeds the acceptance threshold by less than this.",
-    "ambiguous_mapping_margin": "A mapping is ambiguous when the best candidate leads the second by less than this.",
+    "borderline_acceptance": "The mapping of a present symptom is borderline when its similarity exceeds the acceptance "
+                             "threshold by less than this.",
+    "ambiguous_mapping_margin": "The mapping of a present symptom is ambiguous when the best candidate leads the second "
+                                "by less than this.",
+    "absent_borderline_acceptance": "As borderline_acceptance, for an absent symptom.",
+    "absent_ambiguous_mapping_margin": "As ambiguous_mapping_margin, for an absent symptom.",
     "small_relative_lead": "The lead is small when (score 1st - score 2nd) / score 1st is below this.",
     "few_matched_symptoms": "The evidence is thin when the leading disease matches fewer symptoms than this.",
 }

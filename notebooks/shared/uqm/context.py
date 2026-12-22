@@ -25,14 +25,19 @@ def disease_summary(disease: Mapping) -> dict:
 
 
 def mapping_problems(match: Mapping, thresholds: Mapping) -> list[str]:
-    """Describe why an accepted mapping is uncertain; an empty list means it is not."""
+    """Describe why an accepted mapping is uncertain; an empty list means it is not.
+
+    Absent symptoms have their own limits: a misread present symptom changes a
+    score, a misread absent symptom removes a disease from the ranking.
+    """
+    prefix = "absent_" if match["kind"] == "absent" else ""
     problems = []
     excess = match["similarity"] - match["applied_threshold"]
-    if excess < thresholds["borderline_acceptance"]:
+    if excess < thresholds[f"{prefix}borderline_acceptance"]:
         problems.append(f"similarity {match['similarity']:.3f} is only {excess:.3f} above the acceptance threshold "
                         f"{match['applied_threshold']:.2f}")
     margin = match.get("mapping_margin")
-    if margin is not None and margin < thresholds["ambiguous_mapping_margin"]:
+    if margin is not None and margin < thresholds[f"{prefix}ambiguous_mapping_margin"]:
         runner_up = match["candidates"][1]
         problems.append(f"the next candidate '{runner_up['label']}' is only {margin:.3f} lower")
     return problems

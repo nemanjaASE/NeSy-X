@@ -198,7 +198,7 @@ class SensitivityTests(unittest.TestCase):
 
     def test_uncertain_reading_the_leader_depends_on_is_medium(self):
         matches = [match(s, "present", s) for s in ("a", "b")]
-        matches.append(match("sort of c", "present", "c", similarity=0.91, margin=0.01))
+        matches.append(match("sort of c", "present", "c", similarity=0.91, margin=0.002))
         trace, inference = case(matches, [disease("D", 10.0, ["a", "b", "c"], [], 1),
                                           disease("E", 8.0, ["a", "b"], ["z"], 2)])
         inference["knowledge"] = {"symptom_weights": {"c": 5.0, "c-alt": 0.0}}
@@ -229,7 +229,7 @@ class ValidationTests(unittest.TestCase):
 
     def test_policy_file_is_validated(self):
         policy = uqm.load_policy()
-        self.assertEqual(policy["version"], "uqm-rules-v3")
+        self.assertEqual(policy["version"], "uqm-rules-v4")
         broken = copy.deepcopy(policy)
         broken["thresholds"].pop("small_relative_lead")
         with tempfile.TemporaryDirectory() as directory:
@@ -237,6 +237,20 @@ class ValidationTests(unittest.TestCase):
             path.write_text(json.dumps(broken), encoding="utf-8")
             with self.assertRaises(ValueError):
                 uqm.load_policy(path)
+
+
+class PolarityLimitTests(unittest.TestCase):
+    def test_absent_symptoms_have_their_own_limits(self):
+        trace, inference = the_backache_case()
+        policy = uqm.load_policy()
+
+        def checks(**limits):
+            changed = {**policy, "thresholds": {**policy["thresholds"], **limits}}
+            return {c["check"]: c["result"] for c in uqm.assess(trace, inference, policy=changed)["checks"]}
+
+        relaxed = {"borderline_acceptance": 0, "ambiguous_mapping_margin": 0}
+        self.assertEqual(checks(**relaxed)["exclusions"], "flagged")
+        self.assertEqual(checks(**{f"absent_{name}": 0 for name in relaxed})["exclusions"], "passed")
 
 
 class ReportTests(unittest.TestCase):
@@ -262,13 +276,13 @@ class ReportTests(unittest.TestCase):
         self.assertIn("No symptom can help", uqm_report.follow_up_html(results[2]))
         policy = uqm.load_policy()
         steps, limits = uqm_report.steps_html(policy), uqm_report.limits_html(policy)
-        self.assertIn("at least 0.02 above its acceptance threshold", steps)
+        self.assertIn("above its acceptance threshold (present symptoms 0.005, absent 0.02)", steps)
         self.assertEqual(steps.count("<tr"), 4 + 7 + 3 + 4 + 4)
         self.assertIn("fewer than 3 reported symptoms", limits)
-        self.assertIn("less than 20% ahead", limits)
+        self.assertIn("less than 15% ahead", limits)
         self.assertIn("C6 Exclusions", limits)
         self.assertEqual([check.id for check in uqm.CHECKS], list(uqm_report.CHECK_CODES))
-        self.assertEqual(limits.count("<tr"), 1 + 6)
+        self.assertEqual(limits.count("<tr"), 1 + 7)
 
 
 class PipelineNotebookTests(unittest.TestCase):

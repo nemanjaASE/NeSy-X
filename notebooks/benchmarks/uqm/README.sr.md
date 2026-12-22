@@ -22,7 +22,10 @@ koristi isti modul, `shared/uqm/`.
    sačuvanog pokretanja mapiranja i pragova po polaritetu iz konfiguracije,
    rangira bolesti na snimku, pokreće UQM i poredi odgovor sa ciljnom bolešću.
    Jedno pokretanje ocenjuje jedan deo: `development` dok se biraju pragovi UQM-a,
-   `test` samo za konačan rezultat.
+   `test` samo jednom, za konačan rezultat.
+3. `02-limit-selection.ipynb` (bez baze i bez modela). Na razvojnom delu
+   isprobava druge vrednosti pragova UQM-a, bira jedno podešavanje po utvrđenom
+   kriterijumu i proverava ga na pogrešno pročitanim odsutnim simptomima. Ne menja pravila UQM-a.
 
 ## Struktura
 
@@ -31,6 +34,7 @@ koristi isti modul, `shared/uqm/`.
 - `configs/<naziv>.json`: konfiguracija i sačuvano pokretanje mapiranja, pragovi mapiranja po polaritetu i `min_match`.
 - `results/<konfiguracija>/<run_id>/results.md`: ocenjeni deo, verzija pravila, pragovi i svi sažeci.
 - `results/<konfiguracija>/<run_id>/uqm-benchmark-results.json`: isti sažeci, otisci (slučajevi, pokretanje mapiranja, pravila UQM-a, implementacija) i kratak zapis za svaki slučaj; ne čuva se u git-u.
+- `limit-selection/<konfiguracija>/<run_id>/`: `results.md` i `limit-selection.json` iz notebooka 02.
 
 ## Odgovori i pokazatelji
 
@@ -54,6 +58,29 @@ Notebook prikazuje i odgovore iza svakog statusa, iste pokazatelje po
 scenariju i ishod mapiranja po formulaciji. Da bi se video doprinos svake
 provere, status se ponovo određuje bez ijedne provere, samo sa dve provere
 rangiranja (C4 i C5) i bez svake provere pojedinačno.
+
+## Izbor pragova
+
+Od svih kombinacija isprobanih vrednosti, podešavanje zadovoljava uslov ako su
+njegovi rezultati sa statusom Reliable tačni bar 99% puta **u svakoj
+formulaciji**; među njima se bira ono koje najviše tačnih odgovora označi kao
+Reliable. Unakrsna provera sa pet grupa bolesti pokazuje da li izbor važi i za
+bolesti na kojima nije pravljen.
+
+Dve odluke nisu prepuštene kriterijumu. Obe su donete posle prve pretrage na
+razvojnom delu, a pre upotrebe test dela:
+
+- C4 je fiksiran na 15%; sam kriterijum bi ga postavio na 0% i time isključio.
+- Pragovi za odsutne simptome zadržavaju strože vrednosti, postavljene procenom.
+
+Pragovi pravila `uqm-rules-v4` potiču iz pokretanja `20261222T205510Z-c0acb3e6`.
+
+U običnim slučajevima odsutni simptom nikada ne isključuje ciljnu bolest. Taj
+rizik posebno ispituju **stres-slučajevi**: pacijent istinito poriče simptom,
+mapiranje ga pročita kao simptom ciljne bolesti i ona bude isključena. Izabrani
+su baš zato što mapiranje greši, pa pokazuju da li UQM primećuje takve greške, a
+ne koliko su one česte. Nastaju pri pokretanju notebooka 02 i nisu deo datoteke
+`uqm-cases.json`.
 
 ## Slučajevi
 
@@ -94,6 +121,8 @@ ocenjuje isto mapiranje koje koristi pipeline.
 - Prirodne formulacije pokrivaju 134 od 305 pojmova simptoma povezanih sa
   bolestima; ostali simptomi koriste naziv. Slovne greške su veštačke.
 - Odsutni simptomi su istiniti i nijedan slučaj ne protivreči sam sebi, pa se
-  sukobi polariteta (C3) i nesigurna isključenja (C6) jedva testiraju.
+  sukobi polariteta (C3) i nesigurna isključenja (C6) u notebooku 01 jedva
+  testiraju. Notebook 02 ih proverava na stres-slučajevima, od kojih većina koristi
+  niži prag za odsutne simptome (0.90) nego pipeline (0.95).
 - Izrazi za mapiranje su već bili pregledani kada su birani pragovi mapiranja;
   sopstvena podela skupa za mapiranje je retrospektivna.

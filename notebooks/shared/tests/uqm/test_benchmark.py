@@ -248,6 +248,76 @@ class EvaluationTests(unittest.TestCase):
         self.assertEqual({row["cases"] for row in rows.values()}, {3})
 
 
+class LimitTests(unittest.TestCase):
+    CASES = [
+        ("d3", [(f"EXACT_{i}", f"s{i}") for i in range(4)], ()),
+        ("d3", [("PARAPHRASE_2", "s2"), ("EXACT_1", "s1"), ("EXACT_3", "s3")], ()),
+        ("d3", [("TYPO_00", "s0"), ("EXACT_1", "s1"), ("EXACT_2", "s2")], [("EXACT_4", "s4")]),
+        ("d3", [("TYPO_01", "s0"), ("EXACT_1", "s1"), ("EXACT_2", "s2"), ("EXACT_3", "s3")], ()),
+    ]
+
+    def test_profiles_reproduce_the_status_of_the_uqm(self):
+        from shared import uqm
+        policy, compared = uqm.load_policy(), set()
+        for setting in [(0.005, 0.005, 0, 2), (0.02, 0.03, 0.2, 3), (0.06, 0.2, 0.9, 4)]:
+            evaluator = ub.Evaluator(SNAPSHOT, mapping_run(), CONFIG,
+                                     ub.with_limits(policy, dict(zip(ub.LIMITS, setting))))
+            for arguments in self.CASES:
+                record, profile = evaluator.evaluate(case(*arguments)), ub.case_profile(evaluator, case(*arguments))
+                self.assertEqual(profile is None, len(record["leading"]) != 1)
+                if profile:
+                    self.assertEqual(ub.is_reliable(profile, setting), record["status"] == "reliable")
+                    compared.add(record["status"])
+        self.assertEqual(compared, {"reliable", "uncertain"})
+
+    def test_requirement_applies_to_every_wording(self):
+        def profile(wording, lead, correct, weight=1.0):
+            return {"target_uri": "d", "wording": wording, "weight": weight, "correct": correct,
+                    "always_blocked": False, "lead": lead, "matched": 5, "readings": []}
+
+        # Without a lead limit 'natural' is only 50% correct, although all cases together exceed 90%.
+        profiles = [profile("exact", 0.05, True, 20.0), profile("typo", 0.5, True), profile("natural", 0.5, True),
+                    profile("natural", 0.05, False)]
+        grid = {"borderline_acceptance": [0.01], "ambiguous_mapping_margin": [0.01],
+                "small_relative_lead": [0, 0.1], "few_matched_symptoms": [2]}
+        profiles.append(profile("exact", 0.5, True))
+        search = ub.LimitSearch(profiles, grid, {"d": 0})
+        self.assertGreater(search.outcome((0.01, 0.01, 0, 2))["correct_when_reliable"], 0.9)
+        self.assertEqual(search.select(0.9), (0.01, 0.01, 0.1, 2))
+        self.assertEqual(search.select(0.5), (0.01, 0.01, 0, 2))
+        self.assertEqual(search.select(0.5, fixed={"small_relative_lead": 0.1}), (0.01, 0.01, 0.1, 2))
+        self.assertIsNone(ub.LimitSearch(profiles[:1], grid, {"d": 0}).select(0.5))
+
+    def test_misread_denials_exclude_the_target(self):
+        def record(uri, similarity, second):
+            return [{"candidates": [{"uri": uri, "label": uri.upper(), "similarity": similarity},
+                                    {"uri": second, "label": second.upper(), "similarity": similarity - 0.01}]}]
+
+        run = mapping_run()
+        run = {**run, "matches": {**run["matches"], "TYPO_40": record("s2", 0.96, "s4")}}
+        cases = [c for c in build()["cases"] if c["target_uri"] in ("d3", "d4")]
+        denials = ub.misread_denials(SNAPSHOT, mapping_cases(), run, cases, absent_threshold=0.95)
+        mine = [c for c in denials if c["absent"][0]["mapping_case"] == "TYPO_40"]
+        # d4 has s4, so denying it would not be truthful; only d3 qualifies.
+        self.assertEqual([(c["target_uri"], c["denial"], c["dropped"]) for c in mine],
+                         [("d3", "reported", []), ("d3", "unreported", ["s2"])])
+        from shared import uqm
+        evaluator = ub.Evaluator(SNAPSHOT, run, CONFIG, uqm.load_policy())
+        reported, unreported = (evaluator.evaluate(c) for c in mine)
+        self.assertEqual({reported["target_position"], unreported["target_position"]}, {"excluded"})
+        self.assertEqual(reported["checks"]["polarity_conflicts"], "flagged")
+        self.assertEqual(unreported["checks"]["polarity_conflicts"], "passed")
+        self.assertEqual(unreported["checks"]["mapping_confidence"], "flagged")
+        # Without s2 the excluded target would score below the leaders, so only the first case concerns C6.
+        self.assertEqual((reported["checks"]["exclusions"], unreported["checks"]["exclusions"]), ("flagged", "passed"))
+
+    def test_identical_diseases_share_a_fold(self):
+        diseases = [{"uri": f"d{i}", "symptoms": [f"s{i // 2}", "x"]} for i in range(20)]
+        folds = ub.disease_folds(diseases, folds=5, seed=1)
+        self.assertEqual(set(folds.values()), set(range(5)))
+        self.assertTrue(all(folds[f"d{i}"] == folds[f"d{i + 1}"] for i in range(0, 20, 2)))
+
+
 class SaveTests(unittest.TestCase):
     def test_missing_cases_are_restored_only_when_they_match_the_manifest(self):
         built = {"diseases": [], "cases": [{"id": "a"}]}
@@ -328,6 +398,31 @@ class NotebookTests(unittest.TestCase):
         contributions = {(c["variant"], c["check"]): c for c in saved["summary"]["contributions"]}
         for key in ("cases", "reliable_share", "correct_when_reliable", "incorrect_reliable_cases"):
             self.assertEqual(contributions["all", None][key], saved["summary"]["single_leader"][key])
+
+    def test_limit_selection_notebook_runs_on_the_saved_cases(self):
+        notebooks = NOTEBOOKS_DIR
+        if not (notebooks / "benchmarks/uqm/datasets/uqm-cases.json").exists():
+            self.skipTest("Run 00-build-cases.ipynb first.")
+        policy = (notebooks / "shared/uqm/policy.json").read_bytes()
+        notebook = json.loads((notebooks / "benchmarks/uqm/02-limit-selection.ipynb").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as destination:
+            namespace = {}
+            with patch("pathlib.Path.cwd", return_value=notebooks), contextlib.redirect_stdout(io.StringIO()):
+                for cell in notebook["cells"]:
+                    if cell["cell_type"] != "code":
+                        continue
+                    exec(compile("".join(cell["source"]), f"notebook:{cell['id']}", "exec"), namespace)
+                    if re.search(r"^RESULTS_ROOT = ", "".join(cell["source"]), re.M):
+                        namespace["RESULTS_ROOT"] = Path(destination)
+            saved = json.loads(namespace["selection_path"].read_text(encoding="utf-8"))
+            markdown = (namespace["selection_path"].parent / "results.md").read_text(encoding="utf-8")
+        self.assertEqual({c["split"] for c in namespace["cases"]}, {"development"})
+        self.assertTrue(all(w["correct_when_reliable"] >= saved["parameters"]["target"]
+                            for w in saved["summary"]["selected"]["wordings"].values()))
+        self.assertIn("## Current and selected limits", markdown)
+        self.assertIn("## Misread absent symptoms (stress cases)", markdown)
+        self.assertEqual(len(saved["summary"]["misread_denials"]), 12)
+        self.assertEqual((notebooks / "shared/uqm/policy.json").read_bytes(), policy)
 
 
 if __name__ == "__main__":

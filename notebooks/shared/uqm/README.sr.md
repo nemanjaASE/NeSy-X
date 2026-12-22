@@ -120,18 +120,30 @@ rezultata zaključivanja; to nisu provere.
 
 ## Pravila i pragovi
 
-Pragovi i verzija pravila čuvaju se u `shared/uqm/policy.json` (`uqm-rules-v3`);
+Pragovi i verzija pravila čuvaju se u `shared/uqm/policy.json` (`uqm-rules-v4`);
 provere, ozbiljnost i redosled pravila za status su fiksni u `checks.py`, `reasons.py` i `assessment.py`.
 
 | Podešavanje | Koristi ga |
 |---|---|
-| `borderline_acceptance`, `ambiguous_mapping_margin` | C2; i C6 (isključenje je razlog samo kad je odsutni simptom nesiguran po ovim granicama). |
+| `borderline_acceptance`, `ambiguous_mapping_margin` | C2, za prisutne simptome. |
+| `absent_borderline_acceptance`, `absent_ambiguous_mapping_margin` | C2, za odsutne simptome; i C6 (isključenje je razlog samo kad je odsutni simptom nesiguran po ovim granicama). |
 | `small_relative_lead` | C4. |
 | `few_matched_symptoms` | C5. |
 | `max_follow_up_symptoms` | Korak 4: broj simptoma po pitanju i broj bolesti koje se porede. Ne utiče na status. |
 
-Sadašnje vrednosti su **privremene**: postavljene procenom, a ne izvedene iz
-podataka. Biraju se na razvojnom delu benchmarka pre objavljivanja rezultata.
+Odsutni simptomi imaju posebne pragove, jer pogrešno pročitan odsutni simptom
+izbacuje bolest sa liste, a pogrešno pročitan prisutni samo menja rezultat.
+
+Sadašnje vrednosti su postavljene na sledeći način; test deo benchmarka nije
+korišćen:
+
+| Pragovi | Vrednost | Kako su postavljeni? |
+|---|---|---|
+| C2, prisutni simptomi | 0,005 i 0,005 | Izabrani na razvojnom delu [UQM benchmarka](../../benchmarks/uqm/README.sr.md). |
+| C5 | 3 | Izabran na isti način. |
+| C4 | 0,15 | Procenom: sam kriterijum izbora bi isključio proveru. |
+| C2 i C6, odsutni simptomi | 0,02 i 0,03 | Procenom; provereni na pogrešno pročitanim odsutnim simptomima. |
+
 Pragovi za sličnost i razliku zavise od modela za mapiranje i njegovih
 podešavanja. Verzija se ne menja automatski; promeni je ručno kad god se
 promeni neka vrednost.

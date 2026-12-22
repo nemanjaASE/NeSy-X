@@ -68,8 +68,9 @@ def _check_rows(t: Mapping[str, Any]) -> list[dict]:
         "recognition": ("Symptom reading", "Every reported symptom was mapped to an ontology concept.",
                         "Symptom not recognised", ("medium", "low")),
         "mapping_confidence": ("Symptom reading",
-         f"Every mapping is at least {t['borderline_acceptance']} above its acceptance threshold and at least "
-         f"{t['ambiguous_mapping_margin']} ahead of the next candidate.", "Uncertain symptom reading",
+         f"Every mapping is far enough above its acceptance threshold (present symptoms {t['borderline_acceptance']}, "
+         f"absent {t['absent_borderline_acceptance']}) and ahead of the next candidate (present "
+         f"{t['ambiguous_mapping_margin']}, absent {t['absent_ambiguous_mapping_margin']}).", "Uncertain symptom reading",
          ("medium", "low")),
         "polarity_conflicts": ("Symptom reading", "No symptom is reported both present and absent.",
                                "Reported present and absent", ("high",)),
@@ -165,22 +166,26 @@ def steps_html(policy: Record) -> str:
 
 def _limit_rows(policy: Record) -> list[dict]:
     t, follow_up = policy["thresholds"], policy["max_follow_up_symptoms"]
+    absent_checks = f"{check_label('mapping_confidence')}; {check_label('exclusions')}"
     rows = [
         (check_label("mapping_confidence"),
-         f"A mapping is uncertain if its similarity is less than {t['borderline_acceptance']} above the "
+         f"A present symptom is uncertain if its similarity is less than {t['borderline_acceptance']} above the "
          "acceptance threshold.", "borderline_acceptance"),
         (check_label("mapping_confidence"),
-         f"A mapping is uncertain if the next candidate is less than {t['ambiguous_mapping_margin']} below the "
-         "best one.", "ambiguous_mapping_margin"),
+         f"A present symptom is uncertain if the next candidate is less than {t['ambiguous_mapping_margin']} below "
+         "the best one.", "ambiguous_mapping_margin"),
+        (absent_checks,
+         f"An absent symptom is uncertain if its similarity is less than {t['absent_borderline_acceptance']} above "
+         "the acceptance threshold.", "absent_borderline_acceptance"),
+        (absent_checks,
+         f"An absent symptom is uncertain if the next candidate is less than {t['absent_ambiguous_mapping_margin']} "
+         "below the best one.", "absent_ambiguous_mapping_margin"),
         (check_label("lead"),
          f"The lead is small if the leader is less than {t['small_relative_lead']:.0%} ahead of the next disease.",
          "small_relative_lead"),
         (check_label("evidence_amount"),
          f"The evidence is thin if the leader matches fewer than {t['few_matched_symptoms']} reported symptoms.",
          "few_matched_symptoms"),
-        (check_label("exclusions"),
-         "An exclusion is a reason only if the absent symptom that caused it is uncertain under the two C2 "
-         "limits.", "borderline_acceptance, ambiguous_mapping_margin"),
         ("Step 4 · Ask",
          f"Each question lists at most {follow_up} symptoms and compares at most {follow_up} diseases.",
          "max_follow_up_symptoms"),
