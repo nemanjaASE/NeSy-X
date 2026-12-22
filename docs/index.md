@@ -58,7 +58,8 @@ Symptom nodes are enriched with Information Content (IC) weights and vector repr
 1. **Symptom extraction:** a large language model identifies present and explicitly negated symptoms in the user's text.
 2. **Semantic mapping:** extracted expressions are mapped to SYMP concepts using vector representations and a configurable cosine-similarity threshold.
 3. **Symbolic reasoning:** graph queries retrieve candidate diseases, which are scored using matched symptom weights and square-root normalization. A negated-symptom filter separates included and excluded candidates.
-4. **Explanation generation:** the XAI layer uses structured symbolic results to explain the ranking and filtering decisions.
+4. **Uncertainty quantification:** a rule-based module checks how far the ranking can be trusted and returns a status with its reasons and follow-up questions. It does not change the ranking. This step is implemented in the research notebooks; it is not yet part of the backend or the workflow diagram.
+5. **Explanation generation:** the XAI layer uses structured symbolic results to explain the ranking and filtering decisions.
 
 The language model is not used as a standalone diagnostic mechanism. Candidate retrieval, scoring, and filtering are based on the knowledge graph and explicitly defined processing rules.
 

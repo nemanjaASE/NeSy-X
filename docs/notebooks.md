@@ -5,7 +5,7 @@ nav_order: 4
 
 # 📚 Notebook Directory & Workflow
 
-The notebooks in this directory live in two folders: `pipeline/` (the actual NeSy-X workflow, split into `preparation/` and `execution/` phases matching the framework's own two-phase design) and `demos/` (standalone visual aids that are not part of the framework's execution flow).
+The notebooks in this directory live in three folders: `pipeline/` (the actual NeSy-X workflow, split into `preparation/` and `execution/` phases matching the framework's own two-phase design), `benchmarks/` (evaluation of individual stages on fixed datasets) and `demos/` (standalone visual aids that are not part of the framework's execution flow). Code used by more than one notebook lives in `shared/`.
 
 ## ⚙️ 1. `pipeline/preparation/` — Data Enrichment
 These notebooks must be executed to "bake" the logic and weights into the Neo4j graph. Run these if you are not using a pre-configured database dump.
@@ -17,7 +17,7 @@ These notebooks must be executed to "bake" the logic and weights into the Neo4j 
 
 ## 🧪 2. `pipeline/execution/` — Layer Demonstrations (Individual Components)
 
-These notebooks are used for research, validation, and testing each layer of the NeSy framework in isolation, reading fixtures from `execution/tests/`. They do not modify the database, and are numbered in the same order as the framework's Execution Phase steps.
+These notebooks demonstrate each layer of the NeSy framework. They do not modify the database, and are numbered in the same order as the framework's Execution Phase steps. Notebooks 02–04 process one case and pass their results on through `execution/results/`, so run them in order. Notebooks 01 and 05 run on fixtures from `execution/tests/`.
 
 - `execution/01-nlp-llm.ipynb` (Neural Layer)
 
@@ -37,13 +37,26 @@ These notebooks are used for research, validation, and testing each layer of the
 
   - **Action**: Loads the symptoms mapped by `02-semantic-mapping.ipynb` and executes the IC-weighted, normalized scoring query against Neo4j to rank candidate diseases.
 
-- `execution/04-xai-llm.ipynb` (Neural Layer)
+- `execution/04-uncertainty-quantification.ipynb` (Uncertainty Quantification Module)
+
+  - **Focus**: How far the ranking can be trusted.
+
+  - **Action**: Reads the mapping trace from `02-semantic-mapping.ipynb` and the inference result from `03-inference-and-scoring.ipynb` and assesses the case in four steps: *Check*, *Grade*, *Decide* and *Ask*. Saves a status (reliable, uncertain, cannot distinguish or insufficient evidence) with its reasons and follow-up questions. It does not change the ranking.
+
+- `execution/05-xai-llm.ipynb` (Neural Layer)
 
   - **Focus**: Clinical transparency.
 
-  - **Action**: Takes raw inference results and generates natural language explanations, bridging the gap between numbers and human-readable diagnostics.
+  - **Action**: Takes raw inference results from saved test cases and generates natural language explanations. It does not read the uncertainty result of notebook 04 yet.
 
-## 🎨 3. `demos/` — Visual Aids
+## 📊 3. `benchmarks/` — Stage Evaluation
+
+Benchmarks evaluate one stage on a fixed dataset, independently of the single-case pipeline.
+
+- `benchmarks/semantic-mapping/` — compares embedding models and selects acceptance thresholds for symptom mapping.
+- `benchmarks/disease-inference/` — evaluates disease ranking and the absent-symptom filter on a frozen snapshot of the graph, reporting ties and abstentions explicitly.
+
+## 🎨 4. `demos/` — Visual Aids
 
 Standalone notebooks that support exploration and reporting but are not required to run the framework.
 

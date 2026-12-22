@@ -14,6 +14,9 @@ nav_order: 8
 
 ---
 
+{: .note }
+This page documents the evaluation from the master's thesis. Its test set and result files are no longer in the working tree; they remain available [in the repository history](https://github.com/nemanjaASE/NeSy-X/tree/40527374813d9886993e7e3d1f970d3891e9fe54/notebooks/pipeline/execution/tests/embeddings-test). Current results come from the [semantic mapping benchmark](https://github.com/nemanjaASE/NeSy-X/tree/main/notebooks/benchmarks/semantic-mapping), which uses a different test set, so the numbers are not directly comparable.
+
 ## 📋 Overview
 
 This section documents the evaluation of the embedding layer used in the **NeSy-X framework**. The embedding layer is responsible for generating vector representations of symptoms, which are then used for semantic mapping (cosine similarity) against symptom concepts stored in the knowledge graph.

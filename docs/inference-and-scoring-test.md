@@ -14,6 +14,9 @@ nav_order: 9
 
 ---
 
+{: .note }
+This page documents the evaluation from the master's thesis. Its query, test set and result files are no longer in the working tree; they remain available [in the repository history](https://github.com/nemanjaASE/NeSy-X/tree/40527374813d9886993e7e3d1f970d3891e9fe54/notebooks/pipeline/execution/tests/inference-and-scoring-test). Current results come from the [disease inference benchmark](https://github.com/nemanjaASE/NeSy-X/tree/main/notebooks/benchmarks/disease-inference). The query used here did not define an order for diseases with equal scores, so the Hit@k values below depend on how ties happened to be ordered; the benchmark reports ties separately.
+
 ## 📋 Overview
 
 This section documents the evaluation of the inference and scoring layer used in the NeSy-X framework. This layer receives symptoms that have already been extracted and semantically mapped to ontology concepts. It then queries the knowledge graph, identifies candidate diseases, applies symptom-based scoring, and separates diseases that are inconsistent with explicitly negated symptoms.
@@ -67,7 +70,7 @@ The `cypher-query.cyp` Cypher query was used. The test results are located in:
 
 | SCENARIO | TOTAL | Hit@1 | Hit@3 | Hit@5 |
 |---|---|---|---|---|
-| Full match (all symptoms) | 424 | 362 (85.4%) | 390 (92.0%) | 395 (93.5%) |
+| Full match (all symptoms) | 424 | 362 (85.4%) | 390 (92.0%) | 395 (93.2%) |
 | Partial match (drop=1) | 424 | 243 (57.3%) | 287 (67.7%) | 302 (71.2%) |
 | Partial match (drop=2) | 308 | 154 (50.0%) | 194 (63.0%) | 209 (67.9%) |
 
@@ -104,7 +107,7 @@ The test results are located in `inference-exclusion-test.json`.
 
 ## ✅ Conclusion
 
-**Full Match** achieves a Hit@1 of 85.4% and Hit@5 of 93.5%, which is a strong result for a purely symbolic ranker with no machine learning component. Zero no-result cases confirm that IC-weighted scoring and normalization work correctly across the entire test set.
+**Full Match** achieves a Hit@1 of 85.4% and Hit@5 of 93.2%, which is a strong result for a purely symbolic ranker with no machine learning component. Zero no-result cases confirm that IC-weighted scoring and normalization work correctly across the entire test set.
 
 **Partial Match (Drop=1)** shows an expected drop — Hit@1 falls to 57.3%, but a notable observation is that 116 out of 424 cases return no results. This occurs because some diseases have only 2 symptoms in the ontology, so removing one symptom causes them to fall below the `MIN_MATCH=2` threshold. The drop in Hit@1 is therefore not purely a ranking issue — it is partly a consequence of the minimum match threshold design decision.
 
