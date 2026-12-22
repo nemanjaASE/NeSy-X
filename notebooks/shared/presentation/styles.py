@@ -39,6 +39,7 @@ REPORT_CSS = """
 .nesy-result .badge.neutral{color:#64748b;background:#edf1f5}
 .nesy-result .text-cell{text-align:left;white-space:normal;overflow-wrap:anywhere}
 .nesy-result .number-cell{text-align:right}
+.nesy-result .nowrap{white-space:nowrap;overflow-wrap:normal}
 .nesy-result .context,.nesy-result .notes{overflow-wrap:anywhere}
 .nesy-result .empty{text-align:center;color:#64748b;padding:20px}
 .nesy-result .report-section{border-top:1px solid #dbe3ec;padding-top:14px;margin-top:22px}

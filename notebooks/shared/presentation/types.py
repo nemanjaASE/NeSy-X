@@ -29,6 +29,7 @@ class ColumnSpec(TypedDict):
     numerator_key: NotRequired[str]
     denominator_key: NotRequired[str]
     help: NotRequired[str]
+    nowrap: NotRequired[bool]
 
 
 class TableSpec(TypedDict):

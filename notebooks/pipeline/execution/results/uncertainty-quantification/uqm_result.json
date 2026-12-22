@@ -1,0 +1,187 @@
+{
+  "schema_version": "uqm-result-v1",
+  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
+  "created_at": "2026-12-22T19:46:41.762955+00:00",
+  "sources": {
+    "mapping_trace": "pipeline/execution/results/semantic-mapping/mapping_trace.json",
+    "inference_result": "pipeline/execution/results/inference-and-scoring/inference_result.json",
+    "inference_sha256": "14539db81f53214a4d8a38e97d3455871d0b575607eea038a788f0f06c7d8370"
+  },
+  "inputs": {
+    "mapping_sha256": "c436e327672f11627041d4a4c78413e5aea20d84bb6dba798fbc6611ea0e1c6f",
+    "inference_query_sha256": "3dfa25b4396ad9e2072a226c7cf37711a4de6796d7f8b1863ca5c7244301aeb5",
+    "knowledge_available": true
+  },
+  "policy": {
+    "version": "uqm-rules-v3",
+    "status": "provisional",
+    "thresholds": {
+      "borderline_acceptance": 0.02,
+      "ambiguous_mapping_margin": 0.03,
+      "small_relative_lead": 0.2,
+      "few_matched_symptoms": 3
+    }
+  },
+  "status": "uncertain",
+  "status_label": "Uncertain",
+  "status_description": "A disease leads, but at least one check found a reason for doubt.",
+  "leading": [
+    {
+      "disease": "septicemic plague",
+      "uri": "http://purl.obolibrary.org/obo/DOID_3481",
+      "rank": "1",
+      "normalized_score": 9.551344529675944
+    }
+  ],
+  "alternatives": [
+    {
+      "disease": "ornithosis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_11262",
+      "rank": "2–3",
+      "normalized_score": 8.298574911099262
+    },
+    {
+      "disease": "Haverhill fever",
+      "uri": "http://purl.obolibrary.org/obo/DOID_13238",
+      "rank": "2–3",
+      "normalized_score": 8.298574911099262
+    },
+    {
+      "disease": "schistosomiasis",
+      "uri": "http://purl.obolibrary.org/obo/DOID_1395",
+      "rank": "4",
+      "normalized_score": 7.088274215940986
+    }
+  ],
+  "reasons": [
+    {
+      "id": "exclusion_changes_leader",
+      "severity": "high",
+      "message": "Korean hemorrhagic fever (10.42) would rank above the current leader, but was ruled out by an uncertain reading of an absent symptom: 'back pain' → 'backache'.",
+      "evidence": {
+        "excluded_disease": "Korean hemorrhagic fever",
+        "excluded_score": 10.419075212049162,
+        "leader_score": 9.551344529675944,
+        "blocking_symptoms": [
+          "backache"
+        ],
+        "uncertain_readings": [
+          "back pain"
+        ]
+      }
+    },
+    {
+      "id": "uncertain_mapping",
+      "severity": "medium",
+      "message": "'back pain' (absent) was read as 'backache', but similarity 0.960 is only 0.010 above the acceptance threshold 0.95 and the next candidate 'muscle pain' is only 0.030 lower. Without this reading, Korean hemorrhagic fever would rank first.",
+      "evidence": {
+        "input_symptom": "back pain",
+        "kind": "absent",
+        "mapped_symptom": "backache",
+        "similarity": 0.9597937028457459,
+        "applied_threshold": 0.95,
+        "mapping_margin": 0.02984009660730258,
+        "runner_up": "muscle pain",
+        "could_change_leader": true,
+        "alternative_reading": null,
+        "new_leader": "Korean hemorrhagic fever"
+      }
+    },
+    {
+      "id": "small_lead",
+      "severity": "medium",
+      "message": "The leading disease is only 13% ahead of the next (9.55 vs 8.30).",
+      "evidence": {
+        "score_first": 9.551344529675944,
+        "score_second": 8.298574911099262,
+        "relative_lead": 0.13116159873453814,
+        "next_diseases": [
+          "ornithosis",
+          "Haverhill fever"
+        ]
+      }
+    },
+    {
+      "id": "unexplained_symptoms",
+      "severity": "low",
+      "message": "2 of 6 reported symptoms are not part of the leading disease: rash, bloodshot eye.",
+      "evidence": {
+        "symptoms": [
+          "rash",
+          "bloodshot eye"
+        ],
+        "linked_to_no_disease": []
+      }
+    }
+  ],
+  "checks": [
+    {
+      "check": "recognition",
+      "description": "Every reported symptom was recognised.",
+      "result": "passed"
+    },
+    {
+      "check": "mapping_confidence",
+      "description": "Every recognised symptom was read with a clear margin.",
+      "result": "flagged"
+    },
+    {
+      "check": "polarity_conflicts",
+      "description": "No symptom was reported both present and absent.",
+      "result": "passed"
+    },
+    {
+      "check": "lead",
+      "description": "The leading disease is clearly ahead of the next one.",
+      "result": "flagged"
+    },
+    {
+      "check": "evidence_amount",
+      "description": "The leading disease is supported by enough matching symptoms.",
+      "result": "passed"
+    },
+    {
+      "check": "exclusions",
+      "description": "No uncertainly ruled-out disease would outrank the leader.",
+      "result": "flagged"
+    },
+    {
+      "check": "explained_symptoms",
+      "description": "The leading disease explains every reported symptom.",
+      "result": "flagged"
+    }
+  ],
+  "follow_up": [
+    {
+      "type": "confirm_absent",
+      "ask_about": [
+        "back pain"
+      ],
+      "why": "If this symptom is in fact present, Korean hemorrhagic fever would rank first."
+    },
+    {
+      "type": "support_leader",
+      "ask_about": [
+        "hemorrhage into skin",
+        "prostration"
+      ],
+      "why": "These symptoms of septicemic plague were not reported."
+    },
+    {
+      "type": "distinguish",
+      "disease": "ornithosis",
+      "ask_about": [
+        "headache"
+      ],
+      "why": "Only ornithosis has these symptoms among septicemic plague, ornithosis, Haverhill fever."
+    },
+    {
+      "type": "distinguish",
+      "disease": "Haverhill fever",
+      "ask_about": [
+        "joint pain"
+      ],
+      "why": "Only Haverhill fever has these symptoms among septicemic plague, ornithosis, Haverhill fever."
+    }
+  ]
+}

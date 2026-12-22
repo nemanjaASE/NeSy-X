@@ -70,6 +70,12 @@ def _cell(row: Mapping[str, Any], column: ColumnSpec) -> str:
     return body
 
 
+def _cell_class(column: Mapping[str, Any]) -> str:
+    """Alignment class of a column; ``nowrap`` keeps short labels such as codes and badges on one line."""
+    align = "text-cell" if column.get("format", "text") in {"text", "badges"} else "number-cell"
+    return f"{align} nowrap" if column.get("nowrap") else align
+
+
 def _table(spec: TableSpec, *, show_heading: bool = True) -> str:
     """Render a table fragment for inclusion in a shared report container."""
     columns = spec["columns"]
@@ -81,7 +87,7 @@ def _table(spec: TableSpec, *, show_heading: bool = True) -> str:
         if not isinstance(kind, str) or kind not in _FORMATS:
             raise ValueError(f"Unsupported column format: {column.get('format')!r}.")
         tooltip = escape(str(column.get("help", column["label"])))
-        align = "text-cell" if column.get("format", "text") in {"text", "badges"} else "number-cell"
+        align = _cell_class(column)
         headings.append(f'<th scope="col" class="{align}" title="{tooltip}">{escape(column["label"])}</th>')
     body = []
     for row in spec["rows"]:
@@ -94,7 +100,7 @@ def _table(spec: TableSpec, *, show_heading: bool = True) -> str:
         for index, column in enumerate(columns):
             tag = "th" if index == 0 else "td"
             scope = ' scope="row"' if index == 0 else ""
-            align = "text-cell" if column.get("format", "text") in {"text", "badges"} else "number-cell"
+            align = _cell_class(column)
             cells.append(f'<{tag}{scope} class="{align}">{_cell(row, column)}</{tag}>')
         body.append(f'<tr{row_class}>{"".join(cells)}</tr>')
     if not body:
