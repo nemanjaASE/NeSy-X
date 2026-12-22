@@ -82,6 +82,23 @@ are chosen because the mapping fails, so they show whether the UQM notices such
 errors, not how often they occur. They are derived when notebook 02 runs and are
 not part of `uqm-cases.json`.
 
+## Final result
+
+The rules `uqm-rules-v4` were committed before the test part was evaluated once
+(run `20261222T210617Z-7605ff74`). Cases with a single leading disease:
+
+| | Development | Test |
+|---|---:|---:|
+| Cases (incorrect) | 5,225 (559) | 2,707 (223) |
+| Correct without the UQM | 90.79% | 92.34% |
+| Correct when Reliable | 99.96% | 99.96% |
+| Lowest of the three wordings | 99.82% | 99.81% |
+| Incorrect answers marked Reliable (cases) | 2 | 2 |
+| Correct answers marked Reliable | 59.4% | 61.1% |
+
+Of all test cases, including ties and cases without an answer, 35.6% are marked
+Reliable. No test case was flagged by C3 or C6; see Limitations.
+
 ## Cases
 
 Every disease with at least `min_match` symptoms is a target (424 of 864 with

@@ -82,6 +82,24 @@ su baš zato što mapiranje greši, pa pokazuju da li UQM primećuje takve greš
 ne koliko su one česte. Nastaju pri pokretanju notebooka 02 i nisu deo datoteke
 `uqm-cases.json`.
 
+## Konačan rezultat
+
+Pravila `uqm-rules-v4` su commitovana pre nego što je test deo ocenjen, jednom
+(pokretanje `20261222T210617Z-7605ff74`). Slučajevi sa jednom vodećom bolešću:
+
+| | Razvojni deo | Test deo |
+|---|---:|---:|
+| Slučajevi (netačni) | 5.225 (559) | 2.707 (223) |
+| Tačno bez UQM-a | 90,79% | 92,34% |
+| Tačno kad je Reliable | 99,96% | 99,96% |
+| Najniže od tri formulacije | 99,82% | 99,81% |
+| Netačni odgovori označeni kao Reliable (slučajevi) | 2 | 2 |
+| Tačni odgovori označeni kao Reliable | 59,4% | 61,1% |
+
+Od svih test slučajeva, uključujući izjednačene i one bez odgovora, 35,6% dobija
+Reliable. Provere C3 i C6 nisu reagovale ni na jednom test slučaju; videti
+Ograničenja.
+
 ## Slučajevi
 
 Svaka bolest sa bar `min_match` simptoma je cilj (424 od 864 za `min_match = 2`;
