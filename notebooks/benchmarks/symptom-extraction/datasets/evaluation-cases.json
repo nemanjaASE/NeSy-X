@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "EVAL_001",
+    "group": "everyday",
+    "text": "My nose is completely blocked and I keep sneezing.",
+    "present": [
+      "nasal congestion",
+      "sneezing"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_002",
+    "group": "everyday",
+    "text": "I threw up twice this morning and I still feel sick to my stomach.",
+    "present": [
+      "vomiting",
+      "nausea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_003",
+    "group": "everyday",
+    "text": "It burns every time I pee and I have to go constantly.",
+    "present": [
+      "dysuria",
+      "urinary frequency"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_004",
+    "group": "everyday",
+    "text": "My knee hurts whenever I climb the stairs, and my shoulder has been aching too.",
+    "present": [
+      "knee pain",
+      "shoulder pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_005",
+    "group": "everyday",
+    "text": "I wake up drenched in sweat and I've lost about six kilos since summer.",
+    "present": [
+      "night sweats",
+      "weight loss"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_006",
+    "group": "everyday",
+    "text": "My voice has gone all raspy and my throat is sore.",
+    "present": [
+      "hoarseness",
+      "pharynx inflammation"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_007",
+    "group": "everyday",
+    "text": "I keep burping after meals and I get a burning feeling rising behind my breastbone.",
+    "present": [
+      "belching",
+      "pyrosis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_008",
+    "group": "everyday",
+    "text": "My hands go numb at night and I get pins and needles in my fingers.",
+    "present": [
+      "hypoesthesia",
+      "paresthesia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_009",
+    "group": "everyday",
+    "text": "Everything looks blurry and I keep losing my balance.",
+    "present": [
+      "blurred vision",
+      "loss of balance"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_010",
+    "group": "everyday",
+    "text": "My nose has bled three times today.",
+    "present": [
+      "epistaxis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_011",
+    "group": "everyday",
+    "text": "I haven't been able to go to the toilet properly for a week and I'm full of gas.",
+    "present": [
+      "constipation",
+      "flatulence"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_012",
+    "group": "everyday",
+    "text": "My ear hurts and I can hear a constant buzzing.",
+    "present": [
+      "earache",
+      "tinnitus"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_013",
+    "group": "everyday",
+    "text": "I can't taste anything since Monday, and my nose is stuffed up.",
+    "present": [
+      "ageusia",
+      "nasal congestion"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_014",
+    "group": "everyday",
+    "text": "My calf keeps cramping up at night.",
+    "present": [
+      "leg cramp"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_015",
+    "group": "everyday",
+    "text": "There's a whistling sound when I breathe and I'm short of breath.",
+    "present": [
+      "wheezing",
+      "dyspnea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_016",
+    "group": "everyday",
+    "text": "My hair is coming out in clumps and I feel tired all day.",
+    "present": [
+      "hair loss",
+      "fatigue"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_017",
+    "group": "everyday",
+    "text": "My tooth is killing me and my gums bleed when I brush.",
+    "present": [
+      "toothache",
+      "gum bleeding"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_018",
+    "group": "everyday",
+    "text": "I passed out in the kitchen yesterday, and I've been confused since then.",
+    "present": [
+      "syncope",
+      "confusion"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_019",
+    "group": "everyday",
+    "text": "I keep forgetting things and I can't concentrate at work.",
+    "present": [
+      "memory loss",
+      "concentration difficulty"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_020",
+    "group": "everyday",
+    "text": "My legs are swollen and I get up to pee four times a night.",
+    "present": [
+      "leg swelling",
+      "nocturia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_021",
+    "group": "denied",
+    "text": "I have a wet cough, but I'm not short of breath and I don't have a fever.",
+    "present": [
+      "wet cough"
+    ],
+    "optional": [],
+    "absent": [
+      "dyspnea",
+      "fever"
+    ]
+  },
+  {
+    "id": "EVAL_022",
+    "group": "denied",
+    "text": "My back hurts. I haven't noticed any blood in my urine and it doesn't burn when I pee.",
+    "present": [
+      "backache"
+    ],
+    "optional": [],
+    "absent": [
+      "hematuria",
+      "dysuria"
+    ]
+  },
+  {
+    "id": "EVAL_023",
+    "group": "denied",
+    "text": "No chest pain, no palpitations, just terrible dizziness when I stand up.",
+    "present": [
+      "dizziness"
+    ],
+    "optional": [],
+    "absent": [
+      "chest pain",
+      "palpitation"
+    ]
+  },
+  {
+    "id": "EVAL_024",
+    "group": "denied",
+    "text": "I've been constipated since Friday. I'm not vomiting and my stomach isn't bloated.",
+    "present": [
+      "constipation"
+    ],
+    "optional": [],
+    "absent": [
+      "vomiting",
+      "bloating"
+    ]
+  },
+  {
+    "id": "EVAL_025",
+    "group": "denied",
+    "text": "I have never had seizures. What bothers me is the trembling in my hands.",
+    "present": [
+      "tremor"
+    ],
+    "optional": [],
+    "absent": [
+      "seizure"
+    ]
+  },
+  {
+    "id": "EVAL_026",
+    "group": "denied",
+    "text": "My joints hurt in the morning, but I have no rash and no muscle pain.",
+    "present": [
+      "joint pain"
+    ],
+    "optional": [],
+    "absent": [
+      "rash",
+      "muscle pain"
+    ]
+  },
+  {
+    "id": "EVAL_027",
+    "group": "denied",
+    "text": "The headache is back. I'm not nauseous, and light doesn't bother me.",
+    "present": [
+      "headache"
+    ],
+    "optional": [],
+    "absent": [
+      "nausea",
+      "photophobia"
+    ]
+  },
+  {
+    "id": "EVAL_028",
+    "group": "denied",
+    "text": "My legs feel weak, without any numbness or tingling.",
+    "present": [
+      "leg weakness"
+    ],
+    "optional": [],
+    "absent": [
+      "hypoesthesia",
+      "paresthesia"
+    ]
+  },
+  {
+    "id": "EVAL_029",
+    "group": "denied",
+    "text": "My nose is stuffed up, but I can still taste my food.",
+    "present": [
+      "nasal congestion"
+    ],
+    "optional": [],
+    "absent": [
+      "ageusia"
+    ]
+  },
+  {
+    "id": "EVAL_030",
+    "group": "denied",
+    "text": "Neither fever nor chills, only a dry cough that won't go away.",
+    "present": [
+      "dry cough"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "chills"
+    ]
+  },
+  {
+    "id": "EVAL_031",
+    "group": "denied",
+    "text": "I've got diarrhea. There's no blood in it and I haven't thrown up.",
+    "present": [
+      "diarrhea"
+    ],
+    "optional": [],
+    "absent": [
+      "bloody stool",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "EVAL_032",
+    "group": "denied",
+    "text": "My eyes keep watering, but my vision isn't blurry and they aren't red.",
+    "present": [
+      "excessive tearing"
+    ],
+    "optional": [],
+    "absent": [
+      "blurred vision",
+      "bloodshot eye"
+    ]
+  },
+  {
+    "id": "EVAL_033",
+    "group": "denied",
+    "text": "I'm exhausted, yet I sleep fine and my appetite is normal.",
+    "present": [
+      "exhaustion"
+    ],
+    "optional": [],
+    "absent": [
+      "insomnia",
+      "loss of appetite"
+    ]
+  },
+  {
+    "id": "EVAL_034",
+    "group": "denied",
+    "text": "My temperature is normal, but my throat is very sore.",
+    "present": [
+      "pharynx inflammation"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "EVAL_035",
+    "group": "denied",
+    "text": "I have a rash on my belly that doesn't itch at all.",
+    "present": [
+      "rash"
+    ],
+    "optional": [],
+    "absent": [
+      "itching"
+    ]
+  },
+  {
+    "id": "EVAL_036",
+    "group": "denied",
+    "text": "I lost my appetite. I haven't lost any weight and I don't have stomach pain.",
+    "present": [
+      "loss of appetite"
+    ],
+    "optional": [],
+    "absent": [
+      "weight loss",
+      "abdominal pain"
+    ]
+  },
+  {
+    "id": "EVAL_037",
+    "group": "denied",
+    "text": "My heart pounds at night, but I've never fainted and my chest doesn't hurt.",
+    "present": [
+      "palpitation"
+    ],
+    "optional": [],
+    "absent": [
+      "syncope",
+      "chest pain"
+    ]
+  },
+  {
+    "id": "EVAL_038",
+    "group": "denied",
+    "text": "I'm not dizzy and I'm not confused, I just have a terrible ringing in my ears.",
+    "present": [
+      "tinnitus"
+    ],
+    "optional": [],
+    "absent": [
+      "dizziness",
+      "confusion"
+    ]
+  },
+  {
+    "id": "EVAL_039",
+    "group": "denied",
+    "text": "No cough, no runny nose, no sore throat, only a high fever since last night.",
+    "present": [
+      "high fever"
+    ],
+    "optional": [],
+    "absent": [
+      "cough",
+      "rhinorrhea",
+      "pharynx inflammation"
+    ]
+  },
+  {
+    "id": "EVAL_040",
+    "group": "denied",
+    "text": "I feel perfectly fine: no pain, no fever, no cough.",
+    "present": [],
+    "optional": [],
+    "absent": [
+      "pain",
+      "fever",
+      "cough"
+    ]
+  },
+  {
+    "id": "EVAL_041",
+    "group": "context",
+    "text": "My son has a fever and I have a headache.",
+    "present": [
+      "headache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_042",
+    "group": "context",
+    "text": "My wife has been vomiting all night. I have stomach cramps.",
+    "present": [
+      "abdominal cramp"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_043",
+    "group": "context",
+    "text": "I had pneumonia as a child, with terrible coughing. Now my ear hurts.",
+    "present": [
+      "earache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_044",
+    "group": "context",
+    "text": "Last year I had a rash after taking antibiotics. Today my joints hurt.",
+    "present": [
+      "joint pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_045",
+    "group": "context",
+    "text": "My father died of a heart attack. I've been having chest pain since yesterday.",
+    "present": [
+      "chest pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_046",
+    "group": "context",
+    "text": "I'm afraid I'll get diarrhea when I travel. Right now I'm constipated.",
+    "present": [
+      "constipation"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_047",
+    "group": "context",
+    "text": "The leaflet says this medicine can cause dizziness. I took it because of back pain.",
+    "present": [
+      "backache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_048",
+    "group": "context",
+    "text": "My colleague keeps sneezing next to me. My own nose is blocked.",
+    "present": [
+      "nasal congestion"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_049",
+    "group": "context",
+    "text": "As a teenager I often fainted. These days I just can't fall asleep.",
+    "present": [
+      "insomnia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_050",
+    "group": "context",
+    "text": "My daughter's throat is sore and she can't swallow. I feel healthy.",
+    "present": [],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_051",
+    "group": "context",
+    "text": "What should I do if I get short of breath? At the moment I have a dry cough.",
+    "present": [
+      "dry cough"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_052",
+    "group": "context",
+    "text": "My grandmother had jaundice. I've noticed that my urine is very dark.",
+    "present": [
+      "dark urine"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_053",
+    "group": "context",
+    "text": "Two years ago I had bad diarrhea in Egypt. Now I have a fever.",
+    "present": [
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_054",
+    "group": "context",
+    "text": "My neighbour has shingles with blisters. My arm is itching.",
+    "present": [
+      "itching"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_055",
+    "group": "context",
+    "text": "I read that a stiff neck can mean meningitis. I have a headache and a fever.",
+    "present": [
+      "headache",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_056",
+    "group": "context",
+    "text": "My husband snores and is tired all day. I have palpitations.",
+    "present": [
+      "palpitation"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_057",
+    "group": "context",
+    "text": "My brother has asthma and wheezes a lot. I've been coughing since Sunday.",
+    "present": [
+      "cough"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_058",
+    "group": "context",
+    "text": "The dentist warned me about bleeding gums. My tooth hurts.",
+    "present": [
+      "toothache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_059",
+    "group": "context",
+    "text": "Can stress cause hair loss? I feel anxious all the time.",
+    "present": [
+      "anxiety"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_060",
+    "group": "context",
+    "text": "My roommate has the flu with fever, chills and muscle pain. I feel fine so far.",
+    "present": [],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_061",
+    "group": "long",
+    "text": "It started on Monday with a sore throat. By Wednesday I had a fever and chills, and since last night I've also been coughing. I've been drinking tea with honey, but it hasn't helped much.",
+    "present": [
+      "pharynx inflammation",
+      "fever",
+      "chills",
+      "cough"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_062",
+    "group": "long",
+    "text": "I work in a warehouse and lift heavy boxes every day. For about two weeks my back has been hurting, and now my legs feel weak. I also get pins and needles in my left foot. I haven't had any fever.",
+    "present": [
+      "backache",
+      "leg weakness",
+      "paresthesia"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "EVAL_063",
+    "group": "long",
+    "text": "After dinner at a new restaurant, my stomach started to hurt. An hour later I was vomiting, and during the night I got diarrhea. I still feel nauseous, but I don't have a fever.",
+    "present": [
+      "abdominal pain",
+      "vomiting",
+      "diarrhea",
+      "nausea"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "EVAL_064",
+    "group": "long",
+    "text": "I'm 67 and I take pills for blood pressure. For the last month I get out of breath when I climb one flight of stairs, and my legs swell up by the evening. At night I can't breathe when I lie flat, so I sleep on three pillows. I have no chest pain.",
+    "present": [
+      "dyspnea",
+      "leg swelling",
+      "orthopnea"
+    ],
+    "optional": [],
+    "absent": [
+      "chest pain"
+    ]
+  },
+  {
+    "id": "EVAL_065",
+    "group": "long",
+    "text": "My doctor changed my medication in October. Since then I've had a dry mouth and I'm constipated. My vision gets blurry when I read, and I feel drowsy in the afternoon.",
+    "present": [
+      "dry mouth",
+      "constipation",
+      "blurred vision",
+      "drowsiness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_066",
+    "group": "long",
+    "text": "We came back from a hiking trip ten days ago. First I noticed a rash on my thigh, then my joints started hurting. Now I have a headache and I'm tired all the time. My girlfriend, who was with me, has no problems.",
+    "present": [
+      "rash",
+      "joint pain",
+      "headache",
+      "fatigue"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_067",
+    "group": "long",
+    "text": "I've been under a lot of pressure at work. I can't fall asleep, my heart races in the evening and my hands shake. I'm anxious before every meeting. I've also lost my appetite.",
+    "present": [
+      "insomnia",
+      "palpitation",
+      "tremor",
+      "anxiety",
+      "loss of appetite"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_068",
+    "group": "long",
+    "text": "I was perfectly healthy until last week. Then my skin and eyes turned yellow and my urine became dark like cola. My whole body itches. I have no stomach pain, and I haven't been vomiting.",
+    "present": [
+      "jaundice",
+      "dark urine",
+      "itching"
+    ],
+    "optional": [],
+    "absent": [
+      "abdominal pain",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "EVAL_069",
+    "group": "long",
+    "text": "Every spring it's the same story. I sneeze all morning, my nose runs and my eyes water. This year I'm also wheezing at night. I don't have a fever.",
+    "present": [
+      "sneezing",
+      "rhinorrhea",
+      "excessive tearing",
+      "wheezing"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "EVAL_070",
+    "group": "long",
+    "text": "I'm drinking at least five litres of water a day because I'm always thirsty. I have to pee all the time. I've lost weight since August, and I feel weak.",
+    "present": [
+      "thirst",
+      "urinary frequency",
+      "weight loss",
+      "weakness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_071",
+    "group": "long",
+    "text": "This morning my speech was suddenly slurred and the left side of my face drooped. My arm feels weak too. I have no headache.",
+    "present": [
+      "slurred speech",
+      "facial paralysis",
+      "arm weakness"
+    ],
+    "optional": [],
+    "absent": [
+      "headache"
+    ]
+  },
+  {
+    "id": "EVAL_072",
+    "group": "long",
+    "text": "I've had stomach trouble for years, but this is new. My stool has been black for three days, and I feel dizzy when I get up. I'm also very pale. I haven't vomited any blood.",
+    "present": [
+      "melena",
+      "dizziness",
+      "pallor"
+    ],
+    "optional": [],
+    "absent": [
+      "hematemesis"
+    ]
+  },
+  {
+    "id": "EVAL_073",
+    "group": "long",
+    "text": "The cough has lasted for two months now. Lately I've been coughing up blood. I sweat through my pyjamas at night and I've lost weight. I've never smoked.",
+    "present": [
+      "hemoptysis",
+      "night sweats",
+      "weight loss"
+    ],
+    "optional": [
+      "cough"
+    ],
+    "absent": []
+  },
+  {
+    "id": "EVAL_074",
+    "group": "long",
+    "text": "I hit my head on a cupboard last night. Since then I have a headache, I've vomited twice and I feel confused. I didn't lose consciousness.",
+    "present": [
+      "headache",
+      "vomiting",
+      "confusion"
+    ],
+    "optional": [],
+    "absent": [
+      "loss of consciousness"
+    ]
+  },
+  {
+    "id": "EVAL_075",
+    "group": "long",
+    "text": "I started running again in spring. My knee hurts after every run, and now my hip hurts as well. I also get cramps in my legs at night.",
+    "present": [
+      "knee pain",
+      "hip pain",
+      "leg cramp"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_076",
+    "group": "long",
+    "text": "I'm a teacher and I talk all day. My voice has been hoarse for three weeks, and swallowing has become difficult. I don't have a sore throat and I'm not coughing.",
+    "present": [
+      "hoarseness",
+      "dysphagia"
+    ],
+    "optional": [],
+    "absent": [
+      "pharynx inflammation",
+      "cough"
+    ]
+  },
+  {
+    "id": "EVAL_077",
+    "group": "long",
+    "text": "It began with tingling on my lip. Two days later blisters appeared there. Now the lymph nodes in my neck are swollen and I have a fever.",
+    "present": [
+      "paresthesia",
+      "blister",
+      "lymphadenopathy",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_078",
+    "group": "long",
+    "text": "My mother has diabetes, so I had my sugar checked. It was normal. What worries me is that my feet are numb and I keep losing my balance. I've also noticed that my legs are weak.",
+    "present": [
+      "hypoesthesia",
+      "loss of balance",
+      "leg weakness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_079",
+    "group": "long",
+    "text": "For three days I've had pain low on the right side of my belly. It gets worse when I walk. I have a fever and I feel nauseous, but I have no diarrhea.",
+    "present": [
+      "right lower quadrant abdominal pain",
+      "fever",
+      "nausea"
+    ],
+    "optional": [],
+    "absent": [
+      "diarrhea"
+    ]
+  },
+  {
+    "id": "EVAL_080",
+    "group": "long",
+    "text": "I've been feeling down since I lost my job. I sleep badly, I'm irritable with the children and I can't concentrate on anything. I'm exhausted by noon.",
+    "present": [
+      "depression",
+      "sleep disturbance",
+      "irritability",
+      "concentration difficulty",
+      "exhaustion"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_081",
+    "group": "informal",
+    "text": "hedache since yestrday and im so dizy",
+    "present": [
+      "headache",
+      "dizziness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_082",
+    "group": "informal",
+    "text": "cant stop cougihng, chest hurts wen i breath in",
+    "present": [
+      "cough",
+      "pleuritic chest pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_083",
+    "group": "informal",
+    "text": "stomache pain + vomitting all nite",
+    "present": [
+      "abdominal pain",
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_084",
+    "group": "informal",
+    "text": "my throte is soar and i hav a feever",
+    "present": [
+      "pharynx inflammation",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_085",
+    "group": "informal",
+    "text": "got the runs again, belly cramps 2",
+    "present": [
+      "diarrhea",
+      "abdominal cramp"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_086",
+    "group": "informal",
+    "text": "nose wont stop runing and im sneezin like mad",
+    "present": [
+      "rhinorrhea",
+      "sneezing"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_087",
+    "group": "informal",
+    "text": "feel nausious, no vomitting tho",
+    "present": [
+      "nausea"
+    ],
+    "optional": [],
+    "absent": [
+      "vomiting"
+    ]
+  },
+  {
+    "id": "EVAL_088",
+    "group": "informal",
+    "text": "itchy rash on both legs, no fevr",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "EVAL_089",
+    "group": "informal",
+    "text": "cant sleep, hart racing evry nite",
+    "present": [
+      "insomnia",
+      "palpitation"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_090",
+    "group": "informal",
+    "text": "so thristy all the time n my mouth is dry",
+    "present": [
+      "thirst",
+      "dry mouth"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_091",
+    "group": "informal",
+    "text": "temp 39.4 & shivering",
+    "present": [
+      "fever",
+      "chills"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_092",
+    "group": "informal",
+    "text": "lower bak pain 3 weeks, no numbnes in legs",
+    "present": [
+      "low backache"
+    ],
+    "optional": [],
+    "absent": [
+      "hypoesthesia"
+    ]
+  },
+  {
+    "id": "EVAL_093",
+    "group": "informal",
+    "text": "my eyes r red, lite hurts them",
+    "present": [
+      "bloodshot eye",
+      "photophobia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_094",
+    "group": "informal",
+    "text": "swolen glands in neck, tired af",
+    "present": [
+      "lymphadenopathy",
+      "fatigue"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_095",
+    "group": "informal",
+    "text": "short of breth goin upstairs, no chest pian",
+    "present": [
+      "dyspnea"
+    ],
+    "optional": [],
+    "absent": [
+      "chest pain"
+    ]
+  },
+  {
+    "id": "EVAL_096",
+    "group": "informal",
+    "text": "peeing blood since morning, hurts to pee",
+    "present": [
+      "hematuria",
+      "dysuria"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_097",
+    "group": "informal",
+    "text": "mussle pain everywhere, chils, no cof",
+    "present": [
+      "muscle pain",
+      "chills"
+    ],
+    "optional": [],
+    "absent": [
+      "cough"
+    ]
+  },
+  {
+    "id": "EVAL_098",
+    "group": "informal",
+    "text": "constipaded 5 days n bloated",
+    "present": [
+      "constipation",
+      "bloating"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "EVAL_099",
+    "group": "informal",
+    "text": "seeing dubble since last nite, no hedache",
+    "present": [
+      "double vision"
+    ],
+    "optional": [],
+    "absent": [
+      "headache"
+    ]
+  },
+  {
+    "id": "EVAL_100",
+    "group": "informal",
+    "text": "everythings spining when i turn my head n i feel sick",
+    "present": [
+      "vertigo",
+      "nausea"
+    ],
+    "optional": [],
+    "absent": []
+  }
+]

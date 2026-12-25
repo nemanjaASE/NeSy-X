@@ -245,6 +245,7 @@ class NotebookExportTests(unittest.TestCase):
             "sentence_transformers": types.SimpleNamespace(SentenceTransformer=ControlledEncoder),
         }
         namespace = {}
+        extracted = {"case_id": "case-of-notebook-01", **case}
         with (
             tempfile.TemporaryDirectory() as destination,
             patch.dict(sys.modules, adapters),
@@ -252,6 +253,8 @@ class NotebookExportTests(unittest.TestCase):
             patch("pathlib.Path.cwd", return_value=notebooks),
             contextlib.redirect_stdout(io.StringIO()),
         ):
+            extraction_path = Path(destination) / "extracted_symptoms.json"
+            extraction_path.write_text(json.dumps(extracted), encoding="utf-8")
             # Cells are found by content: nbstripout renumbers cell ids on commit.
             for cell in notebook["cells"]:
                 if cell["cell_type"] != "code":
@@ -259,15 +262,15 @@ class NotebookExportTests(unittest.TestCase):
                 source = "".join(cell["source"])
                 exec(compile(source, f"notebook:{cell['id']}", "exec"), namespace)
                 if "RESULTS_DIR = paths.MAPPING_RESULTS_DIR" in source:
-                    namespace["RESULTS_DIR"] = Path(destination)
+                    namespace["RESULTS_DIR"] = namespace["EXTRACTION_DIR"] = Path(destination)
                     namespace["decision_policy"] = manual_threshold_policy(threshold)
-                if "symptom_input = {" in source:
-                    namespace["symptom_input"] = case
             trace_bytes = (Path(destination) / "mapping_trace.json").read_bytes()
             trace = json.loads(trace_bytes)
             inputs = json.loads((Path(destination) / "matched_symptoms.json").read_text(encoding="utf-8"))
             self.assertEqual(hashlib.sha256(trace_bytes).hexdigest(), inputs["mapping_sha256"])
-            self.assertEqual(trace["case_id"], inputs["case_id"])
+            self.assertEqual((trace["case_id"], inputs["case_id"]), (extracted["case_id"],) * 2)
+            self.assertEqual(trace["extraction"]["extraction_sha256"],
+                             hashlib.sha256(extraction_path.read_bytes()).hexdigest())
             self.assertEqual(trace["schema_version"], "semantic-mapping-trace-v2")
             self.assertEqual(trace["ontology"]["concept_count"], 3)
             self.assertEqual(trace["decision_policy"]["source"]["kind"], "manual_reference")

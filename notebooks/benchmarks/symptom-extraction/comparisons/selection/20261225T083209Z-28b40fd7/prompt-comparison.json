@@ -1,0 +1,1172 @@
+{
+  "schema_version": "symptom-extraction-prompt-comparison-v3",
+  "run_id": "20261225T083209Z-28b40fd7",
+  "created_at": "2026-12-25T08:32:09.955201+00:00",
+  "part": "selection",
+  "cases_sha256": "a90fde01316c303b3b480376c1f186adb5b3957e426020918edad508e50dca63",
+  "scoring_version": 2,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 0
+  },
+  "prompts": [
+    {
+      "prompt": "thesis-10",
+      "models": 5,
+      "f1": 0.8908112928737928,
+      "f1_interval": [
+        0.8664394846472973,
+        0.9140054513195138
+      ],
+      "change": null,
+      "groups": {
+        "simple": 0.9406067912397027,
+        "denied": 0.9623655709369995,
+        "context": 0.6489999999999999,
+        "long": 0.9099430014430017,
+        "informal": 0.8416666666666666
+      }
+    },
+    {
+      "prompt": "thesis-0",
+      "models": 5,
+      "f1": 0.8871415112665112,
+      "f1_interval": [
+        0.8612647593725719,
+        0.9111969780219781
+      ],
+      "change": {
+        "mean": -0.003669781607281611,
+        "interval": [
+          -0.015240967712842711,
+          0.007639544483294474
+        ]
+      },
+      "groups": {
+        "simple": 0.9283765320474181,
+        "denied": 0.9694166679880964,
+        "context": 0.6449999999999999,
+        "long": 0.9241572871572871,
+        "informal": 0.843
+      }
+    },
+    {
+      "prompt": "extended-12",
+      "models": 5,
+      "f1": 0.9114749209124209,
+      "f1_interval": [
+        0.889861676344489,
+        0.9316240367271615
+      ],
+      "change": {
+        "mean": 0.02066362803862804,
+        "interval": [
+          0.011285498529248535,
+          0.030930434842934847
+        ]
+      },
+      "groups": {
+        "simple": 0.9444163150492265,
+        "denied": 0.9677845963560249,
+        "context": 0.7683333333333333,
+        "long": 0.9071810966810967,
+        "informal": 0.8696666666666666
+      }
+    },
+    {
+      "prompt": "revised-10",
+      "models": 5,
+      "f1": 0.9020015262515264,
+      "f1_interval": [
+        0.8782359824203574,
+        0.9241303991147742
+      ],
+      "change": {
+        "mean": 0.011190233377733375,
+        "interval": [
+          -0.0038253829503829555,
+          0.025190878739316244
+        ]
+      },
+      "groups": {
+        "simple": 0.9286558167570825,
+        "denied": 0.9610725782154352,
+        "context": 0.7346666666666666,
+        "long": 0.9116955266955266,
+        "informal": 0.8923333333333334
+      }
+    },
+    {
+      "prompt": "revised-0",
+      "models": 5,
+      "f1": 0.8867234952547453,
+      "f1_interval": [
+        0.8623181122696748,
+        0.9096450734161673
+      ],
+      "change": {
+        "mean": -0.004087797619047628,
+        "interval": [
+          -0.023177329874986146,
+          0.014860302024364516
+        ]
+      },
+      "groups": {
+        "simple": 0.9036106088004822,
+        "denied": 0.9442136434993578,
+        "context": 0.736,
+        "long": 0.9037683982683982,
+        "informal": 0.8933333333333333
+      }
+    }
+  ],
+  "effects": [
+    {
+      "added": "Revised rules, no examples",
+      "from": "thesis-0",
+      "to": "revised-0",
+      "mean": -0.00041801601176601476,
+      "interval": [
+        -0.020227996742840492,
+        0.01903480269730269
+      ]
+    },
+    {
+      "added": "Revised rules, ten examples",
+      "from": "thesis-10",
+      "to": "revised-10",
+      "mean": 0.011190233377733375,
+      "interval": [
+        -0.0038253829503829555,
+        0.025190878739316244
+      ]
+    },
+    {
+      "added": "Ten examples, thesis rules",
+      "from": "thesis-0",
+      "to": "thesis-10",
+      "mean": 0.003669781607281611,
+      "interval": [
+        -0.007639544483294475,
+        0.015240967712842711
+      ]
+    },
+    {
+      "added": "Ten examples, revised rules",
+      "from": "revised-0",
+      "to": "revised-10",
+      "mean": 0.015278030996781003,
+      "interval": [
+        0.002151637251637257,
+        0.028174292200854698
+      ]
+    },
+    {
+      "added": "Rule and two examples: only the patient, only now",
+      "from": "thesis-10",
+      "to": "extended-12",
+      "mean": 0.02066362803862804,
+      "interval": [
+        0.011285498529248535,
+        0.030930434842934847
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "model": "gemma4:12b",
+      "prompt": "thesis-10",
+      "cases": 160,
+      "f1": 0.913383318070818,
+      "groups": {
+        "simple": 0.9603375527426159,
+        "denied": 0.989534275248561,
+        "context": 0.6666666666666666,
+        "long": 0.9413888888888889,
+        "informal": 0.8666666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 362,
+        "extra": 31,
+        "found": 0.9757412398921833,
+        "precision": 0.9211195928753181
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 72,
+        "extra": 9,
+        "found": 0.9473684210526315,
+        "precision": 0.8888888888888888
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 0.5677625,
+      "f1_interval": [
+        0.8836753663003662,
+        0.9408433875152625
+      ],
+      "change": null
+    },
+    {
+      "model": "gemma4:12b",
+      "prompt": "thesis-0",
+      "cases": 160,
+      "f1": 0.906038961038961,
+      "groups": {
+        "simple": 0.941139240506329,
+        "denied": 0.985693671407957,
+        "context": 0.65,
+        "long": 0.9541666666666666,
+        "informal": 0.8916666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 357,
+        "extra": 35,
+        "found": 0.9622641509433962,
+        "precision": 0.9107142857142857
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 74,
+        "extra": 8,
+        "found": 0.9736842105263158,
+        "precision": 0.9024390243902439
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 0.8836999999999999,
+      "f1_interval": [
+        0.8758624639249639,
+        0.9336907129329004
+      ],
+      "change": {
+        "mean": -0.007344357031857032,
+        "interval": [
+          -0.02403343531468531,
+          0.009121394230769228
+        ]
+      }
+    },
+    {
+      "model": "gemma4:12b",
+      "prompt": "extended-12",
+      "cases": 160,
+      "f1": 0.9354319291819291,
+      "groups": {
+        "simple": 0.9603375527426159,
+        "denied": 0.989534275248561,
+        "context": 0.8,
+        "long": 0.9594444444444445,
+        "informal": 0.8916666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 362,
+        "extra": 20,
+        "found": 0.9757412398921833,
+        "precision": 0.9476439790575916
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 73,
+        "extra": 7,
+        "found": 0.9605263157894737,
+        "precision": 0.9125
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 0.56478125,
+      "f1_interval": [
+        0.9078221726190476,
+        0.9599868551587301
+      ],
+      "change": {
+        "mean": 0.02204861111111111,
+        "interval": [
+          0.007950520833333334,
+          0.03770920138888888
+        ]
+      }
+    },
+    {
+      "model": "gemma4:12b",
+      "prompt": "revised-10",
+      "cases": 160,
+      "f1": 0.9343474927849929,
+      "groups": {
+        "simple": 0.9513361462728551,
+        "denied": 0.9820655534941248,
+        "context": 0.85,
+        "long": 0.9441666666666666,
+        "informal": 0.8916666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 356,
+        "extra": 22,
+        "found": 0.9595687331536388,
+        "precision": 0.9417989417989417
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 75,
+        "extra": 5,
+        "found": 0.9868421052631579,
+        "precision": 0.9375
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 0.88318125,
+      "f1_interval": [
+        0.9052735727813853,
+        0.9602734938672439
+      ],
+      "change": {
+        "mean": 0.020964174714174718,
+        "interval": [
+          -0.0008998128607503616,
+          0.04274838789682539
+        ]
+      }
+    },
+    {
+      "model": "gemma4:12b",
+      "prompt": "revised-0",
+      "cases": 160,
+      "f1": 0.888921287046287,
+      "groups": {
+        "simple": 0.8930982519590115,
+        "denied": 0.9423481280624137,
+        "context": 0.8,
+        "long": 0.9191666666666667,
+        "informal": 0.875
+      },
+      "present": {
+        "expected": 371,
+        "correct": 339,
+        "extra": 37,
+        "found": 0.9137466307277629,
+        "precision": 0.901595744680851
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 75,
+        "extra": 8,
+        "found": 0.9868421052631579,
+        "precision": 0.9036144578313253
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 0.70979375,
+      "f1_interval": [
+        0.8523768132908759,
+        0.9228014953796204
+      ],
+      "change": {
+        "mean": -0.02446203102453102,
+        "interval": [
+          -0.06100977408008658,
+          0.01093542395104894
+        ]
+      }
+    },
+    {
+      "model": "granite4.1:8b",
+      "prompt": "thesis-10",
+      "cases": 160,
+      "f1": 0.8615719003219002,
+      "groups": {
+        "simple": 0.939943741209564,
+        "denied": 0.9193082050224908,
+        "context": 0.5666666666666667,
+        "long": 0.8561904761904762,
+        "informal": 0.7916666666666667
+      },
+      "present": {
+        "expected": 371,
+        "correct": 344,
+        "extra": 55,
+        "found": 0.9272237196765498,
+        "precision": 0.8621553884711779
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 71,
+        "extra": 11,
+        "found": 0.9342105263157895,
+        "precision": 0.8658536585365854
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 0.53791875,
+      "f1_interval": [
+        0.8237213264166389,
+        0.8955681592712843
+      ],
+      "change": null
+    },
+    {
+      "model": "granite4.1:8b",
+      "prompt": "thesis-0",
+      "cases": 160,
+      "f1": 0.8716711760461762,
+      "groups": {
+        "simple": 0.9522001205545509,
+        "denied": 0.9579158936301793,
+        "context": 0.5583333333333333,
+        "long": 0.9063672438672439,
+        "informal": 0.7416666666666667
+      },
+      "present": {
+        "expected": 371,
+        "correct": 350,
+        "extra": 48,
+        "found": 0.9433962264150944,
+        "precision": 0.8793969849246231
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 70,
+        "extra": 5,
+        "found": 0.9210526315789473,
+        "precision": 0.9333333333333333
+      },
+      "reversed": 1,
+      "unusable": 1,
+      "seconds_per_case": 0.6623375,
+      "f1_interval": [
+        0.8337662675865802,
+        0.9060007665945166
+      ],
+      "change": {
+        "mean": 0.010099275724275724,
+        "interval": [
+          -0.013813356782106783,
+          0.03321384778416029
+        ]
+      }
+    },
+    {
+      "model": "granite4.1:8b",
+      "prompt": "extended-12",
+      "cases": 160,
+      "f1": 0.8747347791097791,
+      "groups": {
+        "simple": 0.9462728551336147,
+        "denied": 0.9322952180095037,
+        "context": 0.5916666666666666,
+        "long": 0.8561904761904762,
+        "informal": 0.8333333333333334
+      },
+      "present": {
+        "expected": 371,
+        "correct": 346,
+        "extra": 49,
+        "found": 0.9326145552560647,
+        "precision": 0.8759493670886076
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 71,
+        "extra": 9,
+        "found": 0.9342105263157895,
+        "precision": 0.8875
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 0.5428,
+      "f1_interval": [
+        0.8360311450702076,
+        0.9094551732989231
+      ],
+      "change": {
+        "mean": 0.01316287878787879,
+        "interval": [
+          -0.002083333333333332,
+          0.028162878787878785
+        ]
+      }
+    },
+    {
+      "model": "granite4.1:8b",
+      "prompt": "revised-10",
+      "cases": 160,
+      "f1": 0.8719488844488843,
+      "groups": {
+        "simple": 0.9250552541691782,
+        "denied": 0.9102241673670245,
+        "context": 0.6,
+        "long": 0.8625541125541126,
+        "informal": 0.9033333333333333
+      },
+      "present": {
+        "expected": 371,
+        "correct": 343,
+        "extra": 50,
+        "found": 0.9245283018867925,
+        "precision": 0.8727735368956743
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 70,
+        "extra": 13,
+        "found": 0.9210526315789473,
+        "precision": 0.8433734939759037
+      },
+      "reversed": 3,
+      "unusable": 0,
+      "seconds_per_case": 0.56681875,
+      "f1_interval": [
+        0.8348119215853591,
+        0.9062565724206351
+      ],
+      "change": {
+        "mean": 0.010376984126984129,
+        "interval": [
+          -0.01468763528138528,
+          0.03689939574314573
+        ]
+      }
+    },
+    {
+      "model": "granite4.1:8b",
+      "prompt": "revised-0",
+      "cases": 160,
+      "f1": 0.8799375450937952,
+      "groups": {
+        "simple": 0.9316154309825196,
+        "denied": 0.9368635332921047,
+        "context": 0.5916666666666666,
+        "long": 0.8925793650793651,
+        "informal": 0.8916666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 340,
+        "extra": 44,
+        "found": 0.9164420485175202,
+        "precision": 0.8854166666666666
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 71,
+        "extra": 11,
+        "found": 0.9342105263157895,
+        "precision": 0.8658536585365854
+      },
+      "reversed": 2,
+      "unusable": 0,
+      "seconds_per_case": 0.51663125,
+      "f1_interval": [
+        0.8437835892406205,
+        0.9131549986471862
+      ],
+      "change": {
+        "mean": 0.018365644771894774,
+        "interval": [
+          -0.014531407828282831,
+          0.05196965924700299
+        ]
+      }
+    },
+    {
+      "model": "medgemma2:e4b",
+      "prompt": "thesis-10",
+      "cases": 160,
+      "f1": 0.8915948287823288,
+      "groups": {
+        "simple": 0.9191078963230862,
+        "denied": 0.9894993894993895,
+        "context": 0.6533333333333333,
+        "long": 0.9683080808080808,
+        "informal": 0.8416666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 352,
+        "extra": 41,
+        "found": 0.9487870619946092,
+        "precision": 0.8956743002544529
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 73,
+        "extra": 8,
+        "found": 0.9605263157894737,
+        "precision": 0.9012345679012346
+      },
+      "reversed": 1,
+      "unusable": 1,
+      "seconds_per_case": 0.92355,
+      "f1_interval": [
+        0.8551604983558109,
+        0.9245246177433676
+      ],
+      "change": null
+    },
+    {
+      "model": "medgemma2:e4b",
+      "prompt": "thesis-0",
+      "cases": 160,
+      "f1": 0.8822970085470085,
+      "groups": {
+        "simple": 0.8932288527225237,
+        "denied": 0.9931623931623932,
+        "context": 0.675,
+        "long": 0.9623015873015873,
+        "informal": 0.85
+      },
+      "present": {
+        "expected": 371,
+        "correct": 349,
+        "extra": 48,
+        "found": 0.9407008086253369,
+        "precision": 0.8790931989924433
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 73,
+        "extra": 3,
+        "found": 0.9605263157894737,
+        "precision": 0.9605263157894737
+      },
+      "reversed": 1,
+      "unusable": 2,
+      "seconds_per_case": 1.5292937500000001,
+      "f1_interval": [
+        0.8445291418650793,
+        0.9167813835470087
+      ],
+      "change": {
+        "mean": -0.009297820235320237,
+        "interval": [
+          -0.04460492025335776,
+          0.025040640782828263
+        ]
+      }
+    },
+    {
+      "model": "medgemma2:e4b",
+      "prompt": "extended-12",
+      "cases": 160,
+      "f1": 0.902940947940948,
+      "groups": {
+        "simple": 0.9258589511754068,
+        "denied": 0.9920079920079921,
+        "context": 0.775,
+        "long": 0.8931096681096682,
+        "informal": 0.8566666666666667
+      },
+      "present": {
+        "expected": 371,
+        "correct": 351,
+        "extra": 37,
+        "found": 0.9460916442048517,
+        "precision": 0.904639175257732
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 72,
+        "extra": 4,
+        "found": 0.9473684210526315,
+        "precision": 0.9473684210526315
+      },
+      "reversed": 0,
+      "unusable": 2,
+      "seconds_per_case": 0.5380125,
+      "f1_interval": [
+        0.8657147817460318,
+        0.9358375608766233
+      ],
+      "change": {
+        "mean": 0.011346119158619158,
+        "interval": [
+          -0.008152597402597401,
+          0.02991258741258741
+        ]
+      }
+    },
+    {
+      "model": "medgemma2:e4b",
+      "prompt": "revised-10",
+      "cases": 160,
+      "f1": 0.8809842587967587,
+      "groups": {
+        "simple": 0.9001808318264014,
+        "denied": 0.9588871446014304,
+        "context": 0.7,
+        "long": 0.9186616161616161,
+        "informal": 0.8666666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 343,
+        "extra": 42,
+        "found": 0.9245283018867925,
+        "precision": 0.8909090909090909
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 73,
+        "extra": 12,
+        "found": 0.9605263157894737,
+        "precision": 0.8588235294117647
+      },
+      "reversed": 0,
+      "unusable": 1,
+      "seconds_per_case": 0.45875000000000005,
+      "f1_interval": [
+        0.845157813540626,
+        0.9141933457167832
+      ],
+      "change": {
+        "mean": -0.010610569985569985,
+        "interval": [
+          -0.030282884650072145,
+          0.009439608134920632
+        ]
+      }
+    },
+    {
+      "model": "medgemma2:e4b",
+      "prompt": "revised-0",
+      "cases": 160,
+      "f1": 0.8885420482295483,
+      "groups": {
+        "simple": 0.9046112115732368,
+        "denied": 0.9744549101691959,
+        "context": 0.675,
+        "long": 0.9369444444444444,
+        "informal": 0.9
+      },
+      "present": {
+        "expected": 371,
+        "correct": 341,
+        "extra": 36,
+        "found": 0.9191374663072777,
+        "precision": 0.9045092838196287
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 74,
+        "extra": 12,
+        "found": 0.9736842105263158,
+        "precision": 0.8604651162790697
+      },
+      "reversed": 1,
+      "unusable": 2,
+      "seconds_per_case": 1.17629375,
+      "f1_interval": [
+        0.8554215029761904,
+        0.9194265873015874
+      ],
+      "change": {
+        "mean": -0.00305278055278055,
+        "interval": [
+          -0.036809422348484847,
+          0.03146543907481407
+        ]
+      }
+    },
+    {
+      "model": "ministral-3:14b",
+      "prompt": "thesis-10",
+      "cases": 160,
+      "f1": 0.8885252247752249,
+      "groups": {
+        "simple": 0.9495479204339965,
+        "denied": 0.9531077388220246,
+        "context": 0.675,
+        "long": 0.8650577200577201,
+        "informal": 0.8166666666666667
+      },
+      "present": {
+        "expected": 371,
+        "correct": 352,
+        "extra": 50,
+        "found": 0.9487870619946092,
+        "precision": 0.8756218905472637
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 70,
+        "extra": 5,
+        "found": 0.9210526315789473,
+        "precision": 0.9333333333333333
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 1.036425,
+      "f1_interval": [
+        0.8559618341727716,
+        0.9181077238733489
+      ],
+      "change": null
+    },
+    {
+      "model": "ministral-3:14b",
+      "prompt": "thesis-0",
+      "cases": 160,
+      "f1": 0.8752509643134643,
+      "groups": {
+        "simple": 0.9264416315049225,
+        "denied": 0.9410140124425839,
+        "context": 0.6916666666666667,
+        "long": 0.8728318903318903,
+        "informal": 0.79
+      },
+      "present": {
+        "expected": 371,
+        "correct": 349,
+        "extra": 64,
+        "found": 0.9407008086253369,
+        "precision": 0.8450363196125908
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 70,
+        "extra": 4,
+        "found": 0.9210526315789473,
+        "precision": 0.9459459459459459
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 1.17466875,
+      "f1_interval": [
+        0.8429953501359753,
+        0.9051098675629925
+      ],
+      "change": {
+        "mean": -0.013274260461760463,
+        "interval": [
+          -0.031823965097402596,
+          0.005652180284992785
+        ]
+      }
+    },
+    {
+      "model": "ministral-3:14b",
+      "prompt": "extended-12",
+      "cases": 160,
+      "f1": 0.9167639305139303,
+      "groups": {
+        "simple": 0.9522001205545509,
+        "denied": 0.964707250421536,
+        "context": 0.8416666666666666,
+        "long": 0.8933116883116883,
+        "informal": 0.825
+      },
+      "present": {
+        "expected": 371,
+        "correct": 351,
+        "extra": 31,
+        "found": 0.9460916442048517,
+        "precision": 0.918848167539267
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 71,
+        "extra": 4,
+        "found": 0.9342105263157895,
+        "precision": 0.9466666666666667
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 0.9904,
+      "f1_interval": [
+        0.8848958524114775,
+        0.9445889891358642
+      ],
+      "change": {
+        "mean": 0.02823870573870574,
+        "interval": [
+          0.008253949175824178,
+          0.04999118589743588
+        ]
+      }
+    },
+    {
+      "model": "ministral-3:14b",
+      "prompt": "revised-10",
+      "cases": 160,
+      "f1": 0.9084432234432235,
+      "groups": {
+        "simple": 0.9243520192887281,
+        "denied": 0.9805802662945521,
+        "context": 0.7816666666666666,
+        "long": 0.9217460317460316,
+        "informal": 0.8833333333333334
+      },
+      "present": {
+        "expected": 371,
+        "correct": 349,
+        "extra": 35,
+        "found": 0.9407008086253369,
+        "precision": 0.9088541666666666
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 73,
+        "extra": 4,
+        "found": 0.9605263157894737,
+        "precision": 0.948051948051948
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 1.0125375,
+      "f1_interval": [
+        0.8763007192460316,
+        0.9377209916819292
+      ],
+      "change": {
+        "mean": 0.019917998667998673,
+        "interval": [
+          -0.0134737424034299,
+          0.052930036976911975
+        ]
+      }
+    },
+    {
+      "model": "ministral-3:14b",
+      "prompt": "revised-0",
+      "cases": 160,
+      "f1": 0.8776791958041956,
+      "groups": {
+        "simple": 0.8814948764315852,
+        "denied": 0.9327402755974186,
+        "context": 0.8566666666666667,
+        "long": 0.8118181818181819,
+        "informal": 0.8916666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 331,
+        "extra": 51,
+        "found": 0.8921832884097035,
+        "precision": 0.8664921465968587
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 71,
+        "extra": 17,
+        "found": 0.9342105263157895,
+        "precision": 0.8068181818181818
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 1.21313125,
+      "f1_interval": [
+        0.8410662306443556,
+        0.9099654304029303
+      ],
+      "change": {
+        "mean": -0.010846028971028968,
+        "interval": [
+          -0.050781100843600845,
+          0.026716211739649234
+        ]
+      }
+    },
+    {
+      "model": "qwen3.5:9b",
+      "prompt": "thesis-10",
+      "cases": 160,
+      "f1": 0.8989811924186923,
+      "groups": {
+        "simple": 0.9340968454892506,
+        "denied": 0.9603782460925319,
+        "context": 0.6833333333333333,
+        "long": 0.9187698412698413,
+        "informal": 0.8916666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 356,
+        "extra": 50,
+        "found": 0.9595687331536388,
+        "precision": 0.8768472906403941
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 70,
+        "extra": 1,
+        "found": 0.9210526315789473,
+        "precision": 0.9859154929577465
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 0.7942750000000001,
+      "f1_interval": [
+        0.8717504760864135,
+        0.9244855006105006
+      ],
+      "change": null
+    },
+    {
+      "model": "qwen3.5:9b",
+      "prompt": "thesis-0",
+      "cases": 160,
+      "f1": 0.9004494463869464,
+      "groups": {
+        "simple": 0.9288728149487643,
+        "denied": 0.9692973692973693,
+        "context": 0.65,
+        "long": 0.9251190476190476,
+        "informal": 0.9416666666666667
+      },
+      "present": {
+        "expected": 371,
+        "correct": 353,
+        "extra": 46,
+        "found": 0.9514824797843666,
+        "precision": 0.8847117794486216
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 71,
+        "extra": 0,
+        "found": 0.9342105263157895,
+        "precision": 1.0
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 1.1271499999999999,
+      "f1_interval": [
+        0.870483852952603,
+        0.9279830958971582
+      ],
+      "change": {
+        "mean": 0.0014682539682539706,
+        "interval": [
+          -0.027692841880341875,
+          0.029232123778998777
+        ]
+      }
+    },
+    {
+      "model": "qwen3.5:9b",
+      "prompt": "extended-12",
+      "cases": 160,
+      "f1": 0.9275030178155179,
+      "groups": {
+        "simple": 0.9374120956399438,
+        "denied": 0.9603782460925319,
+        "context": 0.8333333333333334,
+        "long": 0.9338492063492063,
+        "informal": 0.9416666666666667
+      },
+      "present": {
+        "expected": 371,
+        "correct": 358,
+        "extra": 35,
+        "found": 0.9649595687331537,
+        "precision": 0.910941475826972
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 70,
+        "extra": 1,
+        "found": 0.9210526315789473,
+        "precision": 0.9859154929577465
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 0.80601875,
+      "f1_interval": [
+        0.9049224126567876,
+        0.9482472275987901
+      ],
+      "change": {
+        "mean": 0.028521825396825396,
+        "interval": [
+          0.011086309523809524,
+          0.04910714285714286
+        ]
+      }
+    },
+    {
+      "model": "qwen3.5:9b",
+      "prompt": "revised-10",
+      "cases": 160,
+      "f1": 0.9142837717837718,
+      "groups": {
+        "simple": 0.94235483222825,
+        "denied": 0.9736057593200451,
+        "context": 0.7416666666666666,
+        "long": 0.9113492063492064,
+        "informal": 0.9166666666666666
+      },
+      "present": {
+        "expected": 371,
+        "correct": 351,
+        "extra": 32,
+        "found": 0.9460916442048517,
+        "precision": 0.9164490861618799
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 73,
+        "extra": 7,
+        "found": 0.9605263157894737,
+        "precision": 0.9125
+      },
+      "reversed": 1,
+      "unusable": 0,
+      "seconds_per_case": 0.78100625,
+      "f1_interval": [
+        0.8849879469488845,
+        0.9409484109640359
+      ],
+      "change": {
+        "mean": 0.015302579365079366,
+        "interval": [
+          -0.01471789148351648,
+          0.04255492597680096
+        ]
+      }
+    },
+    {
+      "model": "qwen3.5:9b",
+      "prompt": "revised-0",
+      "cases": 160,
+      "f1": 0.8985374000999002,
+      "groups": {
+        "simple": 0.9072332730560579,
+        "denied": 0.9346613703756561,
+        "context": 0.7566666666666666,
+        "long": 0.9583333333333334,
+        "informal": 0.9083333333333334
+      },
+      "present": {
+        "expected": 371,
+        "correct": 341,
+        "extra": 38,
+        "found": 0.9191374663072777,
+        "precision": 0.899736147757256
+      },
+      "absent": {
+        "expected": 76,
+        "correct": 75,
+        "extra": 8,
+        "found": 0.9868421052631579,
+        "precision": 0.9036144578313253
+      },
+      "reversed": 0,
+      "unusable": 0,
+      "seconds_per_case": 0.97090625,
+      "f1_interval": [
+        0.8690517269189143,
+        0.9257828473609724
+      ],
+      "change": {
+        "mean": -0.00044379231879231593,
+        "interval": [
+          -0.03262964639527139,
+          0.030768409541847033
+        ]
+      }
+    }
+  ]
+}

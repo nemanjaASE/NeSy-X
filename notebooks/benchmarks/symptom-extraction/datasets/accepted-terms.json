@@ -1,0 +1,898 @@
+{
+  "abdominal cramp": [
+    "abdominal cramping",
+    "belly cramp",
+    "intestinal cramp",
+    "severe abdominal cramp",
+    "stomach cramp",
+    "stomach cramping"
+  ],
+  "abdominal discomfort": [
+    "abdominal churning",
+    "stomach churn",
+    "stomach churning",
+    "stomach discomfort",
+    "stomach upset",
+    "upset stomach"
+  ],
+  "abdominal mass": [
+    "abdominal bulge",
+    "abdominal lump"
+  ],
+  "abdominal pain": [
+    "abdominal ache",
+    "abdominal burning",
+    "abdominal burning pain",
+    "belly ache",
+    "belly pain",
+    "burning abdominal pain",
+    "lower abdominal pain",
+    "stomach ache",
+    "stomach burning",
+    "stomach pain",
+    "stomachache",
+    "upper abdominal pain"
+  ],
+  "abdominal tenderness": [
+    "tender abdomen",
+    "tenderness"
+  ],
+  "abnormality of gait": [
+    "difficulty walking",
+    "gait difficulty",
+    "gait disturbance",
+    "impaired gait",
+    "walking difficulty"
+  ],
+  "ageusia": [
+    "lack of taste",
+    "loss of sense of taste",
+    "loss of taste",
+    "taste loss"
+  ],
+  "anxiety": [
+    "anxiousness",
+    "feeling anxious"
+  ],
+  "arm weakness": [
+    "upper limb weakness",
+    "weakness in arm"
+  ],
+  "backache": [
+    "back pain"
+  ],
+  "belching": [
+    "burping",
+    "eructation",
+    "excessive belching",
+    "excessive burping",
+    "frequent belching"
+  ],
+  "blister": [
+    "blistering",
+    "skin blister",
+    "vesicle"
+  ],
+  "bloating": [
+    "abdominal bloating",
+    "abdominal distension",
+    "abdominal distention"
+  ],
+  "bloodshot eye": [
+    "conjunctival injection",
+    "eye redness",
+    "ocular erythema",
+    "ocular redness",
+    "red eye",
+    "redness of eye"
+  ],
+  "bloody diarrhea": [
+    "diarrhea with blood"
+  ],
+  "bloody stool": [
+    "blood in stool",
+    "bloody diarrhea",
+    "diarrhea with blood",
+    "hematochezia"
+  ],
+  "blurred vision": [
+    "blurry vision"
+  ],
+  "body ache": [
+    "body pain",
+    "general body ache",
+    "general body pain",
+    "generalized body ache",
+    "generalized pain"
+  ],
+  "bradycardia": [
+    "slow heart rate",
+    "slow pulse"
+  ],
+  "bruise": [
+    "bruising",
+    "contusion",
+    "easy bruising",
+    "ecchymosis",
+    "skin bruise",
+    "skin bruising"
+  ],
+  "chest pain": [
+    "chest pain associated with cough",
+    "chest pain on cough",
+    "chest pain on coughing",
+    "pain in chest",
+    "pleuritic chest pain"
+  ],
+  "chest tightness": [
+    "tight chest",
+    "tightness in chest",
+    "tightness in the chest"
+  ],
+  "chills": [
+    "chill",
+    "rigor",
+    "rigors",
+    "shakes",
+    "shaking",
+    "shivering",
+    "trembling"
+  ],
+  "concentration difficulty": [
+    "difficulty concentrating",
+    "impaired concentration",
+    "inability to concentrate",
+    "poor concentration",
+    "trouble concentrating"
+  ],
+  "confusion": [
+    "mental confusion"
+  ],
+  "constipation": [
+    "constipated"
+  ],
+  "cough": [
+    "coughing"
+  ],
+  "cyanosis": [
+    "blue lips",
+    "bluish lips",
+    "cyanosis of lips",
+    "cyanosis of the lips"
+  ],
+  "dark urine": [],
+  "depression": [
+    "depressed mood",
+    "feeling down",
+    "low mood",
+    "sadness"
+  ],
+  "diaphoresis": [
+    "excessive sweating",
+    "heavy sweating",
+    "hyperhidrosis",
+    "profuse perspiration",
+    "sweating",
+    "sweaty"
+  ],
+  "diarrhea": [
+    "diarrhoea",
+    "frequent bowel movement",
+    "loose bowel",
+    "loose bowels",
+    "loose stool",
+    "the runs",
+    "watery diarrhea",
+    "watery stool"
+  ],
+  "dizziness": [
+    "dizziness on standing",
+    "dizziness upon standing",
+    "dizziness when standing up",
+    "dizzy",
+    "giddiness",
+    "orthostatic dizziness"
+  ],
+  "double vision": [
+    "diplopia",
+    "visual double vision"
+  ],
+  "drowsiness": [
+    "daytime sleepiness",
+    "daytime somnolence",
+    "drowsy",
+    "excessive daytime sleepiness",
+    "excessive drowsiness",
+    "excessive sleepiness",
+    "sleepiness",
+    "somnolence"
+  ],
+  "dry cough": [
+    "cough, dry",
+    "non-productive cough",
+    "nonproductive cough",
+    "unproductive cough"
+  ],
+  "dry mouth": [
+    "xerostomia"
+  ],
+  "dry throat": [
+    "throat dryness"
+  ],
+  "dysphagia": [
+    "difficulty in swallowing",
+    "difficulty swallowing",
+    "impaired swallowing",
+    "trouble swallowing"
+  ],
+  "dyspnea": [
+    "air hunger",
+    "breathing difficulty",
+    "breathing problems",
+    "breathlessness",
+    "difficulty breathing",
+    "dyspnea on exertion",
+    "exertional dyspnea",
+    "labored respiration",
+    "shortness of breath",
+    "shortness of breath on exertion",
+    "trouble breathing"
+  ],
+  "dysuria": [
+    "burning during urination",
+    "burning dysuria",
+    "burning sensation during urination",
+    "burning sensation when urinating",
+    "burning urination",
+    "burning with urination",
+    "pain when urinating",
+    "painful urination",
+    "painful urine discharge",
+    "urinary burning",
+    "urinary pain"
+  ],
+  "earache": [
+    "ear pain",
+    "otalgia",
+    "otodynia"
+  ],
+  "early satiety": [
+    "rapid early satiety",
+    "rapid satiety"
+  ],
+  "epistaxis": [
+    "nasal bleeding",
+    "nose bleed",
+    "nose bleeding",
+    "nosebleed"
+  ],
+  "excessive tearing": [
+    "epiphora",
+    "excessive lacrimation",
+    "eye watering",
+    "lacrimation",
+    "tearing",
+    "tearing up",
+    "watering eye",
+    "watery eye"
+  ],
+  "exhaustion": [
+    "extreme exhaustion",
+    "extreme fatigue",
+    "fatigue",
+    "lack of energy",
+    "low energy",
+    "tiredness",
+    "weariness"
+  ],
+  "eye burning": [
+    "burning eye",
+    "burning sensation in eye",
+    "burning sensation in eyes",
+    "eye irritation"
+  ],
+  "facial paralysis": [
+    "facial droop",
+    "facial drooping",
+    "facial weakness"
+  ],
+  "fatigue": [
+    "exhaustion",
+    "extreme fatigue",
+    "feeling tired",
+    "lack of energy",
+    "low energy",
+    "tiredness",
+    "weariness"
+  ],
+  "fever": [
+    "elevated temperature",
+    "febrile state",
+    "high fever",
+    "high temperature",
+    "low-grade fever",
+    "mild fever",
+    "pyrexia",
+    "raised temperature"
+  ],
+  "flatulence": [
+    "excess gas",
+    "gas",
+    "gas production",
+    "gassiness"
+  ],
+  "gum bleeding": [
+    "bleeding gum",
+    "gingival bleeding",
+    "gingival hemorrhage"
+  ],
+  "hair loss": [
+    "alopecia",
+    "hair shedding"
+  ],
+  "hallucination": [],
+  "headache": [
+    "cephalalgia",
+    "chronic daily headache",
+    "daily headache",
+    "head heaviness",
+    "head pain",
+    "headache on head movement",
+    "headache on movement"
+  ],
+  "hematemesis": [
+    "blood in vomit",
+    "bloody vomit",
+    "haematemesis",
+    "vomiting blood",
+    "vomiting of blood"
+  ],
+  "hematuria": [
+    "blood in urine",
+    "bloody urine"
+  ],
+  "hemoptysis": [
+    "blood in phlegm",
+    "blood in sputum",
+    "blood-stained phlegm",
+    "bloody phlegm",
+    "bloody sputum",
+    "cough with blood",
+    "cough with bloody sputum",
+    "cough with phlegm containing blood",
+    "coughing up blood",
+    "coughing up of blood",
+    "expectoration of blood",
+    "expectoration of blood-stained sputum",
+    "haemoptysis"
+  ],
+  "hiccough": [
+    "hiccup",
+    "hiccuping",
+    "hiccupping"
+  ],
+  "high fever": [
+    "high temperature",
+    "hyperpyrexia",
+    "very high fever"
+  ],
+  "hip pain": [],
+  "hoarseness": [
+    "hoarse voice",
+    "raspy voice"
+  ],
+  "hypoesthesia": [
+    "arm numbness",
+    "numbness",
+    "numbness in arms"
+  ],
+  "insomnia": [
+    "agrypnia",
+    "difficulty falling asleep",
+    "difficulty sleeping",
+    "poor sleep",
+    "sleep difficulty",
+    "sleep disturbance",
+    "sleep disturbances",
+    "sleep onset difficulty",
+    "sleep onset insomnia",
+    "sleep-onset insomnia",
+    "sleeplessness",
+    "trouble sleeping"
+  ],
+  "irritability": [
+    "irritable"
+  ],
+  "itching": [
+    "arm pruritus",
+    "general itching",
+    "itch",
+    "itchiness",
+    "itchy skin",
+    "leg pruritus",
+    "pruritus"
+  ],
+  "jaundice": [
+    "icteric",
+    "icterus",
+    "jaundiced skin",
+    "yellow skin",
+    "yellowing of skin"
+  ],
+  "joint pain": [
+    "arthralgia",
+    "arthromyalgia",
+    "joint ache"
+  ],
+  "joint swelling": [
+    "swelling",
+    "swelling symptom",
+    "swollen joint"
+  ],
+  "knee pain": [],
+  "leg cramp": [
+    "calf cramp",
+    "calf muscle cramp",
+    "calve cramp",
+    "calves cramp",
+    "leg cramping",
+    "nocturnal leg cramp"
+  ],
+  "leg swelling": [
+    "edema of legs",
+    "leg edema",
+    "lower extremity edema",
+    "lower limb edema",
+    "peripheral edema",
+    "swollen leg"
+  ],
+  "leg weakness": [
+    "lower extremity weakness",
+    "lower limb weakness",
+    "weakness in leg",
+    "weakness in legs",
+    "weakness in the lower limbs"
+  ],
+  "lesions in mouth": [
+    "mouth sore",
+    "mouth ulcer",
+    "oral ulcer",
+    "oral ulceration",
+    "painful oral ulcer",
+    "ulcers in mouth"
+  ],
+  "lightheadedness": [
+    "feeling faint",
+    "light-headedness",
+    "morning lightheadedness",
+    "near syncope",
+    "near-syncope",
+    "presyncope"
+  ],
+  "loss of appetite": [
+    "anorexia",
+    "appetite loss",
+    "decreased appetite",
+    "inappetence",
+    "lack of appetite",
+    "no appetite",
+    "poor appetite",
+    "reduced appetite"
+  ],
+  "loss of balance": [
+    "balance difficulty",
+    "balance disturbance",
+    "balance loss",
+    "balance problem",
+    "balance problems",
+    "disequilibrium",
+    "dysbalance",
+    "imbalance",
+    "impaired balance",
+    "unsteadiness"
+  ],
+  "loss of consciousness": [
+    "fainting",
+    "syncope"
+  ],
+  "low backache": [
+    "low back pain",
+    "lower back pain",
+    "lumbago"
+  ],
+  "lymphadenopathy": [
+    "adenopathy",
+    "cervical lymphadenopathy",
+    "enlarged lymph node",
+    "enlargement of lymph nodes",
+    "lymph gland swelling",
+    "neck lymphadenopathy",
+    "swollen cervical lymph node",
+    "swollen gland",
+    "swollen lymph node",
+    "swollen lymph nodes in the neck"
+  ],
+  "malaise": [
+    "feeling awful",
+    "feeling run down",
+    "feeling unwell",
+    "general malaise",
+    "run down",
+    "unwell"
+  ],
+  "melena": [
+    "black stool",
+    "black tarry stool",
+    "melaena",
+    "tarry stool"
+  ],
+  "memory loss": [
+    "forgetfulness",
+    "memory impairment"
+  ],
+  "mucus in stool": [
+    "diarrhea with mucus",
+    "mucoid diarrhea",
+    "mucoid stool",
+    "mucous diarrhea",
+    "mucous stool",
+    "mucus in stools"
+  ],
+  "muscle pain": [
+    "muscle ache",
+    "muscle soreness",
+    "myalgia"
+  ],
+  "nasal congestion": [
+    "blocked nose",
+    "congested nose",
+    "congestion",
+    "nasal obstruction",
+    "nose congestion",
+    "stuffy nose"
+  ],
+  "nausea": [
+    "feeling nauseous",
+    "feeling sick",
+    "nauseous"
+  ],
+  "neck pain": [
+    "cervical pain",
+    "cervicalgia"
+  ],
+  "night sweats": [
+    "nocturnal diaphoresis",
+    "nocturnal sweating",
+    "sleep hyperhidrosis"
+  ],
+  "nocturia": [
+    "frequent urination at night",
+    "nighttime urination",
+    "nycturia"
+  ],
+  "nocturnal cough": [
+    "cough at night",
+    "cough worse at night",
+    "cough, nocturnal",
+    "night cough",
+    "nighttime cough"
+  ],
+  "odynophagia": [
+    "pain on swallowing",
+    "pain when swallowing",
+    "painful swallowing"
+  ],
+  "orthopnea": [
+    "difficulty breathing when lying down",
+    "dyspnea on lying down",
+    "dyspnea when lying down",
+    "dyspnea when supine",
+    "inability to lie flat"
+  ],
+  "pain": [
+    "localized pain",
+    "specific pain"
+  ],
+  "painful lymph glands": [
+    "cervical lymph node tenderness",
+    "lymph node pain",
+    "lymph node tenderness",
+    "painful lymph node",
+    "painful lymph nodes in the neck",
+    "tender lymph node"
+  ],
+  "pallor": [
+    "pale skin",
+    "paleness"
+  ],
+  "palpitation": [
+    "abnormal heart beats",
+    "fast heartbeat",
+    "fast pulse",
+    "heart palpitation",
+    "heart racing",
+    "increased heart rate",
+    "palpitation on exertion",
+    "palpitation on lying down",
+    "palpitation upon recumbency",
+    "palpitations when lying down",
+    "racing heart",
+    "rapid heart rate",
+    "rapid heartbeat",
+    "rapid pulse",
+    "tachycardia",
+    "tachycardia on exertion",
+    "tachycardia on lying down",
+    "tachycardia on recumbency",
+    "tachycardia when lying down",
+    "tachycardia when supine"
+  ],
+  "paresthesia": [
+    "arm paresthesia",
+    "paresthesia in the arms",
+    "pins and needles",
+    "tingling",
+    "tingling sensation",
+    "tingling sensation in arms"
+  ],
+  "pharynx inflammation": [
+    "burning throat",
+    "pharyngalgia",
+    "pharyngeal burning",
+    "pharyngeal pain",
+    "pharyngitis",
+    "pharyngodynia",
+    "sore throat",
+    "throat burn",
+    "throat burning",
+    "throat inflammation",
+    "throat irritation",
+    "throat pain"
+  ],
+  "photophobia": [
+    "light intolerance",
+    "light sensitivity",
+    "sensitivity to light"
+  ],
+  "pleuritic chest pain": [
+    "chest pain on deep breathing",
+    "chest pain on inhalation",
+    "chest pain on inspiration",
+    "pleuritic pain"
+  ],
+  "poor wound healing": [
+    "abnormal wound healing",
+    "chronic wound",
+    "foot wound non-healing",
+    "foot wound that won't heal",
+    "non-healing skin wound",
+    "non-healing wound",
+    "nonhealing skin wound",
+    "nonhealing wound"
+  ],
+  "ptosis": [
+    "droopiness",
+    "drooping eyelid",
+    "droopy eyelid",
+    "evening ptosis",
+    "eyelid drooping",
+    "eyelid ptosis"
+  ],
+  "pyrosis": [
+    "acid indigestion",
+    "acid reflux",
+    "burning feeling behind breastbone",
+    "burning sensation behind breastbone",
+    "chest burning",
+    "heartburn",
+    "postprandial chest burning",
+    "postprandial heartburn",
+    "postprandial retrosternal burning sensation",
+    "retrosternal burning",
+    "retrosternal burning sensation postprandial"
+  ],
+  "rash": [
+    "arm erythema",
+    "arm rash",
+    "body rash",
+    "chest rash",
+    "erythema",
+    "erythematous macule",
+    "erythematous patch",
+    "erythematous patches",
+    "erythematous rash",
+    "erythematous skin lesion",
+    "itchy rash",
+    "leg erythema",
+    "leg rash",
+    "pruritic rash",
+    "red patch",
+    "red patches",
+    "red rash",
+    "red skin patch",
+    "red skin patches",
+    "red skin spot",
+    "red spots",
+    "red spots on skin",
+    "redness",
+    "redness of skin",
+    "rubor",
+    "skin eruption",
+    "skin erythema",
+    "skin rash",
+    "skin redness",
+    "small red spot"
+  ],
+  "rhinorrhea": [
+    "nasal discharge",
+    "runny nose"
+  ],
+  "right lower quadrant abdominal pain": [
+    "lower right abdominal pain",
+    "pain in the lower right abdomen",
+    "right lower abdominal pain",
+    "right lower quadrant pain"
+  ],
+  "right upper quadrant abdominal pain": [
+    "right hypochondrial pain",
+    "right hypochondrium pain",
+    "right rib pain",
+    "right subcostal pain",
+    "right upper abdominal pain",
+    "right upper quadrant pain",
+    "right-sided abdominal pain under the ribs",
+    "right-sided rib pain",
+    "right-sided subcostal pain"
+  ],
+  "seizure": [
+    "convulsion"
+  ],
+  "severe headache": [
+    "headache, severe"
+  ],
+  "shakes": [
+    "shaking",
+    "shivering",
+    "trembling"
+  ],
+  "shoulder pain": [],
+  "skin lesion": [
+    "open wound",
+    "skin wound",
+    "wound"
+  ],
+  "skin peeling": [
+    "peeling skin",
+    "skin desquamation",
+    "skin is peeling"
+  ],
+  "sleep disturbance": [
+    "difficulty falling asleep",
+    "difficulty sleeping",
+    "insomnia",
+    "poor sleep",
+    "sleep difficulty",
+    "sleep disturbances",
+    "sleeplessness",
+    "trouble sleeping"
+  ],
+  "slurred speech": [
+    "dysarthria",
+    "speech slurring"
+  ],
+  "sneezing": [
+    "paroxysmal sneezing",
+    "sneeze"
+  ],
+  "stiff neck": [
+    "cervical stiffness",
+    "limited neck flexion",
+    "limited neck mobility",
+    "neck immobility",
+    "neck stiffness",
+    "nuchal rigidity"
+  ],
+  "syncope": [
+    "blackout",
+    "faint",
+    "fainting",
+    "loss of consciousness"
+  ],
+  "tachycardia": [
+    "abnormal heart beats",
+    "elevated heart rate",
+    "fast heartbeat",
+    "fast pulse",
+    "heart palpitation",
+    "heart racing",
+    "increased heart rate",
+    "palpitation",
+    "racing heart",
+    "rapid heart rate",
+    "rapid heartbeat",
+    "rapid pulse"
+  ],
+  "teeth chattering": [
+    "chattering teeth"
+  ],
+  "thirst": [
+    "excessive thirst",
+    "increased thirst",
+    "polydipsia"
+  ],
+  "tinnitus": [
+    "ear ringing",
+    "ringing in ears",
+    "ringing in the ears",
+    "sensation of noise"
+  ],
+  "tiredness": [
+    "extreme fatigue",
+    "fatigue",
+    "feeling tired",
+    "lack of energy",
+    "low energy",
+    "weariness"
+  ],
+  "toothache": [
+    "dental pain",
+    "tooth pain"
+  ],
+  "tremor": [
+    "hand shaking",
+    "hand tremor",
+    "involuntary hand shaking",
+    "shaking",
+    "shaky hands",
+    "trembling",
+    "trembling hands",
+    "uncontrollable hand shaking",
+    "uncontrollable shaking of the hands"
+  ],
+  "urinary frequency": [
+    "frequency of urination",
+    "frequent urination",
+    "increased urinary frequency"
+  ],
+  "vertigo": [
+    "spinning sensation"
+  ],
+  "vomiting": [
+    "bile vomiting",
+    "bilious emesis",
+    "bilious vomiting",
+    "emesis",
+    "throwing up",
+    "vomiting bile",
+    "vomiting of bile"
+  ],
+  "weakness": [
+    "asthenia",
+    "general weakness",
+    "generalized weakness",
+    "lack of strength",
+    "loss of strength"
+  ],
+  "weight loss": [
+    "loss of weight",
+    "unexplained weight loss",
+    "unintentional weight loss"
+  ],
+  "wet cough": [
+    "cough with phlegm",
+    "cough with sputum",
+    "cough with sputum production",
+    "coughing up green phlegm",
+    "coughing up phlegm",
+    "productive cough",
+    "productive cough with green sputum"
+  ],
+  "wheezing": [
+    "wheeze"
+  ],
+  "wound discharge": [
+    "oozing wound",
+    "wound exudate",
+    "wound oozing"
+  ]
+}

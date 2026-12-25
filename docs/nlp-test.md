@@ -14,6 +14,9 @@ nav_order: 7
 
 ---
 
+{: .note }
+This page documents the evaluation from the master's thesis, made with [the earlier version of notebook 01](https://github.com/nemanjaASE/NeSy-X/blob/40527374813d9886993e7e3d1f970d3891e9fe54/notebooks/pipeline/execution/01-nlp-llm.ipynb). The model and the prompt now used in that notebook come from the [symptom extraction benchmark](https://github.com/nemanjaASE/NeSy-X/tree/main/notebooks/benchmarks/symptom-extraction), which uses other texts, labels and scoring, so the numbers are not comparable.
+
 ## 📋 Introduction
 
 This section documents the evaluation of the natural language processing layer used in the NeSy-X framework. The role of this layer is to extract symptoms from unstructured English text and organize them into two structured lists: present symptoms and absent symptoms.

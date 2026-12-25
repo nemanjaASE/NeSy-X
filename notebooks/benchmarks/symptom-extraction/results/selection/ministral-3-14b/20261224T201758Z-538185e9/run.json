@@ -1,0 +1,2195 @@
+{
+  "schema_version": "symptom-extraction-run-v2",
+  "run_id": "20261224T201758Z-538185e9",
+  "created_at": "2026-12-24T20:17:58.549300+00:00",
+  "part": "selection",
+  "model": {
+    "name": "ministral-3:14b",
+    "digest": "4760c35aeb9d9e9c6174c2492562c0b999e80a222804fd96b1915ab72bbcdcf7",
+    "size_bytes": 9082537546,
+    "parameters": "13.9B",
+    "quantization": "Q4_K_M",
+    "has_thinking_mode": false,
+    "ollama_version": "0.40.25"
+  },
+  "options": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "num_predict": 1500,
+    "num_ctx": 4096
+  },
+  "gpu_share": 1.0,
+  "prompt": "thesis-0",
+  "prompt_sha256": "a0adb2b7cd5588fbc1e6abf8050622f2888530a6bc809a0f7a789dc9fca8f7bd",
+  "cases_sha256": "a90fde01316c303b3b480376c1f186adb5b3957e426020918edad508e50dca63",
+  "answers": [
+    {
+      "id": "SEL_001",
+      "present": [
+        "headache",
+        "fever"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.784,
+      "text": "```json\n{\n  \"present\": [\"headache\", \"fever\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_002",
+      "present": [
+        "headache",
+        "chills",
+        "cough"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.047,
+      "text": "```json\n{\n  \"present\": [\n    \"headache\",\n    \"chills\",\n    \"cough\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_003",
+      "present": [
+        "constipation",
+        "bloating",
+        "anorexia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.071,
+      "text": "```json\n{\n  \"present\": [\n    \"constipation\",\n    \"bloating\",\n    \"anorexia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_004",
+      "present": [
+        "joint pain",
+        "fever",
+        "generalized rash"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.064,
+      "text": "```json\n{\n  \"present\": [\n    \"joint pain\",\n    \"fever\",\n    \"generalized rash\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_005",
+      "present": [
+        "fatigue",
+        "weakness",
+        "body ache",
+        "muscle pain",
+        "joint pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.37,
+      "text": "```json\n{\n  \"present\": [\n    \"fatigue\",\n    \"weakness\",\n    \"body ache\",\n    \"muscle pain\",\n    \"joint pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_006",
+      "present": [
+        "pharyngeal pain",
+        "sneezing",
+        "rhinorrhea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.188,
+      "text": "```json\n{\n  \"present\": [\n    \"pharyngeal pain\",\n    \"sneezing\",\n    \"rhinorrhea\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_007",
+      "present": [
+        "dyspnea",
+        "shortness of breath",
+        "chest tightness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.216,
+      "text": "```json\n{\n  \"present\": [\n    \"dyspnea\",\n    \"shortness of breath\",\n    \"chest tightness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_008",
+      "present": [
+        "abdominal pain",
+        "bloating",
+        "abdominal cramp"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.131,
+      "text": "```json\n{\n  \"present\": [\n    \"abdominal pain\",\n    \"bloating\",\n    \"abdominal cramp\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_009",
+      "present": [
+        "bloodshot eye",
+        "lacrimation"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.834,
+      "text": "```json\n{\n  \"present\": [\"bloodshot eye\", \"lacrimation\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_010",
+      "present": [
+        "fever",
+        "chills",
+        "muscle pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.07,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"chills\",\n    \"muscle pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_011",
+      "present": [
+        "headache",
+        "dizziness",
+        "presyncope"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.106,
+      "text": "```json\n{\n  \"present\": [\n    \"headache\",\n    \"dizziness\",\n    \"presyncope\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_012",
+      "present": [
+        "generalized pruritus",
+        "rash",
+        "erythematous macules"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.258,
+      "text": "```json\n{\n  \"present\": [\n    \"generalized pruritus\",\n    \"rash\",\n    \"erythematous macules\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_013",
+      "present": [
+        "hemoptysis",
+        "pleuritic chest pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.027,
+      "text": "```json\n{\n  \"present\": [\n    \"hemoptysis\",\n    \"pleuritic chest pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_014",
+      "present": [
+        "cervical lymphadenopathy",
+        "lymph node tenderness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.076,
+      "text": "```json\n{\n  \"present\": [\n    \"cervical lymphadenopathy\",\n    \"lymph node tenderness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_015",
+      "present": [
+        "jaundice",
+        "dark urine"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.78,
+      "text": "```json\n{\n  \"present\": [\"jaundice\", \"dark urine\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_016",
+      "present": [
+        "right-sided abdominal pain",
+        "nausea",
+        "bilious vomiting"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.186,
+      "text": "```json\n{\n  \"present\": [\n    \"right-sided abdominal pain\",\n    \"nausea\",\n    \"bilious vomiting\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_017",
+      "present": [
+        "leg weakness",
+        "difficulty walking",
+        "difficulty climbing stairs"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.133,
+      "text": "```json\n{\n  \"present\": [\n    \"leg weakness\",\n    \"difficulty walking\",\n    \"difficulty climbing stairs\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_018",
+      "present": [
+        "nonhealing skin wound",
+        "wound discharge"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.022,
+      "text": "```json\n{\n  \"present\": [\n    \"nonhealing skin wound\",\n    \"wound discharge\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_019",
+      "present": [
+        "severe headache",
+        "neck stiffness",
+        "photophobia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.166,
+      "text": "```json\n{\n  \"present\": [\n    \"severe headache\",\n    \"neck stiffness\",\n    \"photophobia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_020",
+      "present": [
+        "bloody diarrhea",
+        "abdominal cramp",
+        "fever"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.158,
+      "text": "```json\n{\n  \"present\": [\n    \"bloody diarrhea\",\n    \"abdominal cramp\",\n    \"fever\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_021",
+      "present": [
+        "fever",
+        "nasal discharge",
+        "severe headache"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.115,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"nasal discharge\",\n    \"severe headache\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_022",
+      "present": [
+        "cough",
+        "dry throat",
+        "pharyngeal burning",
+        "odynophagia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.328,
+      "text": "```json\n{\n  \"present\": [\n    \"cough\",\n    \"dry throat\",\n    \"pharyngeal burning\",\n    \"odynophagia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_023",
+      "present": [
+        "abdominal pain",
+        "abdominal cramp",
+        "frequent urination"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.229,
+      "text": "```json\n{\n  \"present\": [\n    \"abdominal pain\",\n    \"abdominal cramp\",\n    \"frequent urination\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_024",
+      "present": [
+        "fatigue",
+        "weakness",
+        "lethargy",
+        "difficulty arising"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.279,
+      "text": "```json\n{\n  \"present\": [\n    \"fatigue\",\n    \"weakness\",\n    \"lethargy\",\n    \"difficulty arising\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_025",
+      "present": [
+        "generalized body rash",
+        "erythematous patches",
+        "pruritus"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.233,
+      "text": "```json\n{\n  \"present\": [\n    \"generalized body rash\",\n    \"erythematous patches\",\n    \"pruritus\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_026",
+      "present": [
+        "headache",
+        "nausea",
+        "dizziness",
+        "general malaise",
+        "pre-syncope"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.458,
+      "text": "```json\n{\n  \"present\": [\n    \"headache\",\n    \"nausea\",\n    \"dizziness\",\n    \"general malaise\",\n    \"pre-syncope\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_027",
+      "present": [
+        "shoulder pain",
+        "knee pain",
+        "back pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.107,
+      "text": "```json\n{\n  \"present\": [\n    \"shoulder pain\",\n    \"knee pain\",\n    \"back pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_028",
+      "present": [
+        "chills",
+        "shivering",
+        "teeth chattering"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.106,
+      "text": "```json\n{\n  \"present\": [\n    \"chills\",\n    \"shivering\",\n    \"teeth chattering\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_029",
+      "present": [
+        "bloodshot eye",
+        "diplopia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.846,
+      "text": "```json\n{\n  \"present\": [\"bloodshot eye\", \"diplopia\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_030",
+      "present": [
+        "vomiting",
+        "nausea",
+        "abdominal discomfort"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.103,
+      "text": "```json\n{\n  \"present\": [\n    \"vomiting\",\n    \"nausea\",\n    \"abdominal discomfort\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_031",
+      "present": [
+        "fever",
+        "productive cough",
+        "hemoptysis"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.075,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"productive cough\",\n    \"hemoptysis\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_032",
+      "present": [
+        "severe headache",
+        "neck stiffness",
+        "limited neck mobility"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.129,
+      "text": "```json\n{\n  \"present\": [\n    \"severe headache\",\n    \"neck stiffness\",\n    \"limited neck mobility\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_033",
+      "present": [
+        "bloody diarrhea",
+        "mucus in stool",
+        "abdominal burning"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.22,
+      "text": "```json\n{\n  \"present\": [\n    \"bloody diarrhea\",\n    \"mucus in stool\",\n    \"abdominal burning\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_034",
+      "present": [
+        "weakness",
+        "dizziness",
+        "palpitation"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.1,
+      "text": "```json\n{\n  \"present\": [\n    \"weakness\",\n    \"dizziness\",\n    \"palpitation\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_035",
+      "present": [
+        "erythematous macules",
+        "skin rash"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.882,
+      "text": "```json\n{\n  \"present\": [\"erythematous macules\", \"skin rash\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_036",
+      "present": [
+        "dyspnea on exertion",
+        "leg swelling"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.062,
+      "text": "```json\n{\n  \"present\": [\n    \"dyspnea on exertion\",\n    \"leg swelling\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_037",
+      "present": [
+        "right-sided abdominal pain",
+        "nausea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.979,
+      "text": "```json\n{\n  \"present\": [\n    \"right-sided abdominal pain\",\n    \"nausea\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_038",
+      "present": [
+        "fever",
+        "severe headache",
+        "muscle pain",
+        "joint pain",
+        "body ache"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.404,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"severe headache\",\n    \"muscle pain\",\n    \"joint pain\",\n    \"body ache\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_039",
+      "present": [
+        "generalized pruritus",
+        "blister",
+        "erythema"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.163,
+      "text": "```json\n{\n  \"present\": [\n    \"generalized pruritus\",\n    \"blister\",\n    \"erythema\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_040",
+      "present": [
+        "dry cough",
+        "nocturnal cough",
+        "dyspnea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.187,
+      "text": "```json\n{\n  \"present\": [\n    \"dry cough\",\n    \"nocturnal cough\",\n    \"dyspnea\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_041",
+      "present": [
+        "severe headache",
+        "fever",
+        "cough",
+        "rhinorrhea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.283,
+      "text": "```json\n{\n  \"present\": [\n    \"severe headache\",\n    \"fever\",\n    \"cough\",\n    \"rhinorrhea\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_042",
+      "present": [
+        "diarrhea",
+        "abdominal pain",
+        "nausea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.122,
+      "text": "```json\n{\n  \"present\": [\n    \"diarrhea\",\n    \"abdominal pain\",\n    \"nausea\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_043",
+      "present": [
+        "severe throat pain",
+        "dysphagia",
+        "high fever"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.157,
+      "text": "```json\n{\n  \"present\": [\n    \"severe throat pain\",\n    \"dysphagia\",\n    \"high fever\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_044",
+      "present": [
+        "muscle pain",
+        "back pain",
+        "joint pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.104,
+      "text": "```json\n{\n  \"present\": [\n    \"muscle pain\",\n    \"back pain\",\n    \"joint pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_045",
+      "present": [
+        "erythematous rash",
+        "pruritic rash"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.054,
+      "text": "```json\n{\n  \"present\": [\n    \"erythematous rash\",\n    \"pruritic rash\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_046",
+      "present": [
+        "tachycardia",
+        "shortness of breath",
+        "dizziness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.162,
+      "text": "```json\n{\n  \"present\": [\n    \"tachycardia\",\n    \"shortness of breath\",\n    \"dizziness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_047",
+      "present": [
+        "fever (39.2°C)",
+        "severe headache",
+        "chills"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.272,
+      "text": "```json\n{\n  \"present\": [\n    \"fever (39.2°C)\",\n    \"severe headache\",\n    \"chills\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_048",
+      "present": [
+        "dry cough",
+        "nocturnal cough",
+        "dyspnea",
+        "shortness of breath"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.396,
+      "text": "```json\n{\n  \"present\": [\n    \"dry cough\",\n    \"nocturnal cough\",\n    \"dyspnea\",\n    \"shortness of breath\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_049",
+      "present": [
+        "lower abdominal pain",
+        "nausea",
+        "fever"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.111,
+      "text": "```json\n{\n  \"present\": [\n    \"lower abdominal pain\",\n    \"nausea\",\n    \"fever\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_050",
+      "present": [
+        "red eyes",
+        "eye burning",
+        "eye watering",
+        "photophobia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.277,
+      "text": "```json\n{\n  \"present\": [\n    \"red eyes\",\n    \"eye burning\",\n    \"eye watering\",\n    \"photophobia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_051",
+      "present": [
+        "bloody diarrhea",
+        "abdominal cramp",
+        "weakness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.16,
+      "text": "```json\n{\n  \"present\": [\n    \"bloody diarrhea\",\n    \"abdominal cramp\",\n    \"weakness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_052",
+      "present": [
+        "headache",
+        "neck stiffness",
+        "fever",
+        "limited neck flexion"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.271,
+      "text": "```json\n{\n  \"present\": [\n    \"headache\",\n    \"neck stiffness\",\n    \"fever\",\n    \"limited neck flexion\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_053",
+      "present": [
+        "generalized pruritus",
+        "erythematous rash",
+        "fatigue"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.224,
+      "text": "```json\n{\n  \"present\": [\n    \"generalized pruritus\",\n    \"erythematous rash\",\n    \"fatigue\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_054",
+      "present": [
+        "bilious vomiting",
+        "chest burning",
+        "fever (38°C)"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.254,
+      "text": "```json\n{\n  \"present\": [\n    \"bilious vomiting\",\n    \"chest burning\",\n    \"fever (38°C)\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_055",
+      "present": [
+        "productive cough",
+        "hemoptysis",
+        "chest pain on coughing"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.182,
+      "text": "```json\n{\n  \"present\": [\n    \"productive cough\",\n    \"hemoptysis\",\n    \"chest pain on coughing\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_056",
+      "present": [
+        "body ache",
+        "fatigue",
+        "weakness",
+        "muscle pain",
+        "joint pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.358,
+      "text": "```json\n{\n  \"present\": [\n    \"body ache\",\n    \"fatigue\",\n    \"weakness\",\n    \"muscle pain\",\n    \"joint pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_057",
+      "present": [
+        "right-sided abdominal pain",
+        "nausea",
+        "jaundiced skin"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.221,
+      "text": "```json\n{\n  \"present\": [\n    \"right-sided abdominal pain\",\n    \"nausea\",\n    \"jaundiced skin\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_058",
+      "present": [
+        "fever",
+        "chills",
+        "body ache",
+        "severe headache"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.224,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"chills\",\n    \"body ache\",\n    \"severe headache\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_059",
+      "present": [
+        "nasal discharge",
+        "sneezing",
+        "pharyngeal burning"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.151,
+      "text": "```json\n{\n  \"present\": [\n    \"nasal discharge\",\n    \"sneezing\",\n    \"pharyngeal burning\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_060",
+      "present": [
+        "shortness of breath",
+        "chest tightness",
+        "palpitation",
+        "tachycardia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.366,
+      "text": "```json\n{\n  \"present\": [\n    \"shortness of breath\",\n    \"chest tightness\",\n    \"palpitation\",\n    \"tachycardia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_061",
+      "present": [
+        "sore throat",
+        "chills"
+      ],
+      "absent": [
+        "cough",
+        "headache"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.265,
+      "text": "```json\n{\n  \"present\": [\n    \"sore throat\",\n    \"chills\"\n  ],\n  \"absent\": [\n    \"cough\",\n    \"headache\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_062",
+      "present": [
+        "nausea",
+        "vomiting"
+      ],
+      "absent": [
+        "diarrhea",
+        "abdominal pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.332,
+      "text": "```json\n{\n  \"present\": [\n    \"nausea\",\n    \"vomiting\"\n  ],\n  \"absent\": [\n    \"diarrhea\",\n    \"abdominal pain\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_063",
+      "present": [
+        "pharyngeal pain",
+        "headache",
+        "fever (38°C)"
+      ],
+      "absent": [
+        "sneezing",
+        "rhinorrhea"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.671,
+      "text": "```json\n{\n  \"present\": [\n    \"pharyngeal pain\",\n    \"headache\",\n    \"fever (38°C)\"\n  ],\n  \"absent\": [\n    \"sneezing\",\n    \"rhinorrhea\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_064",
+      "present": [
+        "fatigue",
+        "weakness",
+        "anorexia",
+        "lethargy"
+      ],
+      "absent": [
+        "fever",
+        "pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.594,
+      "text": "```json\n{\n  \"present\": [\n    \"fatigue\",\n    \"weakness\",\n    \"anorexia\",\n    \"lethargy\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"pain\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_065",
+      "present": [
+        "generalized body rash",
+        "pruritic rash",
+        "erythematous rash"
+      ],
+      "absent": [
+        "fever",
+        "joint pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.584,
+      "text": "```json\n{\n  \"present\": [\n    \"generalized body rash\",\n    \"pruritic rash\",\n    \"erythematous rash\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"joint pain\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_066",
+      "present": [
+        "tooth pain",
+        "gingival bleeding",
+        "weakness"
+      ],
+      "absent": [
+        "fever",
+        "vomiting"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.445,
+      "text": "```json\n{\n  \"present\": [\n    \"tooth pain\",\n    \"gingival bleeding\",\n    \"weakness\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"vomiting\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_067",
+      "present": [
+        "muscle pain",
+        "joint pain",
+        "back pain",
+        "headache",
+        "fatigue"
+      ],
+      "absent": [
+        "cough",
+        "fever",
+        "rash"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.829,
+      "text": "```json\n{\n  \"present\": [\n    \"muscle pain\",\n    \"joint pain\",\n    \"back pain\",\n    \"headache\",\n    \"fatigue\"\n  ],\n  \"absent\": [\n    \"cough\",\n    \"fever\",\n    \"rash\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_068",
+      "present": [
+        "orthopnea",
+        "chest tightness",
+        "palpitation",
+        "anxiety",
+        "dyspnea"
+      ],
+      "absent": [
+        "fever",
+        "cough"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.85,
+      "text": "```json\n{\n  \"present\": [\n    \"orthopnea\",\n    \"chest tightness\",\n    \"palpitation\",\n    \"anxiety\",\n    \"dyspnea\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"cough\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_069",
+      "present": [
+        "fever",
+        "headache",
+        "chills",
+        "muscle pain"
+      ],
+      "absent": [
+        "diarrhea",
+        "vomiting",
+        "rash"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.713,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"headache\",\n    \"chills\",\n    \"muscle pain\"\n  ],\n  \"absent\": [\n    \"diarrhea\",\n    \"vomiting\",\n    \"rash\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_070",
+      "present": [
+        "abdominal pain",
+        "bloating",
+        "abdominal cramp",
+        "nausea"
+      ],
+      "absent": [
+        "fever",
+        "hematochezia",
+        "hematemesis"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.917,
+      "text": "```json\n{\n  \"present\": [\n    \"abdominal pain\",\n    \"bloating\",\n    \"abdominal cramp\",\n    \"nausea\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"hematochezia\",\n    \"hematemesis\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_071",
+      "present": [
+        "fatigue",
+        "weakness",
+        "head heaviness",
+        "irritability",
+        "sleep disturbance"
+      ],
+      "absent": [
+        "fever",
+        "localized pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.812,
+      "text": "```json\n{\n  \"present\": [\n    \"fatigue\",\n    \"weakness\",\n    \"head heaviness\",\n    \"irritability\",\n    \"sleep disturbance\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"localized pain\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_072",
+      "present": [
+        "red eye",
+        "eye burning",
+        "eye watering",
+        "photophobia"
+      ],
+      "absent": [
+        "fever",
+        "headache",
+        "runny nose"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.812,
+      "text": "```json\n{\n  \"present\": [\n    \"red eye\",\n    \"eye burning\",\n    \"eye watering\",\n    \"photophobia\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"headache\",\n    \"runny nose\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_073",
+      "present": [
+        "dry cough",
+        "chest pain",
+        "cough at night",
+        "chronic cough (10 days)"
+      ],
+      "absent": [
+        "hemoptysis",
+        "fever",
+        "bloody sputum"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 2.089,
+      "text": "```json\n{\n  \"present\": [\n    \"dry cough\",\n    \"chest pain\",\n    \"cough at night\",\n    \"chronic cough (10 days)\"\n  ],\n  \"absent\": [\n    \"hemoptysis\",\n    \"fever\",\n    \"bloody sputum\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_074",
+      "present": [
+        "generalized pruritus",
+        "erythematous patches on arms",
+        "erythematous patches on legs"
+      ],
+      "absent": [
+        "fever",
+        "joint pain",
+        "fatigue"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.939,
+      "text": "```json\n{\n  \"present\": [\n    \"generalized pruritus\",\n    \"erythematous patches on arms\",\n    \"erythematous patches on legs\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"joint pain\",\n    \"fatigue\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_075",
+      "present": [
+        "headache",
+        "dizziness",
+        "leg weakness",
+        "gait difficulty"
+      ],
+      "absent": [
+        "fever",
+        "nausea",
+        "diarrhea"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.8,
+      "text": "```json\n{\n  \"present\": [\n    \"headache\",\n    \"dizziness\",\n    \"leg weakness\",\n    \"gait difficulty\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"nausea\",\n    \"diarrhea\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_076",
+      "present": [
+        "fever",
+        "chills",
+        "muscle pain",
+        "headache",
+        "general malaise"
+      ],
+      "absent": [
+        "cough",
+        "rash",
+        "diarrhea"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.903,
+      "text": "```json\n{\n  \"present\": [\n    \"fever\",\n    \"chills\",\n    \"muscle pain\",\n    \"headache\",\n    \"general malaise\"\n  ],\n  \"absent\": [\n    \"cough\",\n    \"rash\",\n    \"diarrhea\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_077",
+      "present": [
+        "nausea",
+        "vomiting",
+        "abdominal churning"
+      ],
+      "absent": [
+        "fever",
+        "abdominal pain",
+        "diarrhea"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.678,
+      "text": "```json\n{\n  \"present\": [\n    \"nausea\",\n    \"vomiting\",\n    \"abdominal churning\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"abdominal pain\",\n    \"diarrhea\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_078",
+      "present": [
+        "fatigue",
+        "low energy",
+        "sleep disturbance",
+        "irritability",
+        "palpitation",
+        "orthopnea"
+      ],
+      "absent": [
+        "pain",
+        "fever"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.891,
+      "text": "```json\n{\n  \"present\": [\n    \"fatigue\",\n    \"low energy\",\n    \"sleep disturbance\",\n    \"irritability\",\n    \"palpitation\",\n    \"orthopnea\"\n  ],\n  \"absent\": [\n    \"pain\",\n    \"fever\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_079",
+      "present": [
+        "neck pain",
+        "neck stiffness",
+        "headache on movement",
+        "cervical headache"
+      ],
+      "absent": [
+        "fever",
+        "rash",
+        "nausea"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.866,
+      "text": "```json\n{\n  \"present\": [\n    \"neck pain\",\n    \"neck stiffness\",\n    \"headache on movement\",\n    \"cervical headache\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"rash\",\n    \"nausea\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_080",
+      "present": [
+        "erythematous rash",
+        "pruritic rash",
+        "chest rash",
+        "arm rash"
+      ],
+      "absent": [
+        "fever",
+        "fatigue",
+        "joint pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.855,
+      "text": "```json\n{\n  \"present\": [\n    \"erythematous rash\",\n    \"pruritic rash\",\n    \"chest rash\",\n    \"arm rash\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"fatigue\",\n    \"joint pain\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_081",
+      "present": [
+        "seizure",
+        "tremor of the hands",
+        "uncontrollable shaking of the hands"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.351,
+      "text": "```json\n{\n  \"present\": [\n    \"seizure\",\n    \"tremor of the hands\",\n    \"uncontrollable shaking of the hands\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_082",
+      "present": [
+        "severe constipation",
+        "abdominal bloating"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.866,
+      "text": "```json\n{\n  \"present\": [\"severe constipation\", \"abdominal bloating\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_083",
+      "present": [
+        "hematuria",
+        "lumbar pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.954,
+      "text": "```json\n{\n  \"present\": [\n    \"hematuria\",\n    \"lumbar pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_084",
+      "present": [
+        "drowsiness",
+        "confusion",
+        "sleepiness",
+        "inability to stay awake"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.294,
+      "text": "```json\n{\n  \"present\": [\n    \"drowsiness\",\n    \"confusion\",\n    \"sleepiness\",\n    \"inability to stay awake\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_085",
+      "present": [
+        "tingling sensation in arms",
+        "numbness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.003,
+      "text": "```json\n{\n  \"present\": [\n    \"tingling sensation in arms\",\n    \"numbness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_086",
+      "present": [
+        "gingival bleeding",
+        "ecchymosis"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.979,
+      "text": "```json\n{\n  \"present\": [\n    \"gingival bleeding\",\n    \"ecchymosis\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_087",
+      "present": [
+        "unintentional weight loss",
+        "anorexia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.007,
+      "text": "```json\n{\n  \"present\": [\n    \"unintentional weight loss\",\n    \"anorexia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_088",
+      "present": [
+        "diplopia",
+        "ptosis"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.881,
+      "text": "```json\n{\n  \"present\": [\n    \"diplopia\",\n    \"ptosis\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_089",
+      "present": [
+        "high fever",
+        "hallucination"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.77,
+      "text": "```json\n{\n  \"present\": [\"high fever\", \"hallucination\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_090",
+      "present": [
+        "hiccups",
+        "early satiety",
+        "abdominal fullness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.182,
+      "text": "```json\n{\n  \"present\": [\n    \"hiccups\",\n    \"early satiety\",\n    \"abdominal fullness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_091",
+      "present": [
+        "skin peeling",
+        "oral ulcer",
+        "oral pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.074,
+      "text": "```json\n{\n  \"present\": [\n    \"skin peeling\",\n    \"oral ulcer\",\n    \"oral pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_092",
+      "present": [
+        "anxiety",
+        "palpitation",
+        "excessive sweating"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.153,
+      "text": "```json\n{\n  \"present\": [\n    \"anxiety\",\n    \"palpitation\",\n    \"excessive sweating\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_093",
+      "present": [
+        "tinnitus",
+        "vertigo"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.92,
+      "text": "```json\n{\n  \"present\": [\n    \"tinnitus\",\n    \"vertigo\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_094",
+      "present": [
+        "joint swelling",
+        "cyanosis"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.914,
+      "text": "```json\n{\n  \"present\": [\n    \"joint swelling\",\n    \"cyanosis\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_095",
+      "present": [
+        "dysarthria",
+        "slurred speech"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.826,
+      "text": "```json\n{\n  \"present\": [\"dysarthria\", \"slurred speech\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_096",
+      "present": [
+        "xerostomia",
+        "polydipsia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.854,
+      "text": "```json\n{\n  \"present\": [\"xerostomia\", \"polydipsia\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_097",
+      "present": [
+        "sharp chest pain",
+        "productive cough",
+        "cough-induced chest pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.168,
+      "text": "```json\n{\n  \"present\": [\n    \"sharp chest pain\",\n    \"productive cough\",\n    \"cough-induced chest pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_098",
+      "present": [
+        "insomnia",
+        "daytime irritability"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.975,
+      "text": "```json\n{\n  \"present\": [\n    \"insomnia\",\n    \"daytime irritability\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_099",
+      "present": [
+        "abdominal bulge",
+        "abdominal tenderness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.842,
+      "text": "```json\n{\n  \"present\": [\"abdominal bulge\", \"abdominal tenderness\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_100",
+      "present": [
+        "syncope",
+        "bradycardia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.929,
+      "text": "```json\n{\n  \"present\": [\n    \"syncope\",\n    \"bradycardia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_101",
+      "present": [
+        "vomiting",
+        "nausea",
+        "toothache"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.115,
+      "text": "```json\n{\n  \"present\": [\n    \"vomiting\",\n    \"nausea\",\n    \"toothache\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_102",
+      "present": [
+        "cough",
+        "sneezing"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.958,
+      "text": "```json\n{\n  \"present\": [\n    \"cough\",\n    \"sneezing\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_103",
+      "present": [
+        "seizure",
+        "shoulder pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.955,
+      "text": "```json\n{\n  \"present\": [\n    \"seizure\",\n    \"shoulder pain\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_104",
+      "present": [
+        "nosebleed",
+        "tinnitus"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.979,
+      "text": "```json\n{\n  \"present\": [\n    \"nosebleed\",\n    \"tinnitus\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_105",
+      "present": [
+        "xerostomia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.697,
+      "text": "```json\n{\n  \"present\": [\"xerostomia\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_106",
+      "present": [
+        "knee pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.663,
+      "text": "```json\n{\n  \"present\": [\"knee pain\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_107",
+      "present": [
+        "memory loss",
+        "insomnia"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.891,
+      "text": "```json\n{\n  \"present\": [\n    \"memory loss\",\n    \"insomnia\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_108",
+      "present": [
+        "rash",
+        "blisters",
+        "fever"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.024,
+      "text": "```json\n{\n  \"present\": [\n    \"rash\",\n    \"blisters\",\n    \"fever\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_109",
+      "present": [
+        "high blood pressure",
+        "headache",
+        "orthostatic dizziness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.152,
+      "text": "```json\n{\n  \"present\": [\n    \"high blood pressure\",\n    \"headache\",\n    \"orthostatic dizziness\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_110",
+      "present": [
+        "abdominal pain",
+        "heartburn"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.934,
+      "text": "```json\n{\n  \"present\": [\n    \"abdominal pain\",\n    \"heartburn\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_111",
+      "present": [
+        "hiccups"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.699,
+      "text": "```json\n{\n  \"present\": [\"hiccups\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_112",
+      "present": [
+        "palpitation",
+        "hand tremor"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.784,
+      "text": "```json\n{\n  \"present\": [\"palpitation\", \"hand tremor\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_113",
+      "present": [],
+      "absent": [
+        "food poisoning",
+        "diarrhea"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.778,
+      "text": "```json\n{\n  \"present\": [],\n  \"absent\": [\"food poisoning\", \"diarrhea\"]\n}\n```"
+    },
+    {
+      "id": "SEL_114",
+      "present": [
+        "hip pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.633,
+      "text": "```json\n{\n  \"present\": [\"hip pain\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_115",
+      "present": [
+        "cough",
+        "runny nose"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.921,
+      "text": "```json\n{\n  \"present\": [\n    \"cough\",\n    \"runny nose\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_116",
+      "present": [],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.554,
+      "text": "```json\n{\n  \"present\": [],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_117",
+      "present": [
+        "syncope",
+        "weakness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.757,
+      "text": "```json\n{\n  \"present\": [\"syncope\", \"weakness\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_118",
+      "present": [
+        "diarrhea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.672,
+      "text": "```json\n{\n  \"present\": [\"diarrhea\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_119",
+      "present": [
+        "abdominal pain",
+        "itchy rash"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.972,
+      "text": "```json\n{\n  \"present\": [\n    \"abdominal pain\",\n    \"itchy rash\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_120",
+      "present": [
+        "fever (39°C)",
+        "sore throat"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.059,
+      "text": "```json\n{\n  \"present\": [\n    \"fever (39°C)\",\n    \"sore throat\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_121",
+      "present": [
+        "nasal congestion",
+        "dry cough",
+        "watery eyes",
+        "eye irritation"
+      ],
+      "absent": [
+        "fever"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.487,
+      "text": "```json\n{\n  \"present\": [\n    \"nasal congestion\",\n    \"dry cough\",\n    \"watery eyes\",\n    \"eye irritation\"\n  ],\n  \"absent\": [\n    \"fever\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_122",
+      "present": [
+        "lower back pain",
+        "shoulder pain"
+      ],
+      "absent": [
+        "leg weakness"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.169,
+      "text": "```json\n{\n  \"present\": [\n    \"lower back pain\",\n    \"shoulder pain\"\n  ],\n  \"absent\": [\n    \"leg weakness\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_123",
+      "present": [
+        "heartburn",
+        "frequent belching",
+        "early satiety",
+        "postprandial discomfort"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.432,
+      "text": "```json\n{\n  \"present\": [\n    \"heartburn\",\n    \"frequent belching\",\n    \"early satiety\",\n    \"postprandial discomfort\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_124",
+      "present": [
+        "headache",
+        "nausea",
+        "sunburn peeling skin (shoulders)"
+      ],
+      "absent": [
+        "fever",
+        "vomiting"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.624,
+      "text": "```json\n{\n  \"present\": [\n    \"headache\",\n    \"nausea\",\n    \"sunburn peeling skin (shoulders)\"\n  ],\n  \"absent\": [\n    \"fever\",\n    \"vomiting\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_125",
+      "present": [
+        "foot ulcer",
+        "foot tingling",
+        "blurry vision"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.115,
+      "text": "```json\n{\n  \"present\": [\n    \"foot ulcer\",\n    \"foot tingling\",\n    \"blurry vision\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_126",
+      "present": [
+        "pallor",
+        "fatigue",
+        "palpitation",
+        "shortness of breath on exertion"
+      ],
+      "absent": [
+        "chest pain",
+        "syncope"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.776,
+      "text": "```json\n{\n  \"present\": [\n    \"pallor\",\n    \"fatigue\",\n    \"palpitation\",\n    \"shortness of breath on exertion\"\n  ],\n  \"absent\": [\n    \"chest pain\",\n    \"syncope\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_127",
+      "present": [
+        "nasal congestion",
+        "sneezing",
+        "anosmia",
+        "productive cough",
+        "fever (38.3°C)"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.606,
+      "text": "```json\n{\n  \"present\": [\n    \"nasal congestion\",\n    \"sneezing\",\n    \"anosmia\",\n    \"productive cough\",\n    \"fever (38.3°C)\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_128",
+      "present": [
+        "peripheral edema",
+        "orthostatic lightheadedness",
+        "dry cough"
+      ],
+      "absent": [
+        "rash"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.387,
+      "text": "```json\n{\n  \"present\": [\n    \"peripheral edema\",\n    \"orthostatic lightheadedness\",\n    \"dry cough\"\n  ],\n  \"absent\": [\n    \"rash\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_129",
+      "present": [
+        "leg swelling",
+        "knee pain",
+        "calf cramp",
+        "leg pain"
+      ],
+      "absent": [
+        "foot numbness"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.517,
+      "text": "```json\n{\n  \"present\": [\n    \"leg swelling\",\n    \"knee pain\",\n    \"calf cramp\",\n    \"leg pain\"\n  ],\n  \"absent\": [\n    \"foot numbness\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_130",
+      "present": [
+        "confusion",
+        "sleep disturbance",
+        "irritability",
+        "headache",
+        "concentration difficulty"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.397,
+      "text": "```json\n{\n  \"present\": [\n    \"confusion\",\n    \"sleep disturbance\",\n    \"irritability\",\n    \"headache\",\n    \"concentration difficulty\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_131",
+      "present": [
+        "abdominal cramp",
+        "watery diarrhea",
+        "vomiting",
+        "normal urine color"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.316,
+      "text": "```json\n{\n  \"present\": [\n    \"abdominal cramp\",\n    \"watery diarrhea\",\n    \"vomiting\",\n    \"normal urine color\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_132",
+      "present": [
+        "dysuria",
+        "urgency",
+        "frequent urination",
+        "hematuria"
+      ],
+      "absent": [
+        "back pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.56,
+      "text": "```json\n{\n  \"present\": [\n    \"dysuria\",\n    \"urgency\",\n    \"frequent urination\",\n    \"hematuria\"\n  ],\n  \"absent\": [\n    \"back pain\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_133",
+      "present": [
+        "wheezing",
+        "chest tightness",
+        "dyspnea",
+        "shortness of breath"
+      ],
+      "absent": [
+        "cough"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.645,
+      "text": "```json\n{\n  \"present\": [\n    \"wheezing\",\n    \"chest tightness\",\n    \"dyspnea\",\n    \"shortness of breath\"\n  ],\n  \"absent\": [\n    \"cough\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_134",
+      "present": [
+        "unintentional weight loss",
+        "anorexia",
+        "night sweats",
+        "abdominal lump"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.375,
+      "text": "```json\n{\n  \"present\": [\n    \"unintentional weight loss\",\n    \"anorexia\",\n    \"night sweats\",\n    \"abdominal lump\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_135",
+      "present": [
+        "neck stiffness",
+        "neck pain",
+        "orthostatic dizziness"
+      ],
+      "absent": [
+        "nausea",
+        "vomiting",
+        "headache"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.721,
+      "text": "```json\n{\n  \"present\": [\n    \"neck stiffness\",\n    \"neck pain\",\n    \"orthostatic dizziness\"\n  ],\n  \"absent\": [\n    \"nausea\",\n    \"vomiting\",\n    \"headache\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_136",
+      "present": [
+        "ear pain",
+        "tinnitus",
+        "vertigo",
+        "balance disorder"
+      ],
+      "absent": [
+        "fever"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.434,
+      "text": "```json\n{\n  \"present\": [\n    \"ear pain\",\n    \"tinnitus\",\n    \"vertigo\",\n    \"balance disorder\"\n  ],\n  \"absent\": [\n    \"fever\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_137",
+      "present": [
+        "eyelid ptosis",
+        "diplopia",
+        "dysphagia"
+      ],
+      "absent": [
+        "arm weakness"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.452,
+      "text": "```json\n{\n  \"present\": [\n    \"eyelid ptosis\",\n    \"diplopia\",\n    \"dysphagia\"\n  ],\n  \"absent\": [\n    \"arm weakness\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_138",
+      "present": [
+        "gingival bleeding",
+        "ecchymosis",
+        "epistaxis"
+      ],
+      "absent": [
+        "fever"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.374,
+      "text": "```json\n{\n  \"present\": [\n    \"gingival bleeding\",\n    \"ecchymosis\",\n    \"epistaxis\"\n  ],\n  \"absent\": [\n    \"fever\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_139",
+      "present": [
+        "insomnia",
+        "excessive daytime sleepiness",
+        "depressed mood"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.209,
+      "text": "```json\n{\n  \"present\": [\n    \"insomnia\",\n    \"excessive daytime sleepiness\",\n    \"depressed mood\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_140",
+      "present": [
+        "muscle pain",
+        "joint pain",
+        "chills",
+        "fever (39.1°C)",
+        "wife has cough"
+      ],
+      "absent": [
+        "cough"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.821,
+      "text": "```json\n{\n  \"present\": [\n    \"muscle pain\",\n    \"joint pain\",\n    \"chills\",\n    \"fever (39.1°C)\",\n    \"wife has cough\"\n  ],\n  \"absent\": [\n    \"cough\"\n  ]\n}\n```"
+    },
+    {
+      "id": "SEL_141",
+      "present": [
+        "vomiting",
+        "nausea"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.932,
+      "text": "```json\n{\n  \"present\": [\n    \"vomiting\",\n    \"nausea\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_142",
+      "present": [
+        "ear pain",
+        "tinnitus"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.784,
+      "text": "```json\n{\n  \"present\": [\"ear pain\", \"tinnitus\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_143",
+      "present": [
+        "ageusia"
+      ],
+      "absent": [
+        "fever"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.722,
+      "text": "```json\n{\n  \"present\": [\"ageusia\"],\n  \"absent\": [\"fever\"]\n}\n```"
+    },
+    {
+      "id": "SEL_144",
+      "present": [
+        "headache",
+        "headache (3 days)",
+        "painkiller-resistant headache"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.107,
+      "text": "```json\n{\n  \"present\": [\"headache\", \"headache (3 days)\", \"painkiller-resistant headache\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_145",
+      "present": [
+        "neck pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.678,
+      "text": "```json\n{\n  \"present\": [\"neck pain\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_146",
+      "present": [
+        "hiccups",
+        "sleep disturbance"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.969,
+      "text": "```json\n{\n  \"present\": [\n    \"hiccups\",\n    \"sleep disturbance\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_147",
+      "present": [
+        "burning sensation during urination"
+      ],
+      "absent": [
+        "hematuria",
+        "blood in urine"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 1.042,
+      "text": "```json\n{\n  \"present\": [\"burning sensation during urination\"],\n  \"absent\": [\"hematuria\", \"blood in urine\"]\n}\n```"
+    },
+    {
+      "id": "SEL_148",
+      "present": [
+        "heartburn",
+        "frequent belching"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.983,
+      "text": "```json\n{\n  \"present\": [\n    \"heartburn\",\n    \"frequent belching\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_149",
+      "present": [
+        "hand tremor",
+        "excessive sweating"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.847,
+      "text": "```json\n{\n  \"present\": [\"hand tremor\", \"excessive sweating\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_150",
+      "present": [
+        "wheezing"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.684,
+      "text": "```json\n{\n  \"present\": [\"wheezing\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_151",
+      "present": [
+        "dark urine",
+        "jaundiced skin"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.976,
+      "text": "```json\n{\n  \"present\": [\n    \"dark urine\",\n    \"jaundiced skin\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_152",
+      "present": [
+        "syncope",
+        "dizziness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.77,
+      "text": "```json\n{\n  \"present\": [\"syncope\", \"dizziness\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_153",
+      "present": [
+        "green sputum"
+      ],
+      "absent": [
+        "hemoptysis",
+        "bloody sputum"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.972,
+      "text": "```json\n{\n  \"present\": [\"green sputum\"],\n  \"absent\": [\"hemoptysis\", \"bloody sputum\"]\n}\n```"
+    },
+    {
+      "id": "SEL_154",
+      "present": [
+        "finger paresthesia",
+        "finger pain"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.856,
+      "text": "```json\n{\n  \"present\": [\"finger paresthesia\", \"finger pain\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_155",
+      "present": [
+        "vertigo",
+        "nausea",
+        "vomiting"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.886,
+      "text": "```json\n{\n  \"present\": [\"vertigo\", \"nausea\", \"vomiting\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_156",
+      "present": [
+        "shoulder pain",
+        "shoulder weakness",
+        "limited arm mobility"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.944,
+      "text": "```json\n{\n  \"present\": [\"shoulder pain\", \"shoulder weakness\", \"limited arm mobility\"],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_157",
+      "present": [
+        "anorexia",
+        "weight loss"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.912,
+      "text": "```json\n{\n  \"present\": [\n    \"anorexia\",\n    \"weight loss\"\n  ],\n  \"absent\": []\n}\n```"
+    },
+    {
+      "id": "SEL_158",
+      "present": [
+        "leg swelling"
+      ],
+      "absent": [
+        "chest pain"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.753,
+      "text": "```json\n{\n  \"present\": [\"leg swelling\"],\n  \"absent\": [\"chest pain\"]\n}\n```"
+    },
+    {
+      "id": "SEL_159",
+      "present": [
+        "hoarse voice"
+      ],
+      "absent": [
+        "sore throat"
+      ],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.774,
+      "text": "```json\n{\n  \"present\": [\"hoarse voice\"],\n  \"absent\": [\"sore throat\"]\n}\n```"
+    },
+    {
+      "id": "SEL_160",
+      "present": [
+        "black stool",
+        "dizziness"
+      ],
+      "absent": [],
+      "usable": true,
+      "cut_off": false,
+      "seconds": 0.914,
+      "text": "```json\n{\n  \"present\": [\n    \"black stool\",\n    \"dizziness\"\n  ],\n  \"absent\": []\n}\n```"
+    }
+  ]
+}

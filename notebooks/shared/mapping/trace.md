@@ -5,8 +5,13 @@
 The pipeline notebook `pipeline/execution/02-semantic-mapping.ipynb` uses
 `matching.map_findings` for candidate ranking and `trace.py`
 for descriptive provenance. Run the notebook from the beginning after restarting
-its kernel. The current policy remains top-1 cosine similarity with a manual,
-shared cutoff of 0.90. Neither top-k nor margin changes acceptance.
+its kernel. The current policy remains top-1 cosine similarity with manual
+cutoffs of 0.90 for present and 0.95 for absent findings. Neither top-k nor margin changes acceptance.
+
+## Case
+
+`case_id` and `original_input` come from `extracted_symptoms.json`, saved by notebook 01.
+`extraction` records the path of that file and its SHA-256.
 
 ## Candidate records
 
@@ -49,8 +54,8 @@ shared through `resolve_thresholds` and also applies to an empty case.
 For example, with cutoffs `{ "present": 0.90, "absent": 0.95 }`, a score of
 0.93 is accepted for a present finding and abstained for an absent finding.
 Equality with the applicable threshold is accepted. These numbers illustrate
-the rule, not an empirically validated policy. The notebook still configures
-the scalar 0.90. Change configuration and rerun rather than modifying trace
+the rule, not an empirically validated policy. The notebook
+uses the same two cutoffs. Change configuration and rerun rather than modifying trace
 fields or a constructed policy manually.
 
 `input_encoder` records the model name, requested revision, supplied encoding

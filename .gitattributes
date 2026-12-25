@@ -10,5 +10,11 @@ notebooks/benchmarks/*/datasets/** -text
 notebooks/benchmarks/*/results/** -text
 notebooks/benchmarks/*/comparisons/** -text
 
+# The extraction prompts are fingerprinted by SHA-256 of their exact bytes (extraction benchmark runs).
+notebooks/shared/extraction/prompts/** -text
+
 # The inference query is fingerprinted by SHA-256 of its exact bytes (inference results, benchmark manifest).
 notebooks/shared/inference/queries/** -text
+
+# The explanation prompt is fingerprinted by SHA-256 of its exact bytes (saved explanations).
+notebooks/shared/explanation/prompt.md -text

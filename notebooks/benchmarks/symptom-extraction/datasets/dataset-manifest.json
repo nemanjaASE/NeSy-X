@@ -1,0 +1,129 @@
+{
+  "dataset_version": "2.2",
+  "created": "2026-12-24",
+  "language": "en",
+  "selection": {
+    "cases": 160,
+    "source": "pipeline/execution/tests/nlp-extraction-test/symptom-extraction-test-data-en.json (SEL_001 to SEL_100; SEL_n is CANONICAL_n)",
+    "changes": [
+      "Denied symptoms were added to 19 cases.",
+      "The expected symptoms of the cases in 'relabelled' were changed to follow the labelling rules. The answers of five models on this set had been seen by then; no model had been run on the final evaluation set."
+    ],
+    "replaced": {
+      "ids": [
+        "SEL_002",
+        "SEL_003",
+        "SEL_027",
+        "SEL_029",
+        "SEL_036",
+        "SEL_061",
+        "SEL_066"
+      ],
+      "reason": "The thesis cases with these numbers repeated, or nearly repeated, an example in the extraction prompt. New cases of the same kind were written in their place, like the test cases."
+    },
+    "relabelled": [
+      "SEL_012",
+      "SEL_013",
+      "SEL_014",
+      "SEL_016",
+      "SEL_017",
+      "SEL_018",
+      "SEL_022",
+      "SEL_023",
+      "SEL_024",
+      "SEL_026",
+      "SEL_028",
+      "SEL_030",
+      "SEL_031",
+      "SEL_033",
+      "SEL_035",
+      "SEL_038",
+      "SEL_040",
+      "SEL_043",
+      "SEL_044",
+      "SEL_048",
+      "SEL_049",
+      "SEL_050",
+      "SEL_051",
+      "SEL_053",
+      "SEL_055",
+      "SEL_056",
+      "SEL_057",
+      "SEL_058",
+      "SEL_064",
+      "SEL_067",
+      "SEL_068",
+      "SEL_070",
+      "SEL_071",
+      "SEL_072",
+      "SEL_073",
+      "SEL_078",
+      "SEL_094",
+      "SEL_095",
+      "SEL_097"
+    ],
+    "groups": {
+      "simple": 79,
+      "denied": 21,
+      "context": 20,
+      "long": 20,
+      "informal": 20
+    },
+    "added": {
+      "ids": "SEL_101 to SEL_160",
+      "reason": "The first 100 cases had only simple complaints and denied symptoms, so a prompt or model chosen on them would not have been tried on the harder groups of the final evaluation set.",
+      "source": "Written by an AI assistant (Claude, Anthropic), which also wrote the final evaluation set and the revised prompt, after the results on the first 100 cases were known and before any evaluated model was run on them.",
+      "approved_by_author": true
+    }
+  },
+  "evaluation": {
+    "cases": 100,
+    "groups": {
+      "everyday": 20,
+      "denied": 20,
+      "context": 20,
+      "long": 20,
+      "informal": 20
+    },
+    "source": "Written for this benchmark by an AI assistant (Claude, Anthropic), which is not among the evaluated models, before any evaluated model was run on them.",
+    "reviewed_by_author": false,
+    "expert_review": {
+      "status": "pending",
+      "form": "../expert-review-form.xlsx",
+      "reviewer_profession": null,
+      "date": null,
+      "conclusion": null,
+      "changed_cases": []
+    },
+    "relabelled": [
+      "EVAL_073",
+      "EVAL_080",
+      "EVAL_082",
+      "EVAL_092"
+    ]
+  },
+  "accepted_terms": {
+    "concepts": 134,
+    "rule": "One table for all cases. Expected symptoms are names of the SYMP ontology; optional ones may not exist in it. The wordings are the exact synonyms of SYMP, the synonyms used in the thesis, and additions approved by the author. A name of another SYMP symptom is accepted only when it means the same.",
+    "excluded_ontology_synonyms": [
+      "bacterial gastroenteritis",
+      "difficult urine discharge",
+      "fecal incontinence",
+      "inconsolability",
+      "incontinence of feces"
+    ],
+    "added": {
+      "date": "2026-12-25",
+      "wordings": 116,
+      "symptoms": 52,
+      "approved_by_author": true,
+      "source": "Unmatched wordings pooled over five models and five prompts on the model selection set, listed without the names of the models. The assistant that made the list had seen the errors of the chosen model. No model had been run on the final evaluation set."
+    }
+  },
+  "files": {
+    "selection-cases.json": "a90fde01316c303b3b480376c1f186adb5b3957e426020918edad508e50dca63",
+    "evaluation-cases.json": "b6e11601548afc5b95cb4df080fc7018b082bd817ac12ec0d52d202cd004e211",
+    "accepted-terms.json": "8ba954441b2a0ff0c56316f0ec89fd653c12ab9c4fe1cec7e1b4d44dda1544ad"
+  },
+  "labelling_rules": "../labelling-rules.md"
+}

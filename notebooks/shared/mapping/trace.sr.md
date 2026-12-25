@@ -6,7 +6,12 @@ Notebook `pipeline/execution/02-semantic-mapping.ipynb` koristi
 `matching.map_findings` za rangiranje i `trace.py` za podatke
 o poreklu rezultata. Posle promene modula restartuj kernel i pokreni notebook
 od početka. Pravilo ostaje: prihvati top-1 ako je cosine similarity najmanje
-ručno zadati prag 0.90. Top-k i margin ne utiču na prihvatanje.
+ručno zadati prag: 0.90 za prisutne i 0.95 za poricane nalaze. Top-k i margin ne utiču na prihvatanje.
+
+## Slučaj
+
+`case_id` i `original_input` dolaze iz `extracted_symptoms.json`, koji čuva notebook 01.
+`extraction` beleži putanju tog fajla i njegov SHA-256.
 
 ## Kandidati i odluka
 
@@ -49,7 +54,7 @@ nepotpuni rečnici izazivaju ValueError. Provera važi i kada je ulaz prazan.
 Na primer, za pragove `{ "present": 0.90, "absent": 0.95 }` skor 0.93 se
 prihvata za present, a za absent dovodi do uzdržavanja. Jednakost sa pragom
 se prihvata. Ovo ilustruje računanje, a ne istraživački opravdan izbor pragova.
-Notebook i dalje koristi jedan broj 0.90. Menjaj konfiguraciju i ponovo pokreni
+Notebook koristi ta dva praga. Menjaj konfiguraciju i ponovo pokreni
 ćelije; nemoj ručno prepisivati odluke u trace-u ili već napravljeni policy.
 
 `input_encoder` beleži model, traženu reviziju, argumente kodiranja, aktivni

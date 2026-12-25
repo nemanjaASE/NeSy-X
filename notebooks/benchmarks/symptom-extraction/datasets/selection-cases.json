@@ -1,0 +1,1983 @@
+[
+  {
+    "id": "SEL_001",
+    "group": "simple",
+    "text": "I have a headache and a fever.",
+    "present": [
+      "headache",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_002",
+    "group": "simple",
+    "text": "I've had a headache, chills, and a cough since yesterday.",
+    "present": [
+      "headache",
+      "chills",
+      "cough"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_003",
+    "group": "simple",
+    "text": "I'm constipated, bloated, and I have no appetite.",
+    "present": [
+      "constipation",
+      "bloating",
+      "loss of appetite"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_004",
+    "group": "simple",
+    "text": "Joint pain, fever, and a rash all over my body.",
+    "present": [
+      "joint pain",
+      "fever",
+      "rash"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_005",
+    "group": "simple",
+    "text": "I feel extremely tired, weak, and my whole body feels run down.",
+    "present": [
+      "fatigue",
+      "weakness",
+      "malaise"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_006",
+    "group": "simple",
+    "text": "I have a sore throat, I'm sneezing, and my nose is running.",
+    "present": [
+      "pharynx inflammation",
+      "sneezing",
+      "rhinorrhea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_007",
+    "group": "simple",
+    "text": "I'm having trouble breathing, I feel short of breath, and my chest feels tight.",
+    "present": [
+      "dyspnea",
+      "chest tightness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_008",
+    "group": "simple",
+    "text": "My stomach hurts, I'm bloated, and I have cramps.",
+    "present": [
+      "abdominal pain",
+      "bloating",
+      "abdominal cramp"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_009",
+    "group": "simple",
+    "text": "My eyes are red and they're constantly tearing up.",
+    "present": [
+      "bloodshot eye",
+      "excessive tearing"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_010",
+    "group": "simple",
+    "text": "I have a fever, chills, and all my muscles ache.",
+    "present": [
+      "fever",
+      "chills",
+      "muscle pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_011",
+    "group": "simple",
+    "text": "Headache, dizziness, and I feel like I'm about to faint.",
+    "present": [
+      "headache",
+      "dizziness",
+      "lightheadedness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_012",
+    "group": "simple",
+    "text": "My whole body itches, I have a rash and small red spots.",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_013",
+    "group": "simple",
+    "text": "I have a cough with blood in the sputum and chest pain when I breathe deeply.",
+    "present": [
+      "hemoptysis",
+      "pleuritic chest pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_014",
+    "group": "simple",
+    "text": "My lymph nodes on my neck are swollen and painful to the touch.",
+    "present": [
+      "lymphadenopathy"
+    ],
+    "optional": [
+      "painful lymph glands"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_015",
+    "group": "simple",
+    "text": "I have jaundice and dark urine.",
+    "present": [
+      "jaundice",
+      "dark urine"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_016",
+    "group": "simple",
+    "text": "Pain under my right ribs, nausea, and I'm vomiting bile.",
+    "present": [
+      "right upper quadrant abdominal pain",
+      "nausea",
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_017",
+    "group": "simple",
+    "text": "I feel weakness in my legs, it's hard to walk and climb stairs.",
+    "present": [
+      "leg weakness",
+      "abnormality of gait"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_018",
+    "group": "simple",
+    "text": "I have a wound on my skin that won't heal and is oozing.",
+    "present": [
+      "poor wound healing",
+      "wound discharge"
+    ],
+    "optional": [
+      "skin lesion"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_019",
+    "group": "simple",
+    "text": "Severe headache, my neck is stiff, and I can't stand light.",
+    "present": [
+      "severe headache",
+      "stiff neck",
+      "photophobia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_020",
+    "group": "simple",
+    "text": "I have bloody diarrhea, stomach cramps, and a fever.",
+    "present": [
+      "bloody diarrhea",
+      "abdominal cramp",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_021",
+    "group": "simple",
+    "text": "I have a fever and my nose is running like a tap, my head is splitting.",
+    "present": [
+      "fever",
+      "rhinorrhea",
+      "headache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_022",
+    "group": "simple",
+    "text": "I'm coughing like crazy, my throat is dry and it burns when I swallow.",
+    "present": [
+      "cough",
+      "pharynx inflammation"
+    ],
+    "optional": [
+      "dry throat",
+      "odynophagia"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_023",
+    "group": "simple",
+    "text": "My stomach hurts terribly, I have cramps and I'm running to the bathroom every 10 minutes.",
+    "present": [
+      "abdominal pain",
+      "abdominal cramp"
+    ],
+    "optional": [
+      "diarrhea"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_024",
+    "group": "simple",
+    "text": "I feel like a rag, I have no energy, I can barely get out of bed.",
+    "present": [
+      "fatigue"
+    ],
+    "optional": [
+      "weakness",
+      "malaise"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_025",
+    "group": "simple",
+    "text": "I have a rash all over my body, red patches, and it itches like crazy.",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_026",
+    "group": "simple",
+    "text": "Headache, nausea, dizziness, I feel awful, like I'm going to collapse.",
+    "present": [
+      "headache",
+      "malaise",
+      "nausea",
+      "dizziness"
+    ],
+    "optional": [
+      "lightheadedness"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_027",
+    "group": "simple",
+    "text": "My shoulders, my knees and my back hurt after working in the garden.",
+    "present": [
+      "shoulder pain",
+      "knee pain",
+      "backache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_028",
+    "group": "simple",
+    "text": "I have chills, I'm shaking, and my teeth are chattering even though it's warm.",
+    "present": [
+      "chills"
+    ],
+    "optional": [
+      "shakes",
+      "teeth chattering"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_029",
+    "group": "simple",
+    "text": "My eyes are red and I see double.",
+    "present": [
+      "bloodshot eye",
+      "double vision"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_030",
+    "group": "simple",
+    "text": "I'm vomiting, I feel nauseous, and my stomach is turning.",
+    "present": [
+      "vomiting",
+      "nausea"
+    ],
+    "optional": [
+      "abdominal discomfort"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_031",
+    "group": "simple",
+    "text": "I have a fever and a cough with phlegm, sometimes with blood in it.",
+    "present": [
+      "fever",
+      "wet cough",
+      "hemoptysis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_032",
+    "group": "simple",
+    "text": "Terrible headache, stiff neck, I can't move my head.",
+    "present": [
+      "headache",
+      "stiff neck"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_033",
+    "group": "simple",
+    "text": "I have diarrhea with mucus and blood, and my stomach is burning.",
+    "present": [
+      "bloody diarrhea",
+      "abdominal pain"
+    ],
+    "optional": [
+      "mucus in stool"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_034",
+    "group": "simple",
+    "text": "I feel weak, dizzy, and my heart is beating very fast.",
+    "present": [
+      "weakness",
+      "dizziness",
+      "palpitation"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_035",
+    "group": "denied",
+    "text": "I have small red spots on my skin, they don't itch but look bad.",
+    "present": [
+      "rash"
+    ],
+    "optional": [],
+    "absent": [
+      "itching"
+    ]
+  },
+  {
+    "id": "SEL_036",
+    "group": "simple",
+    "text": "I'm short of breath when I climb the stairs and my legs are swollen.",
+    "present": [
+      "dyspnea",
+      "leg swelling"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_037",
+    "group": "simple",
+    "text": "My right side hurts under the ribs and I feel nauseous.",
+    "present": [
+      "right upper quadrant abdominal pain",
+      "nausea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_038",
+    "group": "simple",
+    "text": "I have a fever of 39°C, a splitting headache, and everything hurts.",
+    "present": [
+      "fever",
+      "headache",
+      "body ache"
+    ],
+    "optional": [
+      "muscle pain",
+      "joint pain"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_039",
+    "group": "simple",
+    "text": "My skin itches all over my body, I have blisters and redness.",
+    "present": [
+      "itching",
+      "blister",
+      "rash"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_040",
+    "group": "simple",
+    "text": "I've been coughing for a week, dry, worst at night, and I'm short of breath.",
+    "present": [
+      "dry cough",
+      "dyspnea"
+    ],
+    "optional": [
+      "nocturnal cough"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_041",
+    "group": "simple",
+    "text": "Terrible headache, temp 38.7, coughing, and my nose is running.",
+    "present": [
+      "headache",
+      "fever",
+      "cough",
+      "rhinorrhea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_042",
+    "group": "simple",
+    "text": "I've had diarrhea for 3 days, stomach pain and nausea.",
+    "present": [
+      "diarrhea",
+      "abdominal pain",
+      "nausea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_043",
+    "group": "simple",
+    "text": "My throat hurts terribly, swallowing is hard, and my fever has spiked.",
+    "present": [
+      "pharynx inflammation",
+      "dysphagia",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_044",
+    "group": "simple",
+    "text": "Everything hurts — muscles, back, joints — like I ran 10 km.",
+    "present": [
+      "muscle pain",
+      "backache",
+      "joint pain"
+    ],
+    "optional": [
+      "body ache"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_045",
+    "group": "simple",
+    "text": "I have a rash on my arms and legs, it itches and is red.",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_046",
+    "group": "simple",
+    "text": "My pulse is 110, I'm short of breath and dizzy.",
+    "present": [
+      "tachycardia",
+      "dyspnea",
+      "dizziness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_047",
+    "group": "simple",
+    "text": "I have a fever of 39.2°C, a splitting headache, and chills are shaking me.",
+    "present": [
+      "fever",
+      "headache",
+      "chills"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_048",
+    "group": "simple",
+    "text": "Dry cough, worst at night, and I feel like I'm running out of air.",
+    "present": [
+      "dry cough",
+      "dyspnea"
+    ],
+    "optional": [
+      "nocturnal cough"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_049",
+    "group": "simple",
+    "text": "Pain in the lower right abdomen, I feel nauseous and have a fever.",
+    "present": [
+      "right lower quadrant abdominal pain",
+      "nausea",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_050",
+    "group": "simple",
+    "text": "My eyes are red, they burn, they're watering, and I can't stand light.",
+    "present": [
+      "bloodshot eye",
+      "photophobia",
+      "excessive tearing"
+    ],
+    "optional": [
+      "eye burning"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_051",
+    "group": "simple",
+    "text": "I have bloody diarrhea, intestinal cramps, and weakness.",
+    "present": [
+      "bloody diarrhea",
+      "abdominal cramp",
+      "weakness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_052",
+    "group": "simple",
+    "text": "Headache, stiff neck, fever, and I can't move my head downward.",
+    "present": [
+      "headache",
+      "stiff neck",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_053",
+    "group": "simple",
+    "text": "My whole body itches, I have small red spots, and I feel run down.",
+    "present": [
+      "itching",
+      "rash",
+      "malaise"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_054",
+    "group": "simple",
+    "text": "I have been vomiting bile, I feel a sharp burning in my chest after eating, and my temperature is 38°C.",
+    "present": [
+      "vomiting",
+      "pyrosis",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_055",
+    "group": "simple",
+    "text": "I have a cough with phlegm, sometimes with blood, and my chest hurts when I cough.",
+    "present": [
+      "wet cough",
+      "chest pain",
+      "hemoptysis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_056",
+    "group": "simple",
+    "text": "I feel like I've been run over by a truck, totally exhausted and without any strength.",
+    "present": [
+      "fatigue",
+      "weakness"
+    ],
+    "optional": [
+      "malaise",
+      "body ache"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_057",
+    "group": "simple",
+    "text": "Pain under my right ribs, nausea, and I look slightly yellow in the face.",
+    "present": [
+      "right upper quadrant abdominal pain",
+      "nausea",
+      "jaundice"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_058",
+    "group": "simple",
+    "text": "I have a fever, I'm shaking, everything aches, and my head feels like it's going to explode.",
+    "present": [
+      "fever",
+      "chills",
+      "body ache",
+      "headache"
+    ],
+    "optional": [
+      "muscle pain",
+      "joint pain"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_059",
+    "group": "simple",
+    "text": "Runny nose, constant sneezing, and my throat is burning.",
+    "present": [
+      "rhinorrhea",
+      "sneezing",
+      "pharynx inflammation"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_060",
+    "group": "simple",
+    "text": "I'm short of breath, my chest feels tight, and my pulse is fast.",
+    "present": [
+      "dyspnea",
+      "chest tightness",
+      "tachycardia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_061",
+    "group": "denied",
+    "text": "I have a sore throat and chills, but no cough or headache.",
+    "present": [
+      "pharynx inflammation",
+      "chills"
+    ],
+    "optional": [],
+    "absent": [
+      "cough",
+      "headache"
+    ]
+  },
+  {
+    "id": "SEL_062",
+    "group": "denied",
+    "text": "The nausea and vomiting are terrible, but there's no diarrhea or stomach pain.",
+    "present": [
+      "nausea",
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": [
+      "diarrhea",
+      "abdominal pain"
+    ]
+  },
+  {
+    "id": "SEL_063",
+    "group": "denied",
+    "text": "My throat and head hurt, fever around 38°C, but no sneezing or runny nose.",
+    "present": [
+      "pharynx inflammation",
+      "headache",
+      "fever"
+    ],
+    "optional": [],
+    "absent": [
+      "sneezing",
+      "rhinorrhea"
+    ]
+  },
+  {
+    "id": "SEL_064",
+    "group": "denied",
+    "text": "I've been completely exhausted for 4 days — weak, run down, no appetite — but no fever or specific pain.",
+    "present": [
+      "exhaustion",
+      "weakness",
+      "loss of appetite",
+      "malaise"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "pain"
+    ]
+  },
+  {
+    "id": "SEL_065",
+    "group": "denied",
+    "text": "I have a rash all over my body, it itches and is red, but no fever or joint pain.",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "joint pain"
+    ]
+  },
+  {
+    "id": "SEL_066",
+    "group": "denied",
+    "text": "Terrible toothache, my gums are bleeding, I feel weak, but no fever or vomiting.",
+    "present": [
+      "toothache",
+      "gum bleeding",
+      "weakness"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "SEL_067",
+    "group": "denied",
+    "text": "For a week everything has hurt — muscles, joints, back, head, I'm tired — but no cough, no fever, no rash.",
+    "present": [
+      "muscle pain",
+      "joint pain",
+      "backache",
+      "headache",
+      "fatigue"
+    ],
+    "optional": [
+      "body ache"
+    ],
+    "absent": [
+      "cough",
+      "fever",
+      "rash"
+    ]
+  },
+  {
+    "id": "SEL_068",
+    "group": "denied",
+    "text": "I have trouble breathing when I lie down, chest tightness, heart racing, I'm anxious, something feels wrong — but no fever or cough.",
+    "present": [
+      "orthopnea",
+      "chest tightness",
+      "palpitation",
+      "anxiety"
+    ],
+    "optional": [
+      "dyspnea",
+      "malaise"
+    ],
+    "absent": [
+      "fever",
+      "cough"
+    ]
+  },
+  {
+    "id": "SEL_069",
+    "group": "denied",
+    "text": "I have a fever of 38.5°C, a splitting headache, chills, and muscle pain, but no diarrhea, no vomiting, no rash.",
+    "present": [
+      "fever",
+      "headache",
+      "chills",
+      "muscle pain"
+    ],
+    "optional": [],
+    "absent": [
+      "diarrhea",
+      "vomiting",
+      "rash"
+    ]
+  },
+  {
+    "id": "SEL_070",
+    "group": "denied",
+    "text": "My stomach hurts, I'm bloated, I have cramps and nausea, but no fever, no bloody diarrhea, no vomiting blood.",
+    "present": [
+      "abdominal pain",
+      "abdominal cramp",
+      "nausea",
+      "bloating"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "bloody diarrhea",
+      "hematemesis"
+    ]
+  },
+  {
+    "id": "SEL_071",
+    "group": "denied",
+    "text": "I feel awful — tired, weak, heavy-headed, irritable, sleeping badly — but no fever or localized pain.",
+    "present": [
+      "weakness",
+      "tiredness",
+      "irritability",
+      "malaise",
+      "sleep disturbance"
+    ],
+    "optional": [
+      "headache"
+    ],
+    "absent": [
+      "fever",
+      "pain"
+    ]
+  },
+  {
+    "id": "SEL_072",
+    "group": "denied",
+    "text": "I have red eyes, they burn, they're watering, light sensitivity — but no fever, no headache, no runny nose.",
+    "present": [
+      "bloodshot eye",
+      "excessive tearing",
+      "photophobia"
+    ],
+    "optional": [
+      "eye burning"
+    ],
+    "absent": [
+      "fever",
+      "headache",
+      "rhinorrhea"
+    ]
+  },
+  {
+    "id": "SEL_073",
+    "group": "denied",
+    "text": "I've been coughing for 10 days, dry, worst at night, sometimes my chest hurts when I cough — but no bloody sputum or fever.",
+    "present": [
+      "dry cough",
+      "chest pain"
+    ],
+    "optional": [
+      "nocturnal cough"
+    ],
+    "absent": [
+      "hemoptysis",
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_074",
+    "group": "denied",
+    "text": "Everything itches, I have red patches on my arms and legs — but no fever, no joint pain, no fatigue.",
+    "present": [
+      "itching",
+      "rash"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "joint pain",
+      "fatigue"
+    ]
+  },
+  {
+    "id": "SEL_075",
+    "group": "denied",
+    "text": "Headache, dizziness, leg weakness, hard to walk — but no fever, no nausea, no diarrhea.",
+    "present": [
+      "headache",
+      "dizziness",
+      "leg weakness",
+      "abnormality of gait"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "nausea",
+      "diarrhea"
+    ]
+  },
+  {
+    "id": "SEL_076",
+    "group": "denied",
+    "text": "I have a fever, chills, muscle pain, headache, I feel terrible — but no cough, no rash, no diarrhea.",
+    "present": [
+      "fever",
+      "chills",
+      "muscle pain",
+      "headache",
+      "malaise"
+    ],
+    "optional": [],
+    "absent": [
+      "cough",
+      "rash",
+      "diarrhea"
+    ]
+  },
+  {
+    "id": "SEL_077",
+    "group": "denied",
+    "text": "Nausea all week, vomiting sometimes, my stomach is churning — but no fever, no stomach pain, no diarrhea.",
+    "present": [
+      "nausea",
+      "abdominal discomfort",
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "abdominal pain",
+      "diarrhea"
+    ]
+  },
+  {
+    "id": "SEL_078",
+    "group": "denied",
+    "text": "I feel exhausted, no energy, sleeping badly, irritable, my pulse races when I lie down — but no pain or fever.",
+    "present": [
+      "fatigue",
+      "irritability",
+      "sleep disturbance",
+      "palpitation"
+    ],
+    "optional": [],
+    "absent": [
+      "pain",
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_079",
+    "group": "denied",
+    "text": "My neck hurts and is stiff, headache when I move my head — but no fever, no rash, no nausea.",
+    "present": [
+      "stiff neck",
+      "neck pain",
+      "headache"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "rash",
+      "nausea"
+    ]
+  },
+  {
+    "id": "SEL_080",
+    "group": "denied",
+    "text": "I have a rash on my chest and arms, it itches and is red — but no fever, no fatigue, no joint pain.",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "fatigue",
+      "joint pain"
+    ]
+  },
+  {
+    "id": "SEL_081",
+    "group": "simple",
+    "text": "I'm having seizures and my hands are shaking uncontrollably.",
+    "present": [
+      "seizure",
+      "tremor"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_082",
+    "group": "simple",
+    "text": "I have severe constipation and I feel very bloated.",
+    "present": [
+      "constipation",
+      "bloating"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_083",
+    "group": "simple",
+    "text": "I noticed blood in my urine and I have a sharp pain in my back.",
+    "present": [
+      "hematuria",
+      "backache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_084",
+    "group": "simple",
+    "text": "I feel very drowsy, confused, and I can't stay awake.",
+    "present": [
+      "drowsiness",
+      "confusion"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_085",
+    "group": "simple",
+    "text": "I have a strange tingling sensation in my arms and I feel numb.",
+    "present": [
+      "paresthesia",
+      "hypoesthesia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_086",
+    "group": "simple",
+    "text": "My gums are bleeding and I have small bruises all over my skin.",
+    "present": [
+      "gum bleeding",
+      "bruise"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_087",
+    "group": "simple",
+    "text": "I've lost a lot of weight recently without trying and I have no appetite.",
+    "present": [
+      "weight loss",
+      "loss of appetite"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_088",
+    "group": "simple",
+    "text": "I'm seeing double and my eyelids are drooping.",
+    "present": [
+      "double vision",
+      "ptosis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_089",
+    "group": "simple",
+    "text": "I have a very high fever and I'm starting to hallucinate.",
+    "present": [
+      "high fever",
+      "hallucination"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_090",
+    "group": "simple",
+    "text": "I can't stop hiccuping and my stomach feels very full quickly.",
+    "present": [
+      "hiccough",
+      "early satiety"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_091",
+    "group": "simple",
+    "text": "My skin is peeling and I have these painful ulcers in my mouth.",
+    "present": [
+      "skin peeling",
+      "lesions in mouth"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_092",
+    "group": "simple",
+    "text": "I feel very anxious, my heart is racing and I'm sweating a lot.",
+    "present": [
+      "anxiety",
+      "palpitation",
+      "diaphoresis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_093",
+    "group": "simple",
+    "text": "I have a ringing in my ears and I feel like the room is spinning.",
+    "present": [
+      "tinnitus",
+      "vertigo"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_094",
+    "group": "simple",
+    "text": "My joints are swollen and I have a blue tint to my lips.",
+    "present": [
+      "cyanosis"
+    ],
+    "optional": [
+      "joint swelling"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_095",
+    "group": "simple",
+    "text": "I'm having trouble speaking, my words are slurred.",
+    "present": [
+      "slurred speech"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_096",
+    "group": "simple",
+    "text": "I have a dry mouth and I'm thirsty all the time.",
+    "present": [
+      "dry mouth",
+      "thirst"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_097",
+    "group": "simple",
+    "text": "I have a sharp pain in my chest when I cough and I'm coughing up phlegm.",
+    "present": [
+      "chest pain",
+      "wet cough"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_098",
+    "group": "simple",
+    "text": "I'm struggling with insomnia and I feel very irritable during the day.",
+    "present": [
+      "insomnia",
+      "irritability"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_099",
+    "group": "simple",
+    "text": "I have a bulge in my abdomen and it's tender to the touch.",
+    "present": [
+      "abdominal mass",
+      "abdominal tenderness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_100",
+    "group": "simple",
+    "text": "I'm fainting frequently and my pulse is very slow.",
+    "present": [
+      "syncope",
+      "bradycardia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_101",
+    "group": "context",
+    "text": "My daughter has been throwing up since morning. I only have a toothache.",
+    "present": [
+      "toothache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_102",
+    "group": "context",
+    "text": "My husband has a bad cough, and last night I started sneezing.",
+    "present": [
+      "sneezing"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_103",
+    "group": "context",
+    "text": "When I was twelve I had seizures. Now I'm here because my shoulder hurts.",
+    "present": [
+      "shoulder pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_104",
+    "group": "context",
+    "text": "Last winter I had nosebleeds almost every day. This week I have a ringing in my ears.",
+    "present": [
+      "tinnitus"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_105",
+    "group": "context",
+    "text": "I'm worried the new pills will make me gain weight. So far they have only given me a dry mouth.",
+    "present": [
+      "dry mouth"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_106",
+    "group": "context",
+    "text": "I looked up my tablets and they can cause nausea. I take them because my knee hurts.",
+    "present": [
+      "knee pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_107",
+    "group": "context",
+    "text": "My mother can't remember names any more. I just have trouble falling asleep.",
+    "present": [
+      "insomnia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_108",
+    "group": "context",
+    "text": "A boy in my son's class has a rash and blisters. My son is fine, but I have a fever.",
+    "present": [
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_109",
+    "group": "context",
+    "text": "Both my parents have high blood pressure and headaches. I get dizzy when I stand up.",
+    "present": [
+      "dizziness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_110",
+    "group": "context",
+    "text": "I had hernia surgery in 2019 and my belly hurt for weeks afterwards. Now I have heartburn.",
+    "present": [
+      "pyrosis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_111",
+    "group": "context",
+    "text": "My sister feels sick every time she travels. My problem is different: I've had hiccups since yesterday.",
+    "present": [
+      "hiccough"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_112",
+    "group": "context",
+    "text": "Is it true that coffee can give you palpitations? I drink a lot of it, and my hands shake.",
+    "present": [
+      "tremor"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_113",
+    "group": "context",
+    "text": "My girlfriend had food poisoning and diarrhea last week. I ate the same thing and I feel perfectly fine.",
+    "present": [],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_114",
+    "group": "context",
+    "text": "Years ago I had jaundice after an infection. This time it's my hip that hurts.",
+    "present": [
+      "hip pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_115",
+    "group": "context",
+    "text": "My dog has been coughing, and so has my father. I have a runny nose.",
+    "present": [
+      "rhinorrhea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_116",
+    "group": "context",
+    "text": "I'm asking for my uncle: he gets chest pain when he walks. I don't have any symptoms myself.",
+    "present": [],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_117",
+    "group": "context",
+    "text": "My friend passed out at work yesterday. I've been feeling weak since this morning.",
+    "present": [
+      "weakness"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_118",
+    "group": "context",
+    "text": "If I start vomiting, should I stop the antibiotics? For now I only have diarrhea.",
+    "present": [
+      "diarrhea"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_119",
+    "group": "context",
+    "text": "My wife and I both ate the fish. She got a stomach ache, and I got an itchy rash.",
+    "present": [
+      "rash",
+      "itching"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_120",
+    "group": "context",
+    "text": "My child had a fever of 39 yesterday, but my own temperature is 36.6. I do have a sore throat.",
+    "present": [
+      "pharynx inflammation"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_121",
+    "group": "long",
+    "text": "I moved into an old flat in September. Since then my nose has been blocked, and I wake up with a dry cough. My eyes water whenever I clean. I don't have a fever.",
+    "present": [
+      "nasal congestion",
+      "dry cough",
+      "excessive tearing"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_122",
+    "group": "long",
+    "text": "On Saturday I helped a friend move house and carried a washing machine up the stairs. The next day my lower back hurt, and today my shoulder hurts too. I have no weakness in my legs.",
+    "present": [
+      "low backache",
+      "shoulder pain"
+    ],
+    "optional": [],
+    "absent": [
+      "leg weakness"
+    ]
+  },
+  {
+    "id": "SEL_123",
+    "group": "long",
+    "text": "I am 54 and I work nights. For a month I have had a burning feeling behind my breastbone after every meal, and I burp all the time. I have also started to feel full after a few bites. I haven't lost any weight.",
+    "present": [
+      "pyrosis",
+      "belching",
+      "early satiety"
+    ],
+    "optional": [],
+    "absent": [
+      "weight loss"
+    ]
+  },
+  {
+    "id": "SEL_124",
+    "group": "long",
+    "text": "We were at the seaside for a week and I spent a whole day in the sun. That evening I had a headache and felt sick. Now the skin on my shoulders is peeling. I haven't had a fever and I haven't vomited.",
+    "present": [
+      "headache",
+      "nausea",
+      "skin peeling"
+    ],
+    "optional": [],
+    "absent": [
+      "fever",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "SEL_125",
+    "group": "long",
+    "text": "I've had diabetes for ten years. There is a wound on my foot that won't heal, and my feet tingle at night. Lately my vision has been blurry as well.",
+    "present": [
+      "poor wound healing",
+      "paresthesia",
+      "blurred vision"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_126",
+    "group": "long",
+    "text": "I gave blood two weeks ago. Since then I've looked pale, I get tired quickly and my heart races when I hurry. I have had no chest pain and I haven't fainted.",
+    "present": [
+      "pallor",
+      "fatigue",
+      "palpitation"
+    ],
+    "optional": [],
+    "absent": [
+      "chest pain",
+      "syncope"
+    ]
+  },
+  {
+    "id": "SEL_127",
+    "group": "long",
+    "text": "It began on Thursday with a blocked nose and sneezing. By the weekend I had lost my sense of taste. Now I'm coughing up phlegm, and this morning my temperature was 38.3.",
+    "present": [
+      "nasal congestion",
+      "sneezing",
+      "ageusia",
+      "wet cough",
+      "fever"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_128",
+    "group": "long",
+    "text": "I've been taking a new tablet for my blood pressure since the beginning of the month. My legs are swollen, I feel lightheaded in the morning, and I have a dry cough that I can't get rid of. I don't have a rash.",
+    "present": [
+      "leg swelling",
+      "lightheadedness",
+      "dry cough"
+    ],
+    "optional": [],
+    "absent": [
+      "rash"
+    ]
+  },
+  {
+    "id": "SEL_129",
+    "group": "long",
+    "text": "I am a cook and I stand for ten hours a day. In the evening my legs are swollen and my knees hurt. At night I get cramps in my calves. My feet are not numb.",
+    "present": [
+      "leg swelling",
+      "knee pain",
+      "leg cramp"
+    ],
+    "optional": [],
+    "absent": [
+      "hypoesthesia"
+    ]
+  },
+  {
+    "id": "SEL_130",
+    "group": "long",
+    "text": "My grandfather lives with us and he has been confused lately, so I don't get much rest. I sleep badly, I'm irritable and I have a headache almost every day. I can't concentrate at work any more.",
+    "present": [
+      "sleep disturbance",
+      "irritability",
+      "headache",
+      "concentration difficulty"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_131",
+    "group": "long",
+    "text": "I ate mushrooms that we had picked ourselves. After about eight hours I got stomach cramps, then watery diarrhea, and I vomited several times. My urine is a normal colour.",
+    "present": [
+      "abdominal cramp",
+      "diarrhea",
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": [
+      "dark urine"
+    ]
+  },
+  {
+    "id": "SEL_132",
+    "group": "long",
+    "text": "Last year I had a kidney stone, and that pain was awful. Now it burns when I pee, I have to go every half hour, and there is blood in my urine. I don't have back pain this time.",
+    "present": [
+      "dysuria",
+      "urinary frequency",
+      "hematuria"
+    ],
+    "optional": [],
+    "absent": [
+      "backache"
+    ]
+  },
+  {
+    "id": "SEL_133",
+    "group": "long",
+    "text": "I was cleaning the attic on Friday. That night I started wheezing and my chest felt tight. I used my sister's inhaler, which helped for an hour. Now I'm short of breath, but I'm not coughing.",
+    "present": [
+      "wheezing",
+      "chest tightness",
+      "dyspnea"
+    ],
+    "optional": [],
+    "absent": [
+      "cough"
+    ]
+  },
+  {
+    "id": "SEL_134",
+    "group": "long",
+    "text": "For about three months something has been different. I've lost nine kilos without trying, I have no appetite, and I wake up soaked in sweat. A week ago I felt a lump in my belly.",
+    "present": [
+      "weight loss",
+      "loss of appetite",
+      "night sweats",
+      "abdominal mass"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_135",
+    "group": "long",
+    "text": "Since the car accident two days ago my neck has been stiff and painful. I also get dizzy when I stand up quickly. I haven't vomited and I don't have a headache.",
+    "present": [
+      "stiff neck",
+      "neck pain",
+      "dizziness"
+    ],
+    "optional": [],
+    "absent": [
+      "vomiting",
+      "headache"
+    ]
+  },
+  {
+    "id": "SEL_136",
+    "group": "long",
+    "text": "I woke up at four with an earache. In the morning my ear was ringing and the whole room was spinning. I had to hold on to the wall because I couldn't keep my balance. I have no fever.",
+    "present": [
+      "earache",
+      "tinnitus",
+      "vertigo",
+      "loss of balance"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_137",
+    "group": "long",
+    "text": "My teenage years were full of migraines, but they stopped long ago. What bothers me now is that my eyelid droops in the evening and I see double. Swallowing is also getting difficult. My arms are not weak.",
+    "present": [
+      "ptosis",
+      "double vision",
+      "dysphagia"
+    ],
+    "optional": [],
+    "absent": [
+      "arm weakness"
+    ]
+  },
+  {
+    "id": "SEL_138",
+    "group": "long",
+    "text": "I had two teeth pulled on Tuesday. Since then my gums have been bleeding, and today I noticed bruises on my arms. My nose bled this morning as well. I don't have a fever.",
+    "present": [
+      "gum bleeding",
+      "bruise",
+      "epistaxis"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_139",
+    "group": "long",
+    "text": "The baby kept us awake all winter, and now she finally sleeps. I still can't fall asleep, and during the day I'm so drowsy that I nod off at my desk. I feel down most of the time. My appetite is normal.",
+    "present": [
+      "insomnia",
+      "drowsiness",
+      "depression"
+    ],
+    "optional": [],
+    "absent": [
+      "loss of appetite"
+    ]
+  },
+  {
+    "id": "SEL_140",
+    "group": "long",
+    "text": "I've had the flu before, but never like this. My muscles and joints hurt, I have chills, and my temperature was 39.1 last night. My wife caught it too and she is coughing, but I'm not.",
+    "present": [
+      "muscle pain",
+      "joint pain",
+      "chills",
+      "fever"
+    ],
+    "optional": [],
+    "absent": [
+      "cough"
+    ]
+  },
+  {
+    "id": "SEL_141",
+    "group": "informal",
+    "text": "throwin up since 3am, cant keep anythin down",
+    "present": [
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_142",
+    "group": "informal",
+    "text": "ear hurts realy bad n its ringing",
+    "present": [
+      "earache",
+      "tinnitus"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_143",
+    "group": "informal",
+    "text": "cant taste anythin since tuesday, no fevr",
+    "present": [
+      "ageusia"
+    ],
+    "optional": [],
+    "absent": [
+      "fever"
+    ]
+  },
+  {
+    "id": "SEL_144",
+    "group": "informal",
+    "text": "tothache for 3 days, painkilers dont help",
+    "present": [
+      "toothache"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_145",
+    "group": "informal",
+    "text": "my nee is killing me after footbal",
+    "present": [
+      "knee pain"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_146",
+    "group": "informal",
+    "text": "hiccups for 2 days str8, cant sleep bc of it",
+    "present": [
+      "hiccough",
+      "insomnia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_147",
+    "group": "informal",
+    "text": "burnin wen i pee, no blood in it",
+    "present": [
+      "dysuria"
+    ],
+    "optional": [],
+    "absent": [
+      "hematuria"
+    ]
+  },
+  {
+    "id": "SEL_148",
+    "group": "informal",
+    "text": "hartburn evry time i eat, burpin alot",
+    "present": [
+      "pyrosis",
+      "belching"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_149",
+    "group": "informal",
+    "text": "my hands r shakin n im sweatin like crazy",
+    "present": [
+      "tremor",
+      "diaphoresis"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_150",
+    "group": "informal",
+    "text": "wheezin again, forgot my inhaler",
+    "present": [
+      "wheezing"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_151",
+    "group": "informal",
+    "text": "pee is realy dark, skin looks yelow",
+    "present": [
+      "dark urine",
+      "jaundice"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_152",
+    "group": "informal",
+    "text": "fainted 2day at the gym, feel ok now",
+    "present": [
+      "syncope"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_153",
+    "group": "informal",
+    "text": "cofing up green flem, no blood in it",
+    "present": [
+      "wet cough"
+    ],
+    "optional": [],
+    "absent": [
+      "hemoptysis"
+    ]
+  },
+  {
+    "id": "SEL_154",
+    "group": "informal",
+    "text": "pins n needels in my fingers al day",
+    "present": [
+      "paresthesia"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_155",
+    "group": "informal",
+    "text": "room is spining, trew up once",
+    "present": [
+      "vertigo",
+      "vomiting"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_156",
+    "group": "informal",
+    "text": "sholder hurts, cant lift my arm",
+    "present": [
+      "shoulder pain"
+    ],
+    "optional": [
+      "arm weakness"
+    ],
+    "absent": []
+  },
+  {
+    "id": "SEL_157",
+    "group": "informal",
+    "text": "no apetite, lost 5 kg this munth",
+    "present": [
+      "loss of appetite",
+      "weight loss"
+    ],
+    "optional": [],
+    "absent": []
+  },
+  {
+    "id": "SEL_158",
+    "group": "informal",
+    "text": "legs r swolen, no chest pain tho",
+    "present": [
+      "leg swelling"
+    ],
+    "optional": [],
+    "absent": [
+      "chest pain"
+    ]
+  },
+  {
+    "id": "SEL_159",
+    "group": "informal",
+    "text": "voice is all horse since sunday, no sore throte",
+    "present": [
+      "hoarseness"
+    ],
+    "optional": [],
+    "absent": [
+      "pharynx inflammation"
+    ]
+  },
+  {
+    "id": "SEL_160",
+    "group": "informal",
+    "text": "black poo 4 2 days n im dizy",
+    "present": [
+      "melena",
+      "dizziness"
+    ],
+    "optional": [],
+    "absent": []
+  }
+]

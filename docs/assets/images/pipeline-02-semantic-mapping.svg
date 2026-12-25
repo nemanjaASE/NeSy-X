@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="322" viewBox="0 0 780 322" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Notebook 02: semantic mapping</title>
+<desc>Input: symptom expressions, present and absent. An embedding model compares each symptom with all concepts of the Symptom Ontology, takes the most similar one and accepts it above a threshold, which is higher for denied symptoms. Output: matched_symptoms.json for notebook 03 and mapping_trace.json for notebooks 03 and 04. Example: the denied symptom back pain is mapped to the concept backache with similarity 0.96, threshold 0.95.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
+</defs>
+<rect width="780" height="322" fill="#ffffff"/>
+<text x="144.486" y="28" font-size="12.18" fill="#5f6468">1 Extraction</text>
+<line x1="217.796" y1="24" x2="238.796" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="248.796" y="28" font-size="12.18" font-weight="bold" fill="#1f5c7a">2 Mapping</text>
+<line x1="318.026" y1="24" x2="339.026" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="349.026" y="28" font-size="12.18" fill="#5f6468">3 Inference</text>
+<line x1="418.963" y1="24" x2="439.963" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="449.963" y="28" font-size="12.18" fill="#5f6468">4 Uncertainty</text>
+<line x1="530.715" y1="24" x2="551.715" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="561.715" y="28" font-size="12.18" fill="#5f6468">5 Explanation</text>
+<text x="24" y="76" font-size="15.66" font-weight="bold" fill="#222222">a</text>
+<text x="42" y="76" font-size="13.92" fill="#222222">Symptoms</text>
+<line x1="24" y1="92" x2="204" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="32" y="117" font-size="13.05" font-weight="bold" fill="#222222">Present</text>
+<text x="140" y="117" font-size="13.05" font-weight="bold" fill="#222222">Absent</text>
+<line x1="24" y1="129" x2="204" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="32" y="145.625" font-size="13.05" fill="#222222">fever</text>
+<text x="140" y="145.625" font-size="13.05" font-weight="bold" fill="#1f5c7a">back pain</text>
+<text x="32" y="168.875" font-size="13.05" fill="#222222">rash</text>
+<text x="32" y="192.125" font-size="13.05" fill="#222222">chills</text>
+<text x="32" y="215.375" font-size="12.18" font-style="italic" fill="#5f6468">and 2 more</text>
+<line x1="24" y1="222" x2="204" y2="222" stroke="#222222" stroke-width="1"/>
+<text x="238" y="76" font-size="15.66" font-weight="bold" fill="#222222">b</text>
+<text x="256" y="76" font-size="13.92" fill="#222222">Semantic mapping</text>
+<rect x="238" y="92" width="212" height="37" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1"/>
+<rect x="238" y="92" width="212" height="130" fill="none" stroke="#1f5c7a" stroke-width="1"/>
+<text x="344" y="116" font-size="13.05" font-weight="bold" text-anchor="middle" fill="#17465d">Embedding model</text>
+<text x="252" y="149.5" font-size="13.05" fill="#222222">–</text>
+<text x="270" y="149.5" font-size="13.05" fill="#222222">Compares with all concepts</text>
+<text x="252" y="180.5" font-size="13.05" fill="#222222">–</text>
+<text x="270" y="180.5" font-size="13.05" fill="#222222">Takes the most similar one</text>
+<text x="252" y="211.5" font-size="13.05" fill="#222222">–</text>
+<text x="270" y="211.5" font-size="13.05" fill="#222222">Accepts above a threshold</text>
+<rect x="238" y="258" width="212" height="46" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="344" y="277" font-size="13.05" text-anchor="middle" fill="#222222">Symptom Ontology</text>
+<text x="344" y="294" font-size="11.31" font-style="italic" text-anchor="middle" fill="#5f6468">all symptom concepts</text>
+<line x1="344" y1="258" x2="344" y2="225" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="204" y1="157" x2="235" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="450" y1="157" x2="481" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="484" y="76" font-size="15.66" font-weight="bold" fill="#222222">c</text>
+<text x="502" y="76" font-size="13.92" fill="#222222">Matched concepts</text>
+<line x1="484" y1="92" x2="756" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="492" y="117" font-size="13.05" font-weight="bold" fill="#222222">Symptom</text>
+<text x="570" y="117" font-size="13.05" font-weight="bold" fill="#222222">Concept</text>
+<text x="668" y="117" font-size="13.05" font-weight="bold" text-anchor="end" fill="#222222">Sim.</text>
+<text x="750" y="117" font-size="13.05" font-weight="bold" text-anchor="end" fill="#222222">Threshold</text>
+<line x1="484" y1="129" x2="756" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="492" y="145.625" font-size="13.05" fill="#222222">fever</text>
+<text x="570" y="145.625" font-size="13.05" fill="#222222">fever</text>
+<text x="668" y="145.625" font-size="13.05" text-anchor="end" fill="#222222">1.00</text>
+<text x="750" y="145.625" font-size="13.05" text-anchor="end" fill="#222222">0.90</text>
+<text x="492" y="168.875" font-size="13.05" fill="#222222">rash</text>
+<text x="570" y="168.875" font-size="13.05" fill="#222222">rash</text>
+<text x="668" y="168.875" font-size="13.05" text-anchor="end" fill="#222222">1.00</text>
+<text x="750" y="168.875" font-size="13.05" text-anchor="end" fill="#222222">0.90</text>
+<text x="492" y="192.125" font-size="13.05" fill="#222222">chills</text>
+<text x="570" y="192.125" font-size="13.05" fill="#222222">chills</text>
+<text x="668" y="192.125" font-size="13.05" text-anchor="end" fill="#222222">1.00</text>
+<text x="750" y="192.125" font-size="13.05" text-anchor="end" fill="#222222">0.90</text>
+<text x="492" y="215.375" font-size="13.05" font-weight="bold" fill="#1f5c7a">back pain</text>
+<text x="570" y="215.375" font-size="13.05" font-weight="bold" fill="#1f5c7a">backache</text>
+<text x="668" y="215.375" font-size="13.05" font-weight="bold" text-anchor="end" fill="#1f5c7a">0.96</text>
+<text x="750" y="215.375" font-size="13.05" font-weight="bold" text-anchor="end" fill="#1f5c7a">0.95</text>
+<line x1="484" y1="222" x2="756" y2="222" stroke="#222222" stroke-width="1"/>
+<text x="484" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">matched_symptoms.json</text>
+<text x="635.375" y="246" font-size="11.74" font-style="italic" fill="#5f6468">to 3</text>
+<text x="484" y="264" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">mapping_trace.json</text>
+<text x="614.75" y="264" font-size="11.74" font-style="italic" fill="#5f6468">to 3 and 4</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="348" viewBox="0 0 780 348" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Notebook 01: symptom extraction</title>
+<desc>Input: the patient&#x27;s own words, for example &quot;I have a fever, chills and a rash. My stomach hurts and my eyes are red. My back doesn&#x27;t hurt.&quot; A large language model, guided by a system prompt, finds the symptoms, separates the denied ones and uses standard names. Output: present symptoms (fever, chills, rash, abdominal pain, bloodshot eye) and absent symptoms (back pain).</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
+</defs>
+<rect width="780" height="348" fill="#ffffff"/>
+<text x="143.463" y="28" font-size="12.18" font-weight="bold" fill="#1f5c7a">1 Extraction</text>
+<line x1="222.181" y1="24" x2="243.181" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="253.181" y="28" font-size="12.18" fill="#5f6468">2 Mapping</text>
+<line x1="319.05" y1="24" x2="340.05" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="350.05" y="28" font-size="12.18" fill="#5f6468">3 Inference</text>
+<line x1="419.986" y1="24" x2="440.986" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="450.986" y="28" font-size="12.18" fill="#5f6468">4 Uncertainty</text>
+<line x1="531.739" y1="24" x2="552.739" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="562.739" y="28" font-size="12.18" fill="#5f6468">5 Explanation</text>
+<text x="24" y="76" font-size="15.66" font-weight="bold" fill="#222222">a</text>
+<text x="42" y="76" font-size="13.92" fill="#222222">Patient text</text>
+<rect x="24" y="92" width="228" height="154" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="42.0" y="128" font-size="13.92" fill="#222222" xml:space="preserve" textLength="58.0">“I have a </text>
+<text x="100.0" y="128" font-size="13.92" fill="#222222" xml:space="preserve" textLength="30.9">fever</text>
+<line x1="100" y1="133" x2="131" y2="133" stroke="#222222" stroke-width="1.2"/>
+<text x="131.0" y="128" font-size="13.92" fill="#222222" xml:space="preserve" textLength="7.7">, </text>
+<text x="138.7" y="128" font-size="13.92" fill="#222222" xml:space="preserve" textLength="30.9">chills</text>
+<line x1="138.7" y1="133" x2="169.6" y2="133" stroke="#222222" stroke-width="1.2"/>
+<text x="169.6" y="128" font-size="13.92" fill="#222222" xml:space="preserve" textLength="27.1"> and</text>
+<text x="42.0" y="158" font-size="13.92" fill="#222222" xml:space="preserve" textLength="11.6">a </text>
+<text x="53.6" y="158" font-size="13.92" fill="#222222" xml:space="preserve" textLength="27.1">rash</text>
+<line x1="53.6" y1="163" x2="80.7" y2="163" stroke="#222222" stroke-width="1.2"/>
+<text x="80.7" y="158" font-size="13.92" fill="#222222" xml:space="preserve" textLength="30.2">. My </text>
+<text x="110.8" y="158" font-size="13.92" fill="#222222" xml:space="preserve" textLength="87.4">stomach hurts</text>
+<line x1="110.8" y1="163" x2="198.3" y2="163" stroke="#222222" stroke-width="1.2"/>
+<text x="42.0" y="188" font-size="13.92" fill="#222222" xml:space="preserve" textLength="49.5">and my </text>
+<text x="91.5" y="188" font-size="13.92" fill="#222222" xml:space="preserve" textLength="77.4">eyes are red</text>
+<line x1="91.5" y1="193" x2="168.9" y2="193" stroke="#222222" stroke-width="1.2"/>
+<text x="168.9" y="188" font-size="13.92" fill="#222222" xml:space="preserve" textLength="26.3">. My</text>
+<text x="42.0" y="218" font-size="13.92" fill="#222222" xml:space="preserve" textLength="105.6">back doesn&#x27;t hurt</text>
+<line x1="42" y1="223" x2="147.6" y2="223" stroke="#222222" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+<text x="147.6" y="218" font-size="13.92" fill="#222222" xml:space="preserve" textLength="8.5">.”</text>
+<line x1="24" y1="273" x2="50" y2="273" stroke="#222222" stroke-width="1.2"/>
+<text x="56" y="277" font-size="11.74" font-style="italic" fill="#222222">reported</text>
+<line x1="126" y1="273" x2="152" y2="273" stroke="#222222" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+<text x="158" y="277" font-size="11.74" font-style="italic" fill="#222222">denied</text>
+<text x="300" y="76" font-size="15.66" font-weight="bold" fill="#222222">b</text>
+<text x="318" y="76" font-size="13.92" fill="#222222">Symptom extraction</text>
+<rect x="300" y="92" width="208" height="37" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1"/>
+<rect x="300" y="92" width="208" height="154" fill="none" stroke="#1f5c7a" stroke-width="1"/>
+<text x="404" y="116" font-size="13.05" font-weight="bold" text-anchor="middle" fill="#17465d">Large language model</text>
+<text x="314" y="153.5" font-size="13.05" fill="#222222">–</text>
+<text x="332" y="153.5" font-size="13.05" fill="#222222">Finds the symptoms</text>
+<text x="314" y="192.5" font-size="13.05" fill="#222222">–</text>
+<text x="332" y="192.5" font-size="13.05" fill="#222222">Separates denied ones</text>
+<text x="314" y="231.5" font-size="13.05" fill="#222222">–</text>
+<text x="332" y="231.5" font-size="13.05" fill="#222222">Uses standard names</text>
+<rect x="300" y="282" width="208" height="46" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="404" y="301" font-size="13.05" text-anchor="middle" fill="#222222">System prompt</text>
+<text x="404" y="318" font-size="11.31" font-style="italic" text-anchor="middle" fill="#5f6468">rules and examples; no diagnosis</text>
+<line x1="404" y1="282" x2="404" y2="249" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="252" y1="169" x2="297" y2="169" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="508" y1="169" x2="553" y2="169" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="556" y="76" font-size="15.66" font-weight="bold" fill="#222222">c</text>
+<text x="574" y="76" font-size="13.92" fill="#222222">Extracted symptoms</text>
+<line x1="556" y1="92" x2="756" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="564" y="117" font-size="13.05" font-weight="bold" fill="#222222">Present</text>
+<text x="680" y="117" font-size="13.05" font-weight="bold" fill="#222222">Absent</text>
+<line x1="556" y1="129" x2="756" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="564" y="145.7" font-size="13.05" fill="#222222">fever</text>
+<text x="680" y="145.7" font-size="13.05" fill="#222222">back pain</text>
+<text x="564" y="169.1" font-size="13.05" fill="#222222">chills</text>
+<text x="564" y="192.5" font-size="13.05" fill="#222222">rash</text>
+<text x="564" y="215.9" font-size="13.05" fill="#222222">abdominal pain</text>
+<text x="564" y="239.3" font-size="13.05" fill="#222222">bloodshot eye</text>
+<line x1="556" y1="246" x2="756" y2="246" stroke="#222222" stroke-width="1"/>
+</svg>
