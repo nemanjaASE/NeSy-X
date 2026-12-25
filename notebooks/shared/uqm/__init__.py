@@ -11,7 +11,7 @@ model or database access, so the pipeline and the benchmark share them.
 
 Modules
 -------
-``policy``       rule version and limits (``policy.json``)
+``policy``       rule version and thresholds (``policy.json``)
 ``documents``    input/output schemas and input validation
 ``context``      values derived once per case
 ``sensitivity``  whether another reading of a finding would change the leader

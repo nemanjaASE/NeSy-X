@@ -1,12 +1,12 @@
 {
-  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
+  "case_id": "a2761057-24aa-40ec-9613-12db90fb557d",
   "conflicting_uris": [],
   "counts": {
-    "extracted_count": 7,
-    "mapped_count": 7,
+    "extracted_count": 6,
+    "mapped_count": 6,
     "unmapped_count": 0
   },
-  "created_at": "2026-12-21T11:10:08.405123+00:00",
+  "created_at": "2026-12-25T10:08:12.173503+00:00",
   "decision_policy": {
     "operator": ">=",
     "polarity_mode": "polarity_specific_thresholds",
@@ -25,21 +25,13 @@
     }
   },
   "embedding_model": "intfloat/multilingual-e5-large",
+  "extraction": {
+    "extracted_symptoms": "pipeline/execution/results/symptom-extraction/extracted_symptoms.json",
+    "extraction_sha256": "565169a08f99f14acd496d0e1cfbc164ee5a37bf366f5e00167d13dce0478057"
+  },
   "findings": [
     {
-      "input_symptom": "abdominal pain",
-      "kind": "present"
-    },
-    {
-      "input_symptom": "rash",
-      "kind": "present"
-    },
-    {
       "input_symptom": "fever",
-      "kind": "present"
-    },
-    {
-      "input_symptom": "bloodshot eye",
       "kind": "present"
     },
     {
@@ -47,7 +39,15 @@
       "kind": "present"
     },
     {
-      "input_symptom": "shock",
+      "input_symptom": "rash",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "abdominal pain",
+      "kind": "present"
+    },
+    {
+      "input_symptom": "bloodshot eye",
       "kind": "present"
     },
     {
@@ -105,94 +105,6 @@
       "applied_threshold": 0.9,
       "candidates": [
         {
-          "label": "abdominal pain",
-          "rank": 1,
-          "similarity": 0.9999999999998366,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000457"
-        },
-        {
-          "label": "abdominal cramp",
-          "rank": 2,
-          "similarity": 0.9652485733636694,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000001"
-        },
-        {
-          "label": "abdominal symptom",
-          "rank": 3,
-          "similarity": 0.9559480846111906,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000461"
-        },
-        {
-          "label": "abdominal discomfort",
-          "rank": 4,
-          "similarity": 0.9531802765217874,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000188"
-        },
-        {
-          "label": "abdominal tenderness",
-          "rank": 5,
-          "similarity": 0.9512990234953245,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000484"
-        }
-      ],
-      "decision": "accepted",
-      "decision_reason": "top1_at_or_above_threshold",
-      "input_symptom": "abdominal pain",
-      "is_match": true,
-      "kind": "present",
-      "mapped_symptom": "abdominal pain",
-      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
-      "mapping_margin": 0.03475142663616715,
-      "similarity": 0.9999999999998366
-    },
-    {
-      "applied_threshold": 0.9,
-      "candidates": [
-        {
-          "label": "rash",
-          "rank": 1,
-          "similarity": 0.9999999999998606,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000487"
-        },
-        {
-          "label": "papular rash",
-          "rank": 2,
-          "similarity": 0.9209589334428492,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000638"
-        },
-        {
-          "label": "ankle rash",
-          "rank": 3,
-          "similarity": 0.9165405653810154,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000640"
-        },
-        {
-          "label": "diffuse rash",
-          "rank": 4,
-          "similarity": 0.9054478979954036,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000252"
-        },
-        {
-          "label": "purpuric rash",
-          "rank": 5,
-          "similarity": 0.9038554850450846,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000660"
-        }
-      ],
-      "decision": "accepted",
-      "decision_reason": "top1_at_or_above_threshold",
-      "input_symptom": "rash",
-      "is_match": true,
-      "kind": "present",
-      "mapped_symptom": "rash",
-      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
-      "mapping_margin": 0.07904106655701137,
-      "similarity": 0.9999999999998606
-    },
-    {
-      "applied_threshold": 0.9,
-      "candidates": [
-        {
           "label": "fever",
           "rank": 1,
           "similarity": 0.9999999999997521,
@@ -232,50 +144,6 @@
       "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000613",
       "mapping_margin": 0.05889008241981819,
       "similarity": 0.9999999999997521
-    },
-    {
-      "applied_threshold": 0.9,
-      "candidates": [
-        {
-          "label": "bloodshot eye",
-          "rank": 1,
-          "similarity": 0.9999999999997504,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000446"
-        },
-        {
-          "label": "inflamed eyes",
-          "rank": 2,
-          "similarity": 0.9046508219554681,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000310"
-        },
-        {
-          "label": "eye symptom",
-          "rank": 3,
-          "similarity": 0.9026410561897542,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0019163"
-        },
-        {
-          "label": "eye discharge",
-          "rank": 4,
-          "similarity": 0.895386901142186,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000281"
-        },
-        {
-          "label": "icteric eyes",
-          "rank": 5,
-          "similarity": 0.8916259158105134,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000870"
-        }
-      ],
-      "decision": "accepted",
-      "decision_reason": "top1_at_or_above_threshold",
-      "input_symptom": "bloodshot eye",
-      "is_match": true,
-      "kind": "present",
-      "mapped_symptom": "bloodshot eye",
-      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
-      "mapping_margin": 0.09534917804428233,
-      "similarity": 0.9999999999997504
     },
     {
       "applied_threshold": 0.9,
@@ -325,45 +193,133 @@
       "applied_threshold": 0.9,
       "candidates": [
         {
-          "label": "shock",
+          "label": "rash",
           "rank": 1,
-          "similarity": 0.9999999999998638,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000450"
+          "similarity": 0.9999999999998604,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000487"
         },
         {
-          "label": "confusion",
+          "label": "papular rash",
           "rank": 2,
-          "similarity": 0.8869331668820613,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000016"
+          "similarity": 0.9209589334428492,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000638"
         },
         {
-          "label": "stupor",
+          "label": "ankle rash",
           "rank": 3,
-          "similarity": 0.8824024350524249,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000389"
+          "similarity": 0.9165405653810155,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000640"
         },
         {
-          "label": "pain",
+          "label": "diffuse rash",
           "rank": 4,
-          "similarity": 0.8808773138294417,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000099"
+          "similarity": 0.9054478979954037,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000252"
         },
         {
-          "label": "anaphylactic shock",
+          "label": "purpuric rash",
           "rank": 5,
-          "similarity": 0.8802851509043732,
-          "uri": "http://purl.obolibrary.org/obo/SYMP_0000895"
+          "similarity": 0.9038554850450845,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000660"
         }
       ],
       "decision": "accepted",
       "decision_reason": "top1_at_or_above_threshold",
-      "input_symptom": "shock",
+      "input_symptom": "rash",
       "is_match": true,
       "kind": "present",
-      "mapped_symptom": "shock",
-      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000450",
-      "mapping_margin": 0.11306683311780252,
-      "similarity": 0.9999999999998638
+      "mapped_symptom": "rash",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
+      "mapping_margin": 0.07904106655701126,
+      "similarity": 0.9999999999998604
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "abdominal pain",
+          "rank": 1,
+          "similarity": 0.9999999999998366,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000457"
+        },
+        {
+          "label": "abdominal cramp",
+          "rank": 2,
+          "similarity": 0.9652485733636694,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000001"
+        },
+        {
+          "label": "abdominal symptom",
+          "rank": 3,
+          "similarity": 0.9559480846111906,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000461"
+        },
+        {
+          "label": "abdominal discomfort",
+          "rank": 4,
+          "similarity": 0.9531802765217874,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000188"
+        },
+        {
+          "label": "abdominal tenderness",
+          "rank": 5,
+          "similarity": 0.9512990234953245,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000484"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "abdominal pain",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "abdominal pain",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
+      "mapping_margin": 0.03475142663616715,
+      "similarity": 0.9999999999998366
+    },
+    {
+      "applied_threshold": 0.9,
+      "candidates": [
+        {
+          "label": "bloodshot eye",
+          "rank": 1,
+          "similarity": 0.9999999999997504,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000446"
+        },
+        {
+          "label": "inflamed eyes",
+          "rank": 2,
+          "similarity": 0.9046508219554681,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000310"
+        },
+        {
+          "label": "eye symptom",
+          "rank": 3,
+          "similarity": 0.9026410561897542,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0019163"
+        },
+        {
+          "label": "eye discharge",
+          "rank": 4,
+          "similarity": 0.895386901142186,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000281"
+        },
+        {
+          "label": "icteric eyes",
+          "rank": 5,
+          "similarity": 0.8916259158105134,
+          "uri": "http://purl.obolibrary.org/obo/SYMP_0000870"
+        }
+      ],
+      "decision": "accepted",
+      "decision_reason": "top1_at_or_above_threshold",
+      "input_symptom": "bloodshot eye",
+      "is_match": true,
+      "kind": "present",
+      "mapped_symptom": "bloodshot eye",
+      "mapped_uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
+      "mapping_margin": 0.09534917804428233,
+      "similarity": 0.9999999999997504
     },
     {
       "applied_threshold": 0.95,
@@ -443,12 +399,11 @@
       "back pain"
     ],
     "present": [
-      "abdominal pain",
-      "rash",
       "fever",
-      "bloodshot eye",
       "chills",
-      "shock"
+      "rash",
+      "abdominal pain",
+      "bloodshot eye"
     ]
   },
   "retrieval": {

@@ -283,8 +283,8 @@ class RunTests(unittest.TestCase):
 
     def test_the_pipeline_notebook_saves_the_symptoms_of_one_text(self):
         notebooks = paths.NOTEBOOKS_DIR / "pipeline/execution"
-        cells = read_json(notebooks / "01-nlp-llm.ipynb")["cells"]
-        text = re.search(r'patient_text = "(.+)"', "".join(next(c for c in cells if c["id"] == "text")["source"])).group(1)
+        source = "".join(line for c in read_json(notebooks / "01-nlp-llm.ipynb")["cells"] for line in c["source"])
+        text = re.search(r'patient_text = "(.+)"', source).group(1)
         expected = case(text, ["headache", "fever"], ["sneezing"])
         with tempfile.TemporaryDirectory() as folder, patch.object(ollama, "request", FakeOllama([expected], broken="")):
             self.execute("01-nlp-llm.ipynb", Path(folder), notebooks, MODEL="good:1b")
@@ -298,18 +298,22 @@ class RunTests(unittest.TestCase):
 
     def execute(self, name, folder, notebooks=paths.EXTRACTION_BENCHMARK_DIR, **overrides):
         notebook = json.loads((notebooks / name).read_text(encoding="utf-8"))
-        namespace = {}
+        namespace, redirected = {}, False
         with (patch("pathlib.Path.cwd", return_value=paths.NOTEBOOKS_DIR), contextlib.redirect_stdout(io.StringIO()),
               patch("IPython.display.display")):
+            # Cells are found by content: nbstripout renumbers cell ids on commit.
             for cell in notebook["cells"]:
                 if cell["cell_type"] != "code":
                     continue
                 source = "".join(cell["source"]).replace('BENCHMARK_DIR / "results", PART', "RESULTS_DIR, PART")
                 exec(compile(source, f"notebook:{cell['id']}", "exec"), namespace)
-                if cell["id"] in ("config", "configuration"):
+                if source.startswith(("MODEL", "PART")):
                     namespace.update(overrides, RESULTS_DIR=folder / "results")
-                if cell["id"] == "setup":
+                if source.count("NOTEBOOKS_DIR = next("):
                     namespace.update(RESULTS_DIR=folder / "results", COMPARISONS_DIR=folder / "comparisons")
+                    redirected = True
+                if not redirected and "NOTEBOOKS_DIR" in namespace:
+                    self.fail("The results of the test would be written to the real folder.")
         return namespace
 
 

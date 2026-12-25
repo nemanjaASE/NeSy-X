@@ -1,14 +1,14 @@
 {
   "schema_version": "uqm-result-v1",
-  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
-  "created_at": "2026-12-22T20:59:07.031729+00:00",
+  "case_id": "a2761057-24aa-40ec-9613-12db90fb557d",
+  "created_at": "2026-12-25T10:09:43.972043+00:00",
   "sources": {
     "mapping_trace": "pipeline/execution/results/semantic-mapping/mapping_trace.json",
     "inference_result": "pipeline/execution/results/inference-and-scoring/inference_result.json",
-    "inference_sha256": "14539db81f53214a4d8a38e97d3455871d0b575607eea038a788f0f06c7d8370"
+    "inference_sha256": "68182842fea0796080a2b7f2272c31244464529a084159e4ad47374c359d8f96"
   },
   "inputs": {
-    "mapping_sha256": "c436e327672f11627041d4a4c78413e5aea20d84bb6dba798fbc6611ea0e1c6f",
+    "mapping_sha256": "62ca5722e2a5f3294def453c049e07cf4c5b5f4fe5340490b7369f7328db8891",
     "inference_query_sha256": "3dfa25b4396ad9e2072a226c7cf37711a4de6796d7f8b1863ca5c7244301aeb5",
     "knowledge_available": true
   },
@@ -24,46 +24,52 @@
       "few_matched_symptoms": 3
     }
   },
-  "status": "uncertain",
-  "status_label": "Uncertain",
-  "status_description": "A disease leads, but at least one check found a reason for doubt.",
+  "status": "cannot_distinguish",
+  "status_label": "Cannot distinguish",
+  "status_description": "Several diseases share the top score; the reported symptoms cannot tell them apart.",
   "leading": [
-    {
-      "disease": "septicemic plague",
-      "uri": "http://purl.obolibrary.org/obo/DOID_3481",
-      "rank": "1",
-      "normalized_score": 9.551344529675944
-    }
-  ],
-  "alternatives": [
     {
       "disease": "ornithosis",
       "uri": "http://purl.obolibrary.org/obo/DOID_11262",
-      "rank": "2–3",
+      "rank": "1–2",
       "normalized_score": 8.298574911099262
     },
     {
       "disease": "Haverhill fever",
       "uri": "http://purl.obolibrary.org/obo/DOID_13238",
-      "rank": "2–3",
+      "rank": "1–2",
       "normalized_score": 8.298574911099262
-    },
+    }
+  ],
+  "alternatives": [
     {
       "disease": "schistosomiasis",
       "uri": "http://purl.obolibrary.org/obo/DOID_1395",
-      "rank": "4",
+      "rank": "3",
       "normalized_score": 7.088274215940986
+    },
+    {
+      "disease": "septicemic plague",
+      "uri": "http://purl.obolibrary.org/obo/DOID_3481",
+      "rank": "4",
+      "normalized_score": 6.655135281677996
+    },
+    {
+      "disease": "endemic typhus",
+      "uri": "http://purl.obolibrary.org/obo/DOID_0050481",
+      "rank": "5",
+      "normalized_score": 6.273132986002454
     }
   ],
   "reasons": [
     {
       "id": "exclusion_changes_leader",
       "severity": "high",
-      "message": "Korean hemorrhagic fever (10.42) would rank above the current leader, but was ruled out by an uncertain reading of an absent symptom: 'back pain' → 'backache'.",
+      "message": "Korean hemorrhagic fever (8.37) would rank above the current leader, but was ruled out by an uncertain reading of an absent symptom: 'back pain' → 'backache'.",
       "evidence": {
         "excluded_disease": "Korean hemorrhagic fever",
-        "excluded_score": 10.419075212049162,
-        "leader_score": 9.551344529675944,
+        "excluded_score": 8.37114601305462,
+        "leader_score": 8.298574911099262,
         "blocking_symptoms": [
           "backache"
         ],
@@ -75,7 +81,7 @@
     {
       "id": "uncertain_mapping",
       "severity": "medium",
-      "message": "'back pain' (absent) was read as 'backache', but similarity 0.960 is only 0.010 above the acceptance threshold 0.95 and the next candidate 'muscle pain' is only 0.030 lower. Without this reading, Korean hemorrhagic fever would rank first.",
+      "message": "'back pain' (absent) was read as 'backache', but similarity 0.960 is only 0.010 above the acceptance threshold 0.95 and the next candidate 'muscle pain' is only 0.030 lower.",
       "evidence": {
         "input_symptom": "back pain",
         "kind": "absent",
@@ -84,32 +90,16 @@
         "applied_threshold": 0.95,
         "mapping_margin": 0.02984009660730258,
         "runner_up": "muscle pain",
-        "could_change_leader": true,
-        "alternative_reading": null,
-        "new_leader": "Korean hemorrhagic fever"
-      }
-    },
-    {
-      "id": "small_lead",
-      "severity": "medium",
-      "message": "The leading disease is only 13% ahead of the next (9.55 vs 8.30).",
-      "evidence": {
-        "score_first": 9.551344529675944,
-        "score_second": 8.298574911099262,
-        "relative_lead": 0.13116159873453814,
-        "next_diseases": [
-          "ornithosis",
-          "Haverhill fever"
-        ]
+        "could_change_leader": null
       }
     },
     {
       "id": "unexplained_symptoms",
       "severity": "low",
-      "message": "2 of 6 reported symptoms are not part of the leading disease: rash, bloodshot eye.",
+      "message": "2 of 5 reported symptoms are not part of the leading disease: abdominal pain, bloodshot eye.",
       "evidence": {
         "symptoms": [
-          "rash",
+          "abdominal pain",
           "bloodshot eye"
         ],
         "linked_to_no_disease": []
@@ -135,7 +125,7 @@
     {
       "check": "lead",
       "description": "The leading disease is clearly ahead of the next one.",
-      "result": "flagged"
+      "result": "not_checked"
     },
     {
       "check": "evidence_amount",
@@ -162,20 +152,12 @@
       "why": "If this symptom is in fact present, Korean hemorrhagic fever would rank first."
     },
     {
-      "type": "support_leader",
-      "ask_about": [
-        "hemorrhage into skin",
-        "prostration"
-      ],
-      "why": "These symptoms of septicemic plague were not reported."
-    },
-    {
       "type": "distinguish",
       "disease": "ornithosis",
       "ask_about": [
         "headache"
       ],
-      "why": "Only ornithosis has these symptoms among septicemic plague, ornithosis, Haverhill fever."
+      "why": "Only ornithosis has these symptoms among ornithosis, Haverhill fever."
     },
     {
       "type": "distinguish",
@@ -183,7 +165,7 @@
       "ask_about": [
         "joint pain"
       ],
-      "why": "Only Haverhill fever has these symptoms among septicemic plague, ornithosis, Haverhill fever."
+      "why": "Only Haverhill fever has these symptoms among ornithosis, Haverhill fever."
     }
   ]
 }

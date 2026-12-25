@@ -1,0 +1,137 @@
+{
+  "schema_version": "case-explanation-v1",
+  "case_id": "a2761057-24aa-40ec-9613-12db90fb557d",
+  "created_at": "2026-12-25T10:10:22.038185+00:00",
+  "sources": {
+    "uqm_result": "pipeline/execution/results/uncertainty-quantification/uqm_result.json",
+    "uqm_sha256": "4709f4f53961e1e00e4334dd44db9a767b0c7128e9a56fe9f603b18a595fa17e",
+    "inference_result": "pipeline/execution/results/inference-and-scoring/inference_result.json",
+    "inference_sha256": "68182842fea0796080a2b7f2272c31244464529a084159e4ad47374c359d8f96"
+  },
+  "model": {
+    "provider": "local",
+    "name": "gemma4:12b",
+    "prompt_version": "explanation-prompt-v3",
+    "prompt_sha256": "1c02bd7b5191e529ad930507dbb64091b52688ce7f0ae5b7dcb5688e38b8aa00"
+  },
+  "from_uqm": {
+    "status": "cannot_distinguish",
+    "status_label": "Cannot distinguish",
+    "leading": [
+      {
+        "disease": "ornithosis",
+        "uri": "http://purl.obolibrary.org/obo/DOID_11262",
+        "rank": "1–2",
+        "normalized_score": 8.298574911099262
+      },
+      {
+        "disease": "Haverhill fever",
+        "uri": "http://purl.obolibrary.org/obo/DOID_13238",
+        "rank": "1–2",
+        "normalized_score": 8.298574911099262
+      }
+    ],
+    "alternatives": [
+      {
+        "disease": "schistosomiasis",
+        "uri": "http://purl.obolibrary.org/obo/DOID_1395",
+        "rank": "3",
+        "normalized_score": 7.088274215940986
+      },
+      {
+        "disease": "septicemic plague",
+        "uri": "http://purl.obolibrary.org/obo/DOID_3481",
+        "rank": "4",
+        "normalized_score": 6.655135281677996
+      },
+      {
+        "disease": "endemic typhus",
+        "uri": "http://purl.obolibrary.org/obo/DOID_0050481",
+        "rank": "5",
+        "normalized_score": 6.273132986002454
+      }
+    ],
+    "reasons": [
+      {
+        "id": "exclusion_changes_leader",
+        "severity": "high",
+        "message": "Korean hemorrhagic fever (8.37) would rank above the current leader, but was ruled out by an uncertain reading of an absent symptom: 'back pain' → 'backache'.",
+        "evidence": {
+          "excluded_disease": "Korean hemorrhagic fever",
+          "excluded_score": 8.37114601305462,
+          "leader_score": 8.298574911099262,
+          "blocking_symptoms": [
+            "backache"
+          ],
+          "uncertain_readings": [
+            "back pain"
+          ]
+        }
+      },
+      {
+        "id": "uncertain_mapping",
+        "severity": "medium",
+        "message": "'back pain' (absent) was read as 'backache', but similarity 0.960 is only 0.010 above the acceptance threshold 0.95 and the next candidate 'muscle pain' is only 0.030 lower.",
+        "evidence": {
+          "input_symptom": "back pain",
+          "kind": "absent",
+          "mapped_symptom": "backache",
+          "similarity": 0.9597937028457459,
+          "applied_threshold": 0.95,
+          "mapping_margin": 0.02984009660730258,
+          "runner_up": "muscle pain",
+          "could_change_leader": null
+        }
+      },
+      {
+        "id": "unexplained_symptoms",
+        "severity": "low",
+        "message": "2 of 5 reported symptoms are not part of the leading disease: abdominal pain, bloodshot eye.",
+        "evidence": {
+          "symptoms": [
+            "abdominal pain",
+            "bloodshot eye"
+          ],
+          "linked_to_no_disease": []
+        }
+      }
+    ],
+    "follow_up": [
+      {
+        "type": "confirm_absent",
+        "ask_about": [
+          "back pain"
+        ],
+        "why": "If this symptom is in fact present, Korean hemorrhagic fever would rank first."
+      },
+      {
+        "type": "distinguish",
+        "disease": "ornithosis",
+        "ask_about": [
+          "headache"
+        ],
+        "why": "Only ornithosis has these symptoms among ornithosis, Haverhill fever."
+      },
+      {
+        "type": "distinguish",
+        "disease": "Haverhill fever",
+        "ask_about": [
+          "joint pain"
+        ],
+        "why": "Only Haverhill fever has these symptoms among ornithosis, Haverhill fever."
+      }
+    ]
+  },
+  "text": {
+    "summary": "The leading diseases are ornithosis and Haverhill fever. These diseases cannot be told apart based on the reported symptoms.",
+    "why_this_result": "For both ornithosis and Haverhill fever, the symptoms of rash, fever, and chills are explained, while abdominal pain and bloodshot eye are not. Additionally, the patient did not mention headache for ornithosis or joint pain for Haverhill fever.",
+    "reliability": "Cannot distinguish. Korean hemorrhagic fever would rank above the leading disease, but it was ruled out because the patient denied 'back pain'. The patient denied 'back pain', which the system understood as 'backache', which may be a misunderstanding. The leading disease does not explain these symptoms of the patient: abdominal pain, bloodshot eye.",
+    "alternatives": "Schistosomiasis explains rash, abdominal pain, fever, and chills, but not bloodshot eye. Septicemic plague explains abdominal pain, fever, and chills, but not rash or bloodshot eye. Endemic typhus explains rash, fever, and chills, but not abdominal pain or bloodshot eye. Korean hemorrhagic fever was ruled out because the patient denied 'back pain'.",
+    "next_steps": "Ask about back pain; if this symptom is in fact present, Korean hemorrhagic fever would rank first. Ask about headache; only ornithosis has these symptoms among ornithosis, Haverhill fever. Ask about joint pain; only Haverhill fever has these symptoms among ornithosis, Haverhill fever."
+  },
+  "verification": {
+    "passed": true,
+    "problems": [],
+    "attempts": 1
+  }
+}

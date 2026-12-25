@@ -24,7 +24,7 @@ fingerprints and a timestamp, to `results/uncertainty-quantification/uqm_result.
 
 | Module | Responsibility |
 |---|---|
-| `policy.py` + `policy.json` | Rule version and limits; validation of the policy file. |
+| `policy.py` + `policy.json` | Rule version and thresholds; validation of the policy file. |
 | `documents.py` | Input and output schemas; checks that the two inputs describe the same case. |
 | `context.py` | Values derived once per case (leading disease, accepted mappings, uncertain readings). |
 | `sensitivity.py` | Whether another reading of a finding would change the leading disease. |
@@ -128,7 +128,7 @@ Thresholds and the rule version are stored in `shared/uqm/policy.json`
 | Setting | Used by |
 |---|---|
 | `borderline_acceptance`, `ambiguous_mapping_margin` | C2, for present symptoms. |
-| `absent_borderline_acceptance`, `absent_ambiguous_mapping_margin` | C2, for absent symptoms; also C6 (an exclusion is a reason only when its absent symptom is uncertain under these limits). |
+| `absent_borderline_acceptance`, `absent_ambiguous_mapping_margin` | C2, for absent symptoms; also C6 (an exclusion is a reason only when its absent symptom is uncertain under these thresholds). |
 | `small_relative_lead` | C4. |
 | `few_matched_symptoms` | C5. |
 | `max_follow_up_symptoms` | Step 4: symptoms per question and diseases compared. Does not affect the status. |
@@ -139,14 +139,14 @@ disease from the ranking, while a misread present symptom only changes a score.
 The current values were set as follows; the test part of the benchmark was not
 used:
 
-| Limits | Value | How were they set? |
+| Thresholds | Value | How were they set? |
 |---|---|---|
 | C2, present symptoms | 0.005 and 0.005 | Selected on the development part of the [UQM benchmark](../../benchmarks/uqm/README.md). |
 | C5 | 3 | Selected in the same way. |
 | C4 | 0.15 | By judgement: the selection criterion alone would switch the check off. |
 | C2 and C6, absent symptoms | 0.02 and 0.03 | By judgement; tested on misread absent symptoms. |
 
-Limits on similarity and margin depend on the mapping model and its encoding
+Thresholds on similarity and margin depend on the mapping model and its encoding
 settings. The version is not updated automatically; change it by hand whenever a
 value changes.
 

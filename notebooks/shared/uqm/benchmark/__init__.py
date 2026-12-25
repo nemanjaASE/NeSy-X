@@ -5,7 +5,7 @@
 ``runner``   map, rank and assess every case with a saved mapping run (notebook 01).
 ``summary``  how well the status separates correct from incorrect answers.
 ``denials``  stress cases: truthful denials misread as a symptom of the target (notebook 02).
-``limits``   select the UQM limits on development cases (notebook 02).
+``limits``   select the UQM thresholds on development cases (notebook 02).
 ``results``  the saved result document and its Markdown report.
 ``report``   HTML and Markdown reports for notebooks 00–02.
 """

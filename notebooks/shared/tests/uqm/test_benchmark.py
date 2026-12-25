@@ -275,7 +275,7 @@ class LimitTests(unittest.TestCase):
             return {"target_uri": "d", "wording": wording, "weight": weight, "correct": correct,
                     "always_blocked": False, "lead": lead, "matched": 5, "readings": []}
 
-        # Without a lead limit 'natural' is only 50% correct, although all cases together exceed 90%.
+        # Without a lead threshold 'natural' is only 50% correct, although all cases together exceed 90%.
         profiles = [profile("exact", 0.05, True, 20.0), profile("typo", 0.5, True), profile("natural", 0.5, True),
                     profile("natural", 0.05, False)]
         grid = {"borderline_acceptance": [0.01], "ambiguous_mapping_margin": [0.01],
@@ -419,7 +419,7 @@ class NotebookTests(unittest.TestCase):
         self.assertEqual({c["split"] for c in namespace["cases"]}, {"development"})
         self.assertTrue(all(w["correct_when_reliable"] >= saved["parameters"]["target"]
                             for w in saved["summary"]["selected"]["wordings"].values()))
-        self.assertIn("## Current and selected limits", markdown)
+        self.assertIn("## Current and selected thresholds", markdown)
         self.assertIn("## Misread absent symptoms (stress cases)", markdown)
         self.assertEqual(len(saved["summary"]["misread_denials"]), 12)
         self.assertEqual((notebooks / "shared/uqm/policy.json").read_bytes(), policy)

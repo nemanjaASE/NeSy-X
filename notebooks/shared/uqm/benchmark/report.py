@@ -165,7 +165,7 @@ def evaluation_inputs_html(config: dict, manifest: dict, policy: dict, *, split:
         {"label": "Cases", "value": cases, "format": "integer"},
         {"label": "Target diseases", "value": diseases, "format": "integer"},
     ], tables=[{"title": "Inputs", "rows": rows, "columns": [_column("item", "Input"), _column("value", "Value")]}],
-        notes=["Only one part is evaluated per run. The test part stays unseen until the UQM limits are final."])
+        notes=["Only one part is evaluated per run. The test part stays unseen until the UQM thresholds are final."])
 
 
 def mapping_html(summary: dict) -> str:
@@ -284,7 +284,7 @@ def results_markdown(results: dict) -> str:
         "# UQM benchmark", "",
         f"Configuration `{config['name']}` · run `{results['run_id']}` · part `{results['split']}` · rules "
         f"`{policy['version']}` ({policy['status']})", "",
-        f"Limits: {limits}. Mapping run `{config['mapping_config']}/{config['mapping_run']}`; cases fingerprint "
+        f"Thresholds: {limits}. Mapping run `{config['mapping_config']}/{config['mapping_run']}`; cases fingerprint "
         f"`{results['cases']['files']['uqm-cases.json'][:12]}`.", "",
         "Every disease counts equally within a scenario; case counts are not weighted.", "",
         "## Answers behind each status (all cases)", "",
@@ -324,7 +324,7 @@ def results_markdown(results: dict) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Notebook 02: limit selection
+# Notebook 02: threshold selection
 
 SELECT_EYEBROW = "NeSy-X · UQM benchmark 02"
 LIMIT_TEXT = {
@@ -333,14 +333,14 @@ LIMIT_TEXT = {
     "small_relative_lead": "C4: lead over the next disease of at least",
     "few_matched_symptoms": "C5: matching symptoms, at least",
 }
-LIMIT_SHORT = {"borderline_acceptance": "C2 threshold", "ambiguous_mapping_margin": "C2 margin",
+LIMIT_SHORT = {"borderline_acceptance": "C2 similarity", "ambiguous_mapping_margin": "C2 margin",
                "small_relative_lead": "C4 lead", "few_matched_symptoms": "C5 symptoms"}
 FIGURES = ("Lowest wording: the lowest share correct when Reliable among the three wordings. Missed errors: incorrect "
            "answers marked Reliable (cases). Correct kept: correct answers marked Reliable.")
 SELECTION_NOTES = (
-    "Only development cases with a single leading disease are used; the limits cannot change the status of the others.",
+    "Only development cases with a single leading disease are used; the thresholds cannot change the status of the others.",
     "In these cases a denied symptom never rules out the target disease, so they cannot be used to select the "
-    "limits for absent symptoms. The stress cases test those limits separately.",
+    "thresholds for absent symptoms. The stress cases test those thresholds separately.",
 )
 
 
@@ -364,7 +364,7 @@ def _setting_columns(label: str) -> list[dict]:
 
 
 def at_grid_edge(summary: dict) -> list[str]:
-    """Limits whose selected value is the lowest or highest one tried."""
+    """Thresholds whose selected value is the lowest or highest one tried."""
     edges = []
     for name, value in summary["selected"]["limits"].items():
         tried = [r["value"] for r in summary["sensitivity"] if r["limit"] == name]
@@ -386,28 +386,28 @@ def grid_html(grid: dict, *, target: float, settings: int, cases: int, fixed: di
     rows = [{"limit": LIMIT_TEXT[name], "values": ", ".join(_limit_value(name, v) for v in grid[name]),
              "how": f"Fixed at {_limit_value(name, fixed[name])}" if name in fixed else "By the criterion",
              "setting": name} for name in LIMIT_TEXT]
-    return render_report(eyebrow=SELECT_EYEBROW, title="Which limits are tried, and how is one setting chosen?", cards=[
+    return render_report(eyebrow=SELECT_EYEBROW, title="Which thresholds are tried, and how is one setting chosen?", cards=[
         {"label": "Required: correct when Reliable, in every wording", "value": f"at least {target:.1%}",
          "tone": "selected"},
         {"label": "Settings tried", "value": settings, "format": "integer"},
         {"label": "Cases used", "value": cases, "format": "integer"},
     ], tables=[{"title": "Values tried", "rows": rows, "columns": [
-        _column("limit", "Limit"), _column("values", "Values"), _column("how", "How is it set?"), _column("setting", "Setting in policy.json")]}],
-        notes=[SELECTION_NOTES[0], "The limits for absent symptoms are not selected; they keep the value of the "
+        _column("limit", "Threshold"), _column("values", "Values"), _column("how", "How is it set?"), _column("setting", "Setting in policy.json")]}],
+        notes=[SELECTION_NOTES[0], "The thresholds for absent symptoms are not selected; they keep the value of the "
                                    "current rules."])
 
 
 def selection_html(summary: dict) -> str:
-    """The current and the selected limits, and what other requirements would select."""
+    """The current and the selected thresholds, and what other requirements would select."""
     rows = [_setting_row("Current", summary["current"]), {**_setting_row("Selected", summary["selected"]), "chosen": True}]
     rows[0]["chosen"] = False
     if summary["fixed"]:
-        rows.append({**_setting_row("No limit fixed", summary["unrestricted"]), "chosen": False})
+        rows.append({**_setting_row("No threshold fixed", summary["unrestricted"]), "chosen": False})
     alternatives = [_setting_row(f"{a['target']:.1%}", a["result"]) for a in summary["alternatives"] if a["result"]]
     missing = [f"{a['target']:.1%}" for a in summary["alternatives"] if not a["result"]]
-    return render_report(eyebrow=SELECT_EYEBROW, title="Which limits does the criterion select?", tables=[
-        {"title": "Current and selected limits", "rows": rows, "highlight_key": "chosen", "description": FIGURES,
-         "columns": _setting_columns("Limits")},
+    return render_report(eyebrow=SELECT_EYEBROW, title="Which thresholds does the criterion select?", tables=[
+        {"title": "Current and selected thresholds", "rows": rows, "highlight_key": "chosen", "description": FIGURES,
+         "columns": _setting_columns("Thresholds")},
         {"title": "What would another requirement select?", "rows": alternatives,
          "columns": _setting_columns("Required")},
     ], notes=[*_edge_note(summary), SELECTION_NOTES[1],
@@ -415,13 +415,13 @@ def selection_html(summary: dict) -> str:
 
 
 def sensitivity_html(summary: dict) -> str:
-    """How the result changes when one limit changes and the others stay as selected."""
+    """How the result changes when one threshold changes and the others stay as selected."""
     rows = [{**_setting_row("", r), "limit": LIMIT_SHORT[r["limit"]], "value": _limit_value(r["limit"], r["value"]),
              "selected": r["selected"]} for r in summary["sensitivity"]]
-    return render_report(eyebrow=SELECT_EYEBROW, title="How much does each limit matter?", tables=[
-        {"title": "One limit changed at a time", "rows": rows, "highlight_key": "selected", "description": FIGURES,
+    return render_report(eyebrow=SELECT_EYEBROW, title="How much does each threshold matter?", tables=[
+        {"title": "One threshold changed at a time", "rows": rows, "highlight_key": "selected", "description": FIGURES,
          "columns": [
-            _column("limit", "Limit", nowrap=True), _column("value", "Value", nowrap=True),
+            _column("limit", "Threshold", nowrap=True), _column("value", "Value", nowrap=True),
             *_setting_columns("")[len(LIMIT_SHORT) + 1:]]},
     ], notes=["The highlighted rows are the selected values."])
 
@@ -438,10 +438,10 @@ def cross_validation_html(summary: dict) -> str:
             _column("wording", "Wording"), _percent("correct_when_reliable", "Correct when Reliable", precision=2),
             _column("incorrect_reliable_cases", "Incorrect answers marked Reliable (cases)", "integer"),
             _percent("correct_kept_reliable", "Correct answers marked Reliable")]},
-        {"title": "Limits selected in each round", "rows": folds, "columns": [
+        {"title": "Thresholds selected in each round", "rows": folds, "columns": [
             _column("fold", "Round", "integer"),
             *[_column(name, text, nowrap=True) for name, text in LIMIT_SHORT.items()]]},
-    ], notes=["In each round the limits are selected without one group of diseases and measured on that group. "
+    ], notes=["In each round the thresholds are selected without one group of diseases and measured on that group. "
               "Diseases with identical symptom lists stay in the same group."])
 
 
@@ -465,8 +465,8 @@ def denials_html(rows: list[dict]) -> str:
         {"title": "Wrong leading diseases caused by a misread denial", "rows": _denial_rows(rows),
          "description": "Flagged by: number of wrong leaders flagged by the check. Marked Reliable: errors missed.",
          "columns": [
-             _column("threshold", "Absent threshold", nowrap=True), _column("reported", "Symptom also reported"),
-             _column("limits", "Limits", nowrap=True), _column("expressions", "Expressions", "integer"),
+             _column("threshold", "Mapping threshold", nowrap=True), _column("reported", "Symptom also reported"),
+             _column("limits", "C2 thresholds", nowrap=True), _column("expressions", "Expressions", "integer"),
              _column("wrong_leaders", "Wrong leaders", "integer"), _column("c2", "Flagged by C2", "integer"),
              _column("c3", "Flagged by C3", "integer"), _column("c6", "Flagged by C6", "integer"),
              _column("reliable", "Marked Reliable", "integer")]},
@@ -480,12 +480,12 @@ def selection_saved_html(path: Path) -> str:
             {"file": path.name, "content": "Search parameters, provenance and all figures", "path": str(path)},
             {"file": "results.md", "content": "The figures as Markdown", "path": str(path.parent / "results.md")}],
          "columns": [_column("file", "File"), _column("content", "Content"), _column("path", "Saved location")]},
-    ], notes=["The UQM rules are not changed. To adopt limits, edit shared/uqm/policy.json by hand and give the rules "
+    ], notes=["The UQM rules are not changed. To adopt thresholds, edit shared/uqm/policy.json by hand and give the rules "
               "a new version."])
 
 
 def selection_markdown(selection: dict) -> str:
-    """The limit selection as Markdown, saved next to its JSON."""
+    """The threshold selection as Markdown, saved next to its JSON."""
     summary, parameters = selection["summary"], selection["parameters"]
     headings = ["Correct when Reliable", "Lowest of the three wordings", "Incorrect answers marked Reliable (cases)",
                 "Correct answers marked Reliable"]
@@ -505,24 +505,24 @@ def selection_markdown(selection: dict) -> str:
     validation = summary["cross_validation"]
     held_out = [*((WORDING_SHORT[w], r) for w, r in validation["wordings"].items()), ("All", validation["overall"])]
     lines = [
-        "# UQM limit selection", "",
+        "# UQM threshold selection", "",
         f"Configuration `{selection['config']['name']}` · run `{selection['run_id']}` · part `{selection['split']}` · "
         f"current rules `{selection['policy']['version']}`", "",
         f"Criterion: among {summary['settings']} settings, those correct at least {summary['target']:.1%} of the time "
         "when Reliable in every wording; of these, the one marking the most correct answers Reliable."
         + "".join(f" Fixed beforehand: {LIMIT_SHORT[n]} at {_limit_value(n, v)}." for n, v in summary["fixed"].items()),
         "",
-        "## Current and selected limits", "",
-        *table(["Limits", *LIMIT_SHORT.values(), *headings],
+        "## Current and selected thresholds", "",
+        *table(["Thresholds", *LIMIT_SHORT.values(), *headings],
                [[name, *limits(summary[key]), *figures(summary[key])]
                 for name, key in (("Current", "current"), ("Selected", "selected"),
-                                  *([("No limit fixed", "unrestricted")] if summary["fixed"] else []))]),
+                                  *([("No threshold fixed", "unrestricted")] if summary["fixed"] else []))]),
         "## Other requirements", "",
         *table(["Required precision", *LIMIT_SHORT.values(), *headings],
                [[f"{a['target']:.1%}", *limits(a["result"]), *figures(a["result"])] if a["result"]
                 else [f"{a['target']:.1%}", *["—"] * 8] for a in summary["alternatives"]]),
-        "## One limit changed at a time", "",
-        *table(["Limit", "Value", *headings],
+        "## One threshold changed at a time", "",
+        *table(["Threshold", "Value", *headings],
                [[LIMIT_SHORT[r["limit"]], _limit_value(r["limit"], r["value"]) + (" (selected)" if r["selected"] else ""),
                  *figures(r)] for r in summary["sensitivity"]]),
         f"## Diseases left out ({parameters['folds']} rounds)", "",
@@ -532,7 +532,7 @@ def selection_markdown(selection: dict) -> str:
                  "—" if r["correct_kept_reliable"] is None else f"{r['correct_kept_reliable']:.1%}"]
                 for name, r in held_out]),
         "## Misread absent symptoms (stress cases)", "",
-        *table(["Absent threshold", "Symptom also reported", "Limits", "Expressions", "Wrong leaders", "Flagged by C2",
+        *table(["Mapping threshold", "Symptom also reported", "C2 thresholds", "Expressions", "Wrong leaders", "Flagged by C2",
                 "Flagged by C3", "Flagged by C6", "Marked Reliable"],
                [[str(r[key]) for key in ("threshold", "reported", "limits", "expressions", "wrong_leaders", "c2", "c3",
                                          "c6", "reliable")] for r in _denial_rows(summary["misread_denials"])]),

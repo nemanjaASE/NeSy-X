@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="464" viewBox="0 0 780 464" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>NeSy-X with uncertainty quantification</title>
+<desc>The Disease Ontology (DO) and the Symptom Ontology (SYMP) are built once into a knowledge graph. For each patient, a neural model extracts the symptoms from the text, a neural model maps them to ontology concepts, and symbolic rules rank the diseases on the graph. The uncertainty quantification module (UQM), also symbolic, uses the match similarities and the ranked diseases in four steps: Check, Grade, Decide and Ask. A neural model then writes the explanation for the physician from the UQM result and the matched and missing symptoms.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
+</defs>
+<rect width="780" height="464" fill="#ffffff"/>
+<rect x="482" y="19" width="30" height="15" rx="7.5" fill="none" stroke="#222222"/>
+<text x="520" y="31" font-size="11.74" fill="#222222">neural model</text>
+<rect x="622" y="19" width="30" height="15" fill="none" stroke="#222222"/>
+<text x="660" y="31" font-size="11.74" fill="#222222">symbolic rules</text>
+<text x="20" y="72" font-size="12.18" fill="#222222">Disease Ontology</text>
+<text x="122.125" y="72" font-size="12.18" font-weight="bold" fill="#222222">DO</text>
+<text x="20" y="92" font-size="12.18" fill="#222222">Symptom Ontology</text>
+<text x="129.567" y="92" font-size="12.18" font-weight="bold" fill="#222222">SYMP</text>
+<line x1="78" y1="100" x2="78" y2="138" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="86" y="125" font-size="11.74" font-style="italic" fill="#5f6468">built once</text>
+<path d="M20 152V296A58 11 0 0 0 136 296V152" fill="#ffffff" stroke="#222222"/><ellipse cx="78" cy="152" rx="58" ry="11" fill="#ffffff" stroke="#222222"/>
+<text x="78" y="230" font-size="13.48" text-anchor="middle" fill="#222222">Knowledge</text>
+<text x="78" y="248" font-size="13.48" text-anchor="middle" fill="#222222">graph</text>
+<text x="305" y="30" font-size="12.62" text-anchor="middle" fill="#222222">patient text</text>
+<line x1="305" y1="37" x2="305" y2="55" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<rect x="242" y="58" width="126" height="42" rx="21" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="305" y="84.5" font-size="13.48" text-anchor="middle" fill="#222222">1  Extraction</text>
+<rect x="242" y="156" width="126" height="42" rx="21" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="305" y="182.5" font-size="13.48" text-anchor="middle" fill="#222222">2  Mapping</text>
+<rect x="242" y="254" width="126" height="42" rx="0" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="305" y="280.5" font-size="13.48" text-anchor="middle" fill="#222222">3  Inference</text>
+<line x1="305" y1="100" x2="305" y2="153" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="313" y="132" font-size="11.74" font-style="italic" fill="#5f6468">symptoms</text>
+<line x1="305" y1="198" x2="305" y2="251" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="313" y="230" font-size="11.74" font-style="italic" fill="#5f6468">concepts</text>
+<line x1="136" y1="177" x2="239" y2="177" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="187" y="170" font-size="11.74" font-style="italic" text-anchor="middle" fill="#5f6468">embeddings</text>
+<line x1="136" y1="275" x2="239" y2="275" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="187" y="268" font-size="11.74" font-style="italic" text-anchor="middle" fill="#5f6468">relations, weights</text>
+<rect x="482" y="58" width="278" height="268" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1.5"/>
+<text x="498" y="84" font-size="13.48" font-weight="bold" fill="#17465d">4  Uncertainty quantification (UQM)</text>
+<line x1="498" y1="98" x2="744" y2="98" stroke="#a9c0cc" stroke-width="0.75"/>
+<text x="498" y="123" font-size="13.48" font-weight="bold" fill="#1f5c7a">Check</text>
+<text x="558" y="123" font-size="12.18" fill="#222222">seven checks of the symptoms,</text>
+<text x="558" y="140" font-size="12.18" fill="#222222">the mapping and the ranking</text>
+<line x1="498" y1="155" x2="744" y2="155" stroke="#a9c0cc" stroke-width="0.75"/>
+<text x="498" y="180" font-size="13.48" font-weight="bold" fill="#1f5c7a">Grade</text>
+<text x="558" y="180" font-size="12.18" fill="#222222">how serious each problem is:</text>
+<text x="558" y="197" font-size="12.18" fill="#222222">high, medium or low</text>
+<line x1="498" y1="212" x2="744" y2="212" stroke="#a9c0cc" stroke-width="0.75"/>
+<text x="498" y="237" font-size="13.48" font-weight="bold" fill="#1f5c7a">Decide</text>
+<text x="558" y="237" font-size="12.18" fill="#222222">Reliable, Uncertain, Cannot</text>
+<text x="558" y="254" font-size="12.18" fill="#222222">distinguish, Insufficient evidence</text>
+<line x1="498" y1="269" x2="744" y2="269" stroke="#a9c0cc" stroke-width="0.75"/>
+<text x="498" y="294" font-size="13.48" font-weight="bold" fill="#1f5c7a">Ask</text>
+<text x="558" y="294" font-size="12.18" fill="#222222">about symptoms that could</text>
+<text x="558" y="311" font-size="12.18" fill="#222222">confirm or change the result</text>
+<path d="M368 275H464V126.5H479" fill="none" stroke="#222222" marker-end="url(#a)"/>
+<line x1="368" y1="177" x2="464" y2="177" stroke="#222222" stroke-width="1"/>
+<circle cx="464" cy="177" r="2.5" fill="#222222"/>
+<text x="416" y="170" font-size="11.74" font-style="italic" text-anchor="middle" fill="#5f6468">match similarity</text>
+<text x="416" y="268" font-size="11.74" font-style="italic" text-anchor="middle" fill="#5f6468">ranked diseases</text>
+<line x1="621" y1="326" x2="621" y2="371" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="629" y="353" font-size="11.74" font-style="italic" fill="#5f6468">status, reasons, questions</text>
+<rect x="558.0" y="374" width="126" height="42" rx="21" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<text x="621" y="400.5" font-size="13.48" text-anchor="middle" fill="#222222">5  Explanation</text>
+<path d="M305 296V395H555" fill="none" stroke="#222222" marker-end="url(#a)"/>
+<text x="317" y="388" font-size="11.74" font-style="italic" fill="#5f6468">matched and missing symptoms</text>
+<line x1="621" y1="416" x2="621" y2="436" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="621" y="452" font-size="12.62" text-anchor="middle" fill="#222222">text for the physician</text>
+</svg>

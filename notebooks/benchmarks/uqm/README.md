@@ -21,10 +21,10 @@ uses the same module, `shared/uqm/`.
 2. `01-uqm-benchmark.ipynb` (no database, no model). Maps every expression
    using the saved mapping run and the polarity thresholds of the configuration,
    ranks the diseases on the snapshot, runs the UQM and compares the answer with
-   the target. Evaluates one part per run: `development` while the UQM limits are
+   the target. Evaluates one part per run: `development` while the UQM thresholds are
    being selected, `test` only once, for the final result.
 3. `02-limit-selection.ipynb` (no database, no model). Tries other values of the
-   UQM limits on the development part, selects one setting with a fixed
+   UQM thresholds on the development part, selects one setting with a fixed
    criterion and tests it on misread absent symptoms. It does not change the UQM rules.
 
 ## Layout
@@ -32,7 +32,7 @@ uses the same module, `shared/uqm/`.
 - `datasets/uqm-cases.json`: target diseases (part, symptom count, closest competitor) and all cases; not stored in git.
 - `datasets/dataset-manifest.json`: build parameters, source fingerprints, statistics and the cases fingerprint.
 - `configs/<name>.json`: the mapping configuration and saved run to use, mapping thresholds by polarity and `min_match`.
-- `results/<config>/<run_id>/results.md`: part evaluated, rule version, limits and all summaries.
+- `results/<config>/<run_id>/results.md`: part evaluated, rule version, thresholds and all summaries.
 - `results/<config>/<run_id>/uqm-benchmark-results.json`: the same summaries, fingerprints (cases, mapping run, UQM rules, implementation) and a compact record per case; not stored in git.
 - `limit-selection/<config>/<run_id>/`: `results.md` and `limit-selection.json` of notebook 02.
 
@@ -59,7 +59,7 @@ scenario and the mapping outcome per wording. To show what each check
 contributes, the status is decided again without any check, with only the two
 ranking checks (C4 and C5), and with each check left out in turn.
 
-## Limit selection
+## Threshold selection
 
 Among all combinations of the values tried, a setting qualifies if its Reliable
 results are correct at least 99% of the time **in every wording**; of these, the
@@ -71,9 +71,9 @@ Two decisions are not left to the criterion. Both were made after a first search
 on the development part, before the test part was used:
 
 - C4 is fixed at 15%; the criterion alone would set it to 0% and switch it off.
-- The limits for absent symptoms keep their stricter values, set by judgement.
+- The thresholds for absent symptoms keep their stricter values, set by judgement.
 
-The limits of `uqm-rules-v4` come from run `20261222T205510Z-c0acb3e6`.
+The thresholds of `uqm-rules-v4` come from run `20261222T205510Z-c0acb3e6`.
 
 In the ordinary cases a denied symptom never rules out the target. **Stress
 cases** test that risk separately: the patient truthfully denies a symptom, the
@@ -95,6 +95,11 @@ The rules `uqm-rules-v4` were committed before the test part was evaluated once
 | Lowest of the three wordings | 99.82% | 99.81% |
 | Incorrect answers marked Reliable (cases) | 2 | 2 |
 | Correct answers marked Reliable | 59.4% | 61.1% |
+
+![Main result of the UQM on the test part](../../../docs/assets/images/uqm-main-result.svg)
+
+The figure covers the 2,707 of 3,984 test cases with a single leading disease. The axis in panel a starts at 80%.
+Percentages count every disease equally within a scenario, so 2 of 223 incorrect cases appear as 0.3%.
 
 Of all test cases, including ties and cases without an answer, 35.6% are marked
 Reliable. No test case was flagged by C3 or C6; see Limitations.
@@ -119,7 +124,7 @@ the case identifier and the symptom.
 
 Targets are split into development (70%) and test (30%) parts with a fixed
 seed; diseases with identical symptom lists are kept in the same part. UQM
-limits are selected on development cases and reported on test cases.
+thresholds are selected on development cases and reported on test cases.
 
 ## Configuration `e5-large-baseline`
 

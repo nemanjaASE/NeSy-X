@@ -12,7 +12,11 @@ configuration, calls to this package and explanations.
 shared/
 ├── paths.py            project locations used by notebooks, benchmarks and tests
 ├── files.py            JSON files, fingerprints and run identifiers
+├── ollama.py           access to language models that run locally
 ├── presentation/       common report style (cards, tables, notes)
+├── extraction/         stage 01 — symptom extraction by an LLM
+│   ├── answers.py      request to the model and reading of its answer (prompt.md)
+│   └── benchmark/      symptom extraction benchmark
 ├── mapping/            stage 02 — semantic mapping
 │   ├── matching.py     text preparation, vector validation, cosine mapping
 │   ├── trace.py        decision policy, catalogue and encoder provenance
@@ -27,13 +31,18 @@ shared/
 │   ├── policy.py …     rules, checks, sensitivity, follow-up, assessment
 │   ├── report.py       reports of pipeline notebook 04
 │   └── benchmark/      UQM benchmark
+├── explanation/        stage 05 — explanation by an LLM
+│   ├── brief.py …      facts for the LLM, prompt, generation, checks, client
+│   └── report.py       reports of pipeline notebook 05
 └── tests/              unit tests, one folder per stage
 ```
 
 Every stage package has the same shape: the domain logic, `report.py` for its
-pipeline notebook and `benchmark/` for its benchmark. Each stage documents its
-modules in its own README: [mapping](mapping/README.md),
-[inference](inference/README.md), [UQM](uqm/README.md).
+pipeline notebook and `benchmark/` for its benchmark (the explanation has no
+benchmark yet). Each stage documents its
+modules in its own README: [extraction](extraction/README.md), [mapping](mapping/README.md),
+[inference](inference/README.md), [UQM](uqm/README.md),
+[explanation](explanation/README.md).
 
 ## Conventions
 
@@ -43,7 +52,7 @@ modules in its own README: [mapping](mapping/README.md),
   never the other way round.
 - **Pure domain logic.** Scoring, mapping decisions and the UQM take
   dictionaries and return dictionaries. File, model and database access stays in
-  `files.py`, `inference/graph.py`, the benchmark loading and saving functions,
+  `files.py`, `ollama.py`, `inference/graph.py`, `explanation/client.py`, the benchmark loading and saving functions,
   and the notebooks.
 - **Reports only present.** `report.py` modules format values computed elsewhere;
   they do not change them.
@@ -74,5 +83,5 @@ uv run python -m unittest discover -s shared/tests -t .
 ```
 
 The tests also execute the pipeline and benchmark notebooks offline, with test
-doubles for Neo4j and the embedding model. Restart notebook kernels after
+doubles for Neo4j, the embedding model and the LLM. Restart notebook kernels after
 changing shared modules.

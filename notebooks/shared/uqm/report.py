@@ -125,7 +125,7 @@ FOLLOW_UP_ROWS = [
 
 
 def steps_html(policy: Record) -> str:
-    """Show the checks, severities, status rules and follow-up questions with the loaded limits."""
+    """Show the checks, severities, status rules and follow-up questions with the loaded thresholds."""
     thresholds = policy["thresholds"]
     return _report("Method", "How does the UQM reach a status?", tables=[
         {"title": "Step 1 · Check: seven checks on the case", "rows": _check_rows(thresholds),
@@ -164,7 +164,7 @@ def steps_html(policy: Record) -> str:
     ])
 
 
-def _limit_rows(policy: Record) -> list[dict]:
+def _threshold_rows(policy: Record) -> list[dict]:
     t, follow_up = policy["thresholds"], policy["max_follow_up_symptoms"]
     absent_checks = f"{check_label('mapping_confidence')}; {check_label('exclusions')}"
     rows = [
@@ -193,18 +193,19 @@ def _limit_rows(policy: Record) -> list[dict]:
     return [{"used_by": used_by, "rule": rule, "setting": setting} for used_by, rule, setting in rows]
 
 
-def limits_html(policy: Record) -> str:
-    """State every configurable limit as a rule with its loaded value and the step that uses it."""
-    return _report("Limits", "Which limits decide when a check is flagged?", cards=[
+def thresholds_html(policy: Record) -> str:
+    """State every configurable threshold as a rule with its loaded value and the step that uses it."""
+    return _report("Thresholds", "Which thresholds decide when a check is flagged?", cards=[
         {"label": "Rule version", "value": policy["version"]},
         {"label": "How the values were set",
          "value": "By judgement (provisional)" if policy.get("status") == "provisional" else policy.get("status") or "—"},
     ], tables=[
-        {"title": "Loaded limits", "rows": _limit_rows(policy),
+        {"title": "Loaded thresholds", "rows": _threshold_rows(policy),
          "columns": [_column("used_by", "Used by"), _column("rule", "Rule with the loaded value"),
                      _column("setting", "Setting in shared/uqm/policy.json")]},
     ], notes=[
-        "The values are not fitted to data; they are to be selected on development data of the UQM benchmark.",
+        "The thresholds for present symptoms (C2) and the evidence threshold (C5) were selected on development cases "
+        "of the UQM benchmark; the lead (C4) and the thresholds for absent symptoms were set by judgement.",
         "When a value in the policy file changes, change the rule version by hand. Every result records the "
         "version and the values.",
     ])

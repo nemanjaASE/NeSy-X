@@ -1,42 +1,37 @@
 {
   "schema_version": "matched-symptoms-v2",
-  "case_id": "276fc915-a14d-433d-9edd-91fd44b20206",
-  "mapping_sha256": "c436e327672f11627041d4a4c78413e5aea20d84bb6dba798fbc6611ea0e1c6f",
+  "case_id": "a2761057-24aa-40ec-9613-12db90fb557d",
+  "mapping_sha256": "62ca5722e2a5f3294def453c049e07cf4c5b5f4fe5340490b7369f7328db8891",
   "present_symptoms": [
-    "abdominal pain",
-    "rash",
     "fever",
-    "bloodshot eye",
     "chills",
-    "shock"
+    "rash",
+    "abdominal pain",
+    "bloodshot eye"
   ],
   "absent_symptoms": [
     "backache"
   ],
   "present_concepts": [
     {
-      "uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
-      "label": "abdominal pain"
-    },
-    {
-      "uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
-      "label": "rash"
-    },
-    {
       "uri": "http://purl.obolibrary.org/obo/SYMP_0000613",
       "label": "fever"
-    },
-    {
-      "uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
-      "label": "bloodshot eye"
     },
     {
       "uri": "http://purl.obolibrary.org/obo/SYMP_0019174",
       "label": "chills"
     },
     {
-      "uri": "http://purl.obolibrary.org/obo/SYMP_0000450",
-      "label": "shock"
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000487",
+      "label": "rash"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000457",
+      "label": "abdominal pain"
+    },
+    {
+      "uri": "http://purl.obolibrary.org/obo/SYMP_0000446",
+      "label": "bloodshot eye"
     }
   ],
   "absent_concepts": [

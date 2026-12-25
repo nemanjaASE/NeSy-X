@@ -18,33 +18,31 @@ METRICS = (
 )
 
 CSS = """
-.nesy-report {color:#172b3a;background:#fff;font:14px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif;max-width:1120px;padding:28px 32px;border:1px solid #dce3e9;border-radius:6px;margin:8px 0;box-sizing:border-box}
+.nesy-report {color:#222;background:#fff;font:14px/1.5 Arial,Helvetica,'Liberation Sans',sans-serif;max-width:1120px;padding:20px 24px;margin:8px 0;box-sizing:border-box}
 .nesy-report * {box-sizing:border-box}
-.nesy-report h1 {font-size:26px;line-height:1.25;letter-spacing:-.5px;margin:4px 0 10px;color:#172b3a}
-.nesy-report h2 {font-size:19px;margin:28px 0 8px;border:0;color:#172b3a}
-.nesy-report h3 {font-size:15px;margin:0 0 4px;color:#172b3a}
+.nesy-report h1 {font-size:21px;font-weight:700;line-height:1.3;margin:2px 0 8px;color:#222}
+.nesy-report h2 {font-size:17px;font-weight:700;margin:28px 0 8px;border:0;color:#222}
+.nesy-report h3 {font-size:15px;font-weight:700;margin:0 0 4px;color:#222}
 .nesy-report p {margin:6px 0 12px}
-.nesy-report .eyebrow {font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#536777;font-weight:650}
-.nesy-report .muted {color:#536777;font-size:12px}
-.nesy-report .context {padding:12px 16px;background:#f1f5f8;border-left:3px solid #356380;margin:18px 0}
+.nesy-report .eyebrow {font-size:13px;color:#1f5c7a}
+.nesy-report .muted {color:#5f6468;font-size:13px}
+.nesy-report .context {padding:10px 0;border-top:1px solid #c9cdd1;border-bottom:1px solid #c9cdd1;margin:18px 0}
 .nesy-report .table-wrap {overflow-x:auto;margin:12px 0 20px}
-.nesy-report table {border-collapse:collapse;width:100%;font-size:13px;background:#fff;color:#172b3a}
-.nesy-report caption {text-align:left;font-weight:650;color:#172b3a;margin:0 0 5px;caption-side:top}
-.nesy-report th,.nesy-report td {padding:9px 12px;text-align:right;vertical-align:middle;border:0;border-bottom:1px solid #e0e7ec;white-space:nowrap;font-variant-numeric:tabular-nums}
-.nesy-report th {border-top:1.5px solid #263e50;border-bottom:1px solid #6f818e;background:#fff;font-weight:600}
+.nesy-report table {border-collapse:collapse;width:100%;font-size:13px;background:#fff;color:#222;border:0;border-top:1px solid #222;border-bottom:1px solid #222}
+.nesy-report caption {text-align:left;font-weight:700;color:#222;margin:0 0 5px;caption-side:top}
+.nesy-report th,.nesy-report td {padding:6px 12px;text-align:right;vertical-align:middle;border:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.nesy-report th {border-bottom:1px solid #222;background:none;font-weight:700}
 .nesy-report th:first-child,.nesy-report td:first-child {text-align:left}
-.nesy-report tr:last-child td {border-bottom:1.5px solid #263e50}
-.nesy-report tbody tr:nth-child(even) {background:#f7f9fb}
-.nesy-report .count {font-size:11px;color:#5d6e7a}
-.nesy-report .rate {font-weight:600}
-.nesy-report .matrix-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:0 24px}
-.nesy-report details {border-top:1px solid #dce3e9;padding:14px 0;margin-top:12px}
-.nesy-report summary {font-size:16px;font-weight:600;cursor:pointer;color:#244f6b}
-.nesy-report code {background:#edf2f6;color:#203d51;font-size:12px;padding:1px 4px;overflow-wrap:anywhere;white-space:normal}
+.nesy-report tbody tr,.nesy-report tbody tr:nth-child(even) {background:none}
+.nesy-report .count {font-size:12px;color:#5f6468}
+.nesy-report .matrix-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(430px,1fr));gap:0 24px}
+.nesy-report details {border-top:1px solid #c9cdd1;padding:14px 0;margin-top:12px}
+.nesy-report summary {font-size:14px;font-weight:700;cursor:pointer}
+.nesy-report code {background:none;color:#222;font-size:12px;overflow-wrap:anywhere;white-space:normal}
 .nesy-report .provenance td {white-space:normal;overflow-wrap:anywhere;vertical-align:top;text-align:left}
-.nesy-report .footnote {border-top:1px solid #cbd6df;padding-top:12px;margin-top:22px;font-size:12px;color:#536777}
+.nesy-report .footnote {border-top:1px solid #c9cdd1;padding-top:12px;margin-top:22px;font-size:12.5px;color:#5f6468}
 @media(max-width:650px) {.nesy-report {padding:16px}.nesy-report .matrix-grid {grid-template-columns:1fr}}
-@media print {.nesy-report {border:0;padding:0;max-width:none}.nesy-report details>* {display:block}.nesy-report .table-wrap {break-inside:avoid}.nesy-report {font-size:10pt}}
+@media print {.nesy-report {padding:0;max-width:none}.nesy-report details>* {display:block}.nesy-report .table-wrap {break-inside:avoid}.nesy-report {font-size:10pt}}
 """
 
 

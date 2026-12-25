@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="322" viewBox="0 0 780 322" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Notebook 03: disease inference</title>
+<desc>Input: accepted concepts from matched_symptoms.json. Diseases in the knowledge graph are scored by the symptoms they share with the patient, rare symptoms count more, and diseases with a denied symptom are ruled out. Output: inference_result.json for notebooks 04 and 05. Example: ornithosis and Haverhill fever share ranks 1 to 2 with 8.30, schistosomiasis is third with 7.09, and Korean hemorrhagic fever is ruled out because the patient denies backache.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
+</defs>
+<rect width="780" height="322" fill="#ffffff"/>
+<text x="144.48" y="28" font-size="12.18" fill="#5f6468">1 Extraction</text>
+<line x1="217.79" y1="24" x2="238.79" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="248.79" y="28" font-size="12.18" fill="#5f6468">2 Mapping</text>
+<line x1="314.659" y1="24" x2="335.659" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="345.659" y="28" font-size="12.18" font-weight="bold" fill="#1f5c7a">3 Inference</text>
+<line x1="418.969" y1="24" x2="439.969" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="449.969" y="28" font-size="12.18" fill="#5f6468">4 Uncertainty</text>
+<line x1="530.721" y1="24" x2="551.721" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="561.721" y="28" font-size="12.18" fill="#5f6468">5 Explanation</text>
+<text x="24" y="76" font-size="15.66" font-weight="bold" fill="#222222">a</text>
+<text x="42" y="76" font-size="13.92" fill="#222222">Matched concepts</text>
+<line x1="24" y1="92" x2="220" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="32" y="117" font-size="13.05" font-weight="bold" fill="#222222">Present</text>
+<text x="140" y="117" font-size="13.05" font-weight="bold" fill="#222222">Absent</text>
+<line x1="24" y1="129" x2="220" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="32" y="145.625" font-size="13.05" fill="#222222">fever</text>
+<text x="140" y="145.625" font-size="13.05" font-weight="bold" fill="#1f5c7a">backache</text>
+<text x="32" y="168.875" font-size="13.05" fill="#222222">rash</text>
+<text x="32" y="192.125" font-size="13.05" fill="#222222">chills</text>
+<text x="32" y="215.375" font-size="12.18" font-style="italic" fill="#5f6468">and 2 more</text>
+<line x1="24" y1="222" x2="220" y2="222" stroke="#222222" stroke-width="1"/>
+<text x="24" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">matched_symptoms.json</text>
+<text x="260" y="76" font-size="15.66" font-weight="bold" fill="#222222">b</text>
+<text x="278" y="76" font-size="13.92" fill="#222222">Disease inference</text>
+<rect x="260" y="92" width="212" height="37" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1"/>
+<rect x="260" y="92" width="212" height="130" fill="none" stroke="#1f5c7a" stroke-width="1"/>
+<text x="366" y="116" font-size="13.05" font-weight="bold" text-anchor="middle" fill="#17465d">Scoring</text>
+<text x="274" y="149.5" font-size="13.05" fill="#222222">–</text>
+<text x="292" y="149.5" font-size="13.05" fill="#222222">Scores shared symptoms</text>
+<text x="274" y="180.5" font-size="13.05" fill="#222222">–</text>
+<text x="292" y="180.5" font-size="13.05" fill="#222222">Rare symptoms count more</text>
+<text x="274" y="211.5" font-size="13.05" fill="#222222">–</text>
+<text x="292" y="211.5" font-size="13.05" fill="#222222">Denied symptoms rule out</text>
+<rect x="260" y="258" width="212" height="46" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="366" y="277" font-size="13.05" text-anchor="middle" fill="#222222">Knowledge graph</text>
+<text x="366" y="294" font-size="11.31" font-style="italic" text-anchor="middle" fill="#5f6468">diseases and their symptoms</text>
+<line x1="366" y1="258" x2="366" y2="225" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="220" y1="157" x2="257" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="472" y1="157" x2="509" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="512" y="76" font-size="15.66" font-weight="bold" fill="#222222">c</text>
+<text x="530" y="76" font-size="13.92" fill="#222222">Ranked diseases</text>
+<line x1="512" y1="92" x2="756" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="520" y="117" font-size="13.05" font-weight="bold" fill="#222222">#</text>
+<text x="550" y="117" font-size="13.05" font-weight="bold" fill="#222222">Disease</text>
+<text x="750" y="117" font-size="13.05" font-weight="bold" text-anchor="end" fill="#222222">Score</text>
+<line x1="512" y1="129" x2="756" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="520" y="145.625" font-size="13.05" fill="#222222">1–2</text>
+<text x="550" y="145.625" font-size="13.05" fill="#222222">ornithosis</text>
+<text x="750" y="145.625" font-size="13.05" text-anchor="end" fill="#222222">8.30</text>
+<text x="520" y="168.875" font-size="13.05" fill="#222222">1–2</text>
+<text x="550" y="168.875" font-size="13.05" fill="#222222">Haverhill fever</text>
+<text x="750" y="168.875" font-size="13.05" text-anchor="end" fill="#222222">8.30</text>
+<text x="520" y="192.125" font-size="13.05" fill="#222222">3</text>
+<text x="550" y="192.125" font-size="13.05" fill="#222222">schistosomiasis</text>
+<text x="750" y="192.125" font-size="13.05" text-anchor="end" fill="#222222">7.09</text>
+<text x="550" y="215.375" font-size="13.05" fill="#5f6468">Korean hemorrhagic fever</text>
+<text x="750" y="215.375" font-size="12.18" font-style="italic" text-anchor="end" fill="#5f6468">out</text>
+<line x1="512" y1="222" x2="756" y2="222" stroke="#222222" stroke-width="1"/>
+<text x="512" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">inference_result.json</text>
+<text x="663.375" y="246" font-size="11.74" font-style="italic" fill="#5f6468">to 4 and 5</text>
+</svg>

@@ -96,6 +96,11 @@ Pravila `uqm-rules-v4` su commitovana pre nego što je test deo ocenjen, jednom
 | Netačni odgovori označeni kao Reliable (slučajevi) | 2 | 2 |
 | Tačni odgovori označeni kao Reliable | 59,4% | 61,1% |
 
+![Glavni rezultat UQM-a na test delu](../../../docs/assets/images/uqm-main-result.svg)
+
+Slika obuhvata 2.707 od 3.984 test slučaja, one sa jednom vodećom bolešću. Osa u delu a počinje od 80%.
+U procentima se svaka bolest računa podjednako unutar scenarija, pa se 2 od 223 netačna slučaja vide kao 0,3%.
+
 Od svih test slučajeva, uključujući izjednačene i one bez odgovora, 35,6% dobija
 Reliable. Provere C3 i C6 nisu reagovale ni na jednom test slučaju; videti
 Ograničenja.

@@ -240,7 +240,7 @@ class ValidationTests(unittest.TestCase):
 
 
 class PolarityLimitTests(unittest.TestCase):
-    def test_absent_symptoms_have_their_own_limits(self):
+    def test_absent_symptoms_have_their_own_thresholds(self):
         trace, inference = the_backache_case()
         policy = uqm.load_policy()
 
@@ -275,14 +275,14 @@ class ReportTests(unittest.TestCase):
         self.assertIn("Yes: 2 diseases share the top score.", uqm_report.status_html(results[2]))
         self.assertIn("No symptom can help", uqm_report.follow_up_html(results[2]))
         policy = uqm.load_policy()
-        steps, limits = uqm_report.steps_html(policy), uqm_report.limits_html(policy)
+        steps, thresholds = uqm_report.steps_html(policy), uqm_report.thresholds_html(policy)
         self.assertIn("above its acceptance threshold (present symptoms 0.005, absent 0.02)", steps)
         self.assertEqual(steps.count("<tr"), 4 + 7 + 3 + 4 + 4)
-        self.assertIn("fewer than 3 reported symptoms", limits)
-        self.assertIn("less than 15% ahead", limits)
-        self.assertIn("C6 Exclusions", limits)
+        self.assertIn("fewer than 3 reported symptoms", thresholds)
+        self.assertIn("less than 15% ahead", thresholds)
+        self.assertIn("C6 Exclusions", thresholds)
         self.assertEqual([check.id for check in uqm.CHECKS], list(uqm_report.CHECK_CODES))
-        self.assertEqual(limits.count("<tr"), 1 + 7)
+        self.assertEqual(thresholds.count("<tr"), 1 + 7)
 
 
 class PipelineNotebookTests(unittest.TestCase):

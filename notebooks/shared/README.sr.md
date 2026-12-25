@@ -12,6 +12,10 @@ podešavanja, pozive ovog paketa i objašnjenja.
 shared/
 ├── paths.py            putanje projekta za notebookove, benchmarkove i testove
 ├── files.py            JSON fajlovi, otisci i identifikatori pokretanja
+├── ollama.py           pristup jezičkim modelima koji rade lokalno
+├── extraction/         faza 01 — izdvajanje simptoma pomoću LLM-a
+│   ├── answers.py      zahtev modelu i čitanje odgovora (prompt.md)
+│   └── benchmark/      benchmark izdvajanja simptoma
 ├── presentation/       zajednički stil izveštaja (kartice, tabele, napomene)
 ├── mapping/            faza 02 — semantičko mapiranje
 │   ├── matching.py     priprema teksta, provera vektora, kosinusno mapiranje
@@ -27,13 +31,17 @@ shared/
 │   ├── policy.py …     pravila, provere, osetljivost, pitanja, procena
 │   ├── report.py       izveštaji pipeline notebooka 04
 │   └── benchmark/      UQM benchmark
+├── explanation/        faza 05 — objašnjenje pomoću LLM-a
+│   ├── brief.py …      podaci za LLM, prompt, pisanje, provere, klijent
+│   └── report.py       izveštaji pipeline notebooka 05
 └── tests/              testovi, po jedan folder za svaku fazu
 ```
 
 Svaki paket faze ima isti oblik: logiku faze, `report.py` za njen pipeline
-notebook i `benchmark/` za njen benchmark. Svaka faza opisuje svoje module u
-sopstvenom README-u: [mapiranje](mapping/README.sr.md),
-[zaključivanje](inference/README.sr.md), [UQM](uqm/README.sr.md).
+notebook i `benchmark/` za njen benchmark (objašnjenje ga još nema). Svaka faza opisuje svoje module u
+sopstvenom README-u: [izdvajanje](extraction/README.sr.md), [mapiranje](mapping/README.sr.md),
+[zaključivanje](inference/README.sr.md), [UQM](uqm/README.sr.md),
+[objašnjenje](explanation/README.sr.md).
 
 ## Pravila
 
@@ -43,7 +51,7 @@ sopstvenom README-u: [mapiranje](mapping/README.sr.md),
   obrnuto.
 - **Čista logika faze.** Bodovanje, odluke mapiranja i UQM primaju i vraćaju
   rečnike. Pristup fajlovima, modelima i bazi je u `files.py`,
-  `inference/graph.py`, funkcijama benchmarkova za učitavanje i čuvanje, i u
+  `ollama.py`, `inference/graph.py`, `explanation/client.py`, funkcijama benchmarkova za učitavanje i čuvanje, i u
   notebookovima.
 - **Izveštaji samo prikazuju.** Moduli `report.py` formatiraju vrednosti
   izračunate na drugom mestu i ne menjaju ih.
@@ -74,5 +82,5 @@ uv run python -m unittest discover -s shared/tests -t .
 ```
 
 Testovi izvršavaju i pipeline i benchmark notebookove bez mreže, sa zamenama za
-Neo4j i model za embedding. Posle izmene zajedničkih modula restartuj kernel
+Neo4j, model za embedding i LLM. Posle izmene zajedničkih modula restartuj kernel
 notebooka.

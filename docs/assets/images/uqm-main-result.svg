@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="296" viewBox="0 0 780 296" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Main result of the UQM on the final test</title>
+<desc>All wordings: 92.3% correct without the UQM, 99.96% when marked Reliable; Exact label: 98.3% correct without the UQM, 100.00% when marked Reliable; Synonym or paraphrase: 87.9% correct without the UQM, 99.81% when marked Reliable; Spelling error: 87.0% correct without the UQM, 100.00% when marked Reliable. Of the correct answers 61.1% are marked Reliable; of the incorrect ones 0.3%. Cases with a single leading disease, n = 2707.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
+</defs>
+<rect width="780" height="296" fill="#ffffff"/>
+<text x="20" y="24" font-size="15.66" font-weight="bold" fill="#222222">a</text>
+<text x="38" y="24" font-size="13.92" fill="#222222">How often is the answer correct?</text>
+<circle cx="43" cy="46" r="4.5" fill="#ffffff" stroke="#5f6468" stroke-width="1.75"/>
+<text x="53" y="51" font-size="11.74" fill="#222222">all answers (no UQM)</text>
+<circle cx="208" cy="46" r="5" fill="#1f5c7a"/>
+<text x="218" y="51" font-size="11.74" fill="#222222">answers marked Reliable</text>
+<line x1="172" y1="70" x2="172" y2="234" stroke="#e3e6e8" stroke-width="1"/>
+<text x="172" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">80%</text>
+<line x1="222" y1="70" x2="222" y2="234" stroke="#e3e6e8" stroke-width="1"/>
+<text x="222" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">85%</text>
+<line x1="272" y1="70" x2="272" y2="234" stroke="#e3e6e8" stroke-width="1"/>
+<text x="272" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">90%</text>
+<line x1="322" y1="70" x2="322" y2="234" stroke="#e3e6e8" stroke-width="1"/>
+<text x="322" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">95%</text>
+<line x1="372" y1="70" x2="372" y2="234" stroke="#e3e6e8" stroke-width="1"/>
+<text x="372" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">100%</text>
+<text x="20" y="93" font-size="12.62" font-weight="bold" fill="#222222">All wordings</text>
+<line x1="301.379" y1="88" x2="364.64" y2="88" stroke="#b3bac0" stroke-width="1.5"/>
+<circle cx="295.4" cy="88" r="4.5" fill="#ffffff" stroke="#5f6468" stroke-width="1.75"/>
+<circle cx="371.6" cy="88" r="5" fill="#1f5c7a"/>
+<rect x="250.1" y="80" width="37.3" height="16" fill="#ffffff"/>
+<text x="285.379" y="93" font-size="11.74" text-anchor="end" fill="#222222">92.3%</text>
+<text x="383.64" y="93" font-size="11.74" font-weight="bold" fill="#1f5c7a">99.96%</text>
+<text x="20" y="133" font-size="12.62" fill="#222222">Exact label</text>
+<line x1="360.623" y1="128" x2="365" y2="128" stroke="#b3bac0" stroke-width="1.5"/>
+<circle cx="354.6" cy="128" r="4.5" fill="#ffffff" stroke="#5f6468" stroke-width="1.75"/>
+<circle cx="372.0" cy="128" r="5" fill="#1f5c7a"/>
+<rect x="309.3" y="120" width="37.3" height="16" fill="#ffffff"/>
+<text x="344.623" y="133" font-size="11.74" text-anchor="end" fill="#222222">98.3%</text>
+<text x="384" y="133" font-size="11.74" font-weight="bold" fill="#1f5c7a">100.00%</text>
+<text x="20" y="173" font-size="12.62" fill="#222222">Synonym or paraphrase</text>
+<line x1="257.415" y1="168" x2="363.149" y2="168" stroke="#b3bac0" stroke-width="1.5"/>
+<circle cx="251.4" cy="168" r="4.5" fill="#ffffff" stroke="#5f6468" stroke-width="1.75"/>
+<circle cx="370.1" cy="168" r="5" fill="#1f5c7a"/>
+<rect x="206.1" y="160" width="37.3" height="16" fill="#ffffff"/>
+<text x="241.415" y="173" font-size="11.74" text-anchor="end" fill="#222222">87.9%</text>
+<text x="382.149" y="173" font-size="11.74" font-weight="bold" fill="#1f5c7a">99.81%</text>
+<text x="20" y="213" font-size="12.62" fill="#222222">Spelling error</text>
+<line x1="248.142" y1="208" x2="365" y2="208" stroke="#b3bac0" stroke-width="1.5"/>
+<circle cx="242.1" cy="208" r="4.5" fill="#ffffff" stroke="#5f6468" stroke-width="1.75"/>
+<circle cx="372.0" cy="208" r="5" fill="#1f5c7a"/>
+<rect x="196.9" y="200" width="37.3" height="16" fill="#ffffff"/>
+<text x="232.142" y="213" font-size="11.74" text-anchor="end" fill="#222222">87.0%</text>
+<text x="384" y="213" font-size="11.74" font-weight="bold" fill="#1f5c7a">100.00%</text>
+<text x="272" y="272" font-size="11.74" font-style="italic" text-anchor="middle" fill="#5f6468">correct answers</text>
+<text x="456" y="24" font-size="15.66" font-weight="bold" fill="#222222">b</text>
+<text x="474" y="24" font-size="13.92" fill="#222222">Which answers are marked Reliable?</text>
+<rect x="474" y="41" width="10" height="10" fill="#1f5c7a"/>
+<text x="490" y="51" font-size="11.74" fill="#222222">Reliable</text>
+<rect x="560" y="41" width="10" height="10" fill="#d5dade"/>
+<text x="576" y="51" font-size="11.74" fill="#222222">Uncertain</text>
+<text x="456" y="103" font-size="12.62" font-weight="bold" fill="#222222">Correct</text>
+<text x="456" y="120" font-size="11.31" fill="#5f6468">2,484 cases</text>
+<rect x="560" y="94" width="122.2" height="22" fill="#1f5c7a"/><rect x="684.2" y="94" width="75.8" height="22" fill="#d5dade"/>
+<text x="560" y="87" font-size="11.74" font-weight="bold" fill="#1f5c7a">61.1%</text>
+<text x="760" y="87" font-size="11.74" text-anchor="end" fill="#222222">38.9%</text>
+<text x="456" y="177" font-size="12.62" font-weight="bold" fill="#222222">Incorrect</text>
+<text x="456" y="194" font-size="11.31" fill="#5f6468">223 cases</text>
+<rect x="560" y="168" width="1.5" height="22" fill="#1f5c7a"/><rect x="563.5" y="168" width="196.5" height="22" fill="#d5dade"/>
+<text x="560" y="161" font-size="11.74" font-weight="bold" fill="#1f5c7a">0.3%</text>
+<text x="760" y="161" font-size="11.74" text-anchor="end" fill="#222222">99.7%</text>
+<text x="560" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">0%</text>
+<text x="660" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">50%</text>
+<text x="760" y="252" font-size="11.31" text-anchor="middle" fill="#5f6468">100%</text>
+<text x="660" y="272" font-size="11.74" font-style="italic" text-anchor="middle" fill="#5f6468">share of answers</text>
+</svg>

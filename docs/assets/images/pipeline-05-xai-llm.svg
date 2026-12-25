@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="322" viewBox="0 0 780 322" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Notebook 05: explanation</title>
+<desc>Input: uqm_result.json from notebook 04 and inference_result.json from notebook 03. A large language model writes plain text from these facts; an automatic check compares names, status and required points and returns problems to the model. Output: explanation.json.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
+</defs>
+<rect width="780" height="322" fill="#ffffff"/>
+<text x="143.469" y="28" font-size="12.18" fill="#5f6468">1 Extraction</text>
+<line x1="216.779" y1="24" x2="237.779" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="247.779" y="28" font-size="12.18" fill="#5f6468">2 Mapping</text>
+<line x1="313.648" y1="24" x2="334.648" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="344.648" y="28" font-size="12.18" fill="#5f6468">3 Inference</text>
+<line x1="414.584" y1="24" x2="435.584" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="445.584" y="28" font-size="12.18" fill="#5f6468">4 Uncertainty</text>
+<line x1="526.337" y1="24" x2="547.337" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="557.337" y="28" font-size="12.18" font-weight="bold" fill="#1f5c7a">5 Explanation</text>
+<text x="24" y="76" font-size="15.66" font-weight="bold" fill="#222222">a</text>
+<text x="42" y="76" font-size="13.92" fill="#222222">Assessed case</text>
+<line x1="24" y1="92" x2="220" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="32" y="113.25" font-size="13.05" font-weight="bold" fill="#222222">Ranking</text>
+<text x="98" y="113.25" font-size="13.05" fill="#222222">two tied first</text>
+<text x="32" y="145.75" font-size="13.05" font-weight="bold" fill="#222222">Status</text>
+<text x="98" y="145.75" font-size="13.05" fill="#222222">Cannot distinguish</text>
+<text x="32" y="178.25" font-size="13.05" font-weight="bold" fill="#222222">Reasons</text>
+<text x="98" y="178.25" font-size="13.05" fill="#222222">3 found</text>
+<text x="32" y="210.75" font-size="13.05" font-weight="bold" fill="#222222">Ask first</text>
+<text x="98" y="210.75" font-size="13.05" font-weight="bold" fill="#1f5c7a">back pain</text>
+<line x1="24" y1="222" x2="220" y2="222" stroke="#222222" stroke-width="1"/>
+<text x="24" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">uqm_result.json</text>
+<text x="24" y="264" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">inference_result.json</text>
+<text x="260" y="76" font-size="15.66" font-weight="bold" fill="#222222">b</text>
+<text x="278" y="76" font-size="13.92" fill="#222222">Explanation</text>
+<rect x="260" y="92" width="212" height="37" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1"/>
+<rect x="260" y="92" width="212" height="130" fill="none" stroke="#1f5c7a" stroke-width="1"/>
+<text x="366" y="116" font-size="13.05" font-weight="bold" text-anchor="middle" fill="#17465d">Large language model</text>
+<text x="274" y="149.5" font-size="13.05" fill="#222222">–</text>
+<text x="292" y="149.5" font-size="13.05" fill="#222222">Receives the facts</text>
+<text x="274" y="180.5" font-size="13.05" fill="#222222">–</text>
+<text x="292" y="180.5" font-size="13.05" fill="#222222">Writes plain text</text>
+<text x="274" y="211.5" font-size="13.05" fill="#222222">–</text>
+<text x="292" y="211.5" font-size="13.05" fill="#222222">Decides nothing itself</text>
+<rect x="260" y="258" width="212" height="46" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="366" y="277" font-size="13.05" text-anchor="middle" fill="#222222">Automatic check</text>
+<text x="366" y="294" font-size="11.31" font-style="italic" text-anchor="middle" fill="#5f6468">names, status, required points</text>
+<line x1="342" y1="222" x2="342" y2="255" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="390" y1="258" x2="390" y2="225" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="220" y1="157" x2="257" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="472" y1="157" x2="509" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="512" y="76" font-size="15.66" font-weight="bold" fill="#222222">c</text>
+<text x="530" y="76" font-size="13.92" fill="#222222">Text for the physician</text>
+<rect x="512" y="92" width="244" height="130" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="521" y="129" font-size="13.05" fill="#222222">“The leading diseases are ornithosis</text>
+<text x="521" y="151" font-size="13.05" fill="#222222">and Haverhill fever. These diseases</text>
+<text x="521" y="173" font-size="13.05" fill="#222222">cannot be told apart […] Ask about</text>
+<text x="521" y="195" font-size="13.05" fill="#222222">back pain […]”</text>
+<text x="512" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">explanation.json</text>
+</svg>

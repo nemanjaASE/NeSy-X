@@ -14,6 +14,9 @@ nav_order: 10
 
 ---
 
+{: .note }
+This page documents the evaluation from the master's thesis, made with prompt versions 1 and 2 and [the earlier version of notebook 05](https://github.com/nemanjaASE/NeSy-X/blob/40527374813d9886993e7e3d1f970d3891e9fe54/notebooks/pipeline/execution/04-xai-llm.ipynb). The current notebook explains the conclusions of the UQM with a new prompt, so these results do not describe it.
+
 ## 📋 Overview
 
 This section documents the evaluation of the Explainable AI (XAI) layer used in the NeSy-X framework. The role of this layer is not to perform independent diagnostic reasoning, but to transform the structured output of the symbolic layer into a clear explanation. The XAI layer receives candidate diseases, matched symptoms, missing symptoms, blocking symptoms, normalized scores, and the passed_filter status produced by the graph-based inference layer.

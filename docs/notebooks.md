@@ -17,13 +17,17 @@ These notebooks must be executed to "bake" the logic and weights into the Neo4j 
 
 ## 🧪 2. `pipeline/execution/` — Layer Demonstrations (Individual Components)
 
-These notebooks demonstrate each layer of the NeSy framework. They do not modify the database, and are numbered in the same order as the framework's Execution Phase steps. Notebooks 02–04 process one case and pass their results on through `execution/results/`, so run them in order. Notebooks 01 and 05 run on fixtures from `execution/tests/`.
+![NeSy-X with uncertainty quantification](./assets/images/nesy-x-overview.svg)
+
+The figure shows the research system implemented in the notebooks. The application's backend does not include the UQM yet.
+
+These notebooks demonstrate each layer of the NeSy framework. They do not modify the database, and are numbered in the same order as the framework's Execution Phase steps. The notebooks process one case, from the patient's text in notebook 01 to the explanation in notebook 05, and pass their results on through `execution/results/`, so run them in order. Each notebook opens with a diagram of its input, processing and output.
 
 - `execution/01-nlp-llm.ipynb` (Neural Layer)
 
   - **Focus**: Symptom extraction.
 
-  - **Action**: Demonstrates how an LLM parses unstructured user inputs into structured symptom lists.
+  - **Action**: Lets a local LLM read one patient text, lists the reported and the denied symptoms and saves them. The model and its instructions were chosen in `benchmarks/symptom-extraction/`.
 
 - `execution/02-semantic-mapping.ipynb` (Neural Layer)
 
@@ -47,15 +51,16 @@ These notebooks demonstrate each layer of the NeSy framework. They do not modify
 
   - **Focus**: Clinical transparency.
 
-  - **Action**: Takes raw inference results from saved test cases and generates natural language explanations. It does not read the uncertainty result of notebook 04 yet.
+  - **Action**: Reads the uncertainty result from `04-uncertainty-quantification.ipynb` and the symptoms of the diseases it names, and lets an LLM turn them into plain text. The LLM does not change the disease, the status or the questions; the text is checked automatically and saved.
 
 ## 📊 3. `benchmarks/` — Stage Evaluation
 
 Benchmarks evaluate one stage on a fixed dataset, independently of the single-case pipeline.
 
+- `benchmarks/symptom-extraction/` — compares local language models on extracting present and denied symptoms, with a model selection set for choosing the model and the prompt and a separate final evaluation set.
 - `benchmarks/semantic-mapping/` — compares embedding models and selects acceptance thresholds for symptom mapping.
 - `benchmarks/disease-inference/` — evaluates disease ranking and the absent-symptom filter on a frozen snapshot of the graph, reporting ties and abstentions explicitly.
-- `benchmarks/uqm/` — tests whether the UQM status separates correct from incorrect answers, on cases with a known answer, and selects the UQM limits on the development part.
+- `benchmarks/uqm/` — tests whether the UQM status separates correct from incorrect answers, on cases with a known answer, and selects the UQM thresholds on the development part.
 
 ## 🎨 4. `demos/` — Visual Aids
 
