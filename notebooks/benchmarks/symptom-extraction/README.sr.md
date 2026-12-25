@@ -35,7 +35,8 @@ povoljan. Oba sadrže jednostavne tegobe, poricane simptome, simptome drugih lju
 prošlosti, duže opise i neformalan tekst sa slovnim greškama. Očekivani simptomi su nazivi iz
 ontologije simptoma (SYMP), dodeljeni po pisanim [pravilima označavanja](labelling-rules.sr.md).
 
-Od 160 tekstova, 93 su iz test skupa master rada. Ostalih 67 i skup za završnu proveru napisao je
+Od 160 tekstova, 93 su iz test skupa master rada, koji je napisao jezički model pod nadzorom autora.
+Ostalih 67 i skup za završnu proveru napisao je
 AI asistent koji nije među poređenim modelima. To nisu tekstovi stvarnih pacijenata.
 
 ## Metod

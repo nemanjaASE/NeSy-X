@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any, cast
 
 from ...files import fingerprint_sources, read_json, sha256_bytes
-from .protocol import GROUPS, IMPLEMENTATION_FILES, SCORED
+from .protocol import GROUPS, IMPLEMENTATION_FILES, LLM_GROUP, SCORED
 from .types import BenchmarkCase, BenchmarkConfig, InputIdentities, OntologyEntry
 from ..matching import normalize_term
 
@@ -200,7 +200,7 @@ def validate_cases(
         if not isinstance(case_id, str) or not case_id.strip() or case_id in seen:
             raise ValueError("Case IDs must be unique non-empty strings.")
         seen.add(case_id)
-        if case.get("group") not in GROUPS:
+        if case.get("group") not in (*GROUPS, LLM_GROUP):
             raise ValueError(f"Unsupported group in {case_id}.")
         if not isinstance(case.get("input_text"), str) or not normalize_term(
             case["input_text"]

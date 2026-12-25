@@ -36,8 +36,8 @@ from the past, longer accounts, and informal text with typing errors. The expect
 are names from the Symptom Ontology (SYMP), assigned by written
 [labelling rules](labelling-rules.md).
 
-Of the 160 texts, 93 come from the test set of the master's thesis; the other 67 and the
-final evaluation set were written by an AI assistant that is not among the compared models.
+Of the 160 texts, 93 come from the test set of the master's thesis, written by a language model
+under the author's supervision. The other 67 and the final evaluation set were written by an AI assistant that is not among the compared models.
 They are not texts of real patients.
 
 ## Method

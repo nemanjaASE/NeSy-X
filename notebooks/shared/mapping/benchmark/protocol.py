@@ -4,6 +4,11 @@ PROTOCOL = "semantic-mapping-label-catalogue-v1"
 
 GROUPS = ("EXACT", "SYNONYM", "PARAPHRASE", "TYPO", "NO_MATCH")
 
+# Expressions written by the extraction model (pipeline stage 01). Like EXACT they are a
+# control: reported separately and never used for choosing a threshold. Datasets without
+# this group remain valid.
+LLM_GROUP = "LLM"
+
 SCORED = {
     "ontology_label_control",
     "synthetic_target_control",

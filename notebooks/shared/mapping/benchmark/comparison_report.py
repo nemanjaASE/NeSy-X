@@ -4,6 +4,7 @@ import csv
 from html import escape
 
 from . import exports as bench
+from .exports import llm_outcomes
 
 FIXED = "fixed_threshold_test_partition"
 SELECTED = "development_selected_threshold_test_partition"
@@ -110,6 +111,16 @@ def _matrix(comparison, key, metric, title, *, html=False, groups=GROUPS):
     return _table(headers, body, title + " (%)", html=html)
 
 
+def _llm_expressions(comparison, *, html=False):
+    """Outcomes for the expressions written by the extraction model, at both thresholds."""
+    rows = []
+    for r in comparison["llm_expressions"]:
+        name = LABELS.get(r["configuration"], r["configuration"])
+        rows.append([escape(name) if html else name, f"{r['policy']} · {r['threshold']:.3f}", *map(str, llm_outcomes(r).values())])
+    return _table(["Configuration", "Threshold", "With a symptom", "Mapped correctly", "Mapped wrongly", "Abstained",
+                   "Without a symptom", "Correctly rejected"], rows, "LLM — expressions written by the extraction model", html=html)
+
+
 def _rejection(comparison, key, *, html=False):
     lookup = _lookup(comparison[key])
     rows = []
@@ -212,7 +223,9 @@ def comparison_html(comparison):
     text += '<details><summary>Decision outcomes · CA / WA / AB</summary>' + _outcomes(comparison, html=True) + '</details>'
     if comparison.get('retrieval_test_partition'):
         text += '<details><summary>Top-k retrieval and paired AURC</summary><p>Each retrieval cutoff uses common eligible cases across configurations. AURC uses cases with both signals available in every configuration; excluded counts remain explicit. AURC is a decimal area, not an error percentage at a selected threshold. Lower is better. The pooled AURC includes NO_MATCH and depends on group sizes.</p>' + _ranking_tables(comparison, html=True) + '</details>'
-    text += '<h2>3. Ontology-label controls</h2><p class="muted">EXACT uses the source fixed threshold. Self-retrieval is an implementation control, not independent clinical validation.</p>'
+    if comparison.get("llm_expressions"):
+        text += '<h2>3. Expressions written by the extraction model</h2><p class="muted">The input that mapping receives in the pipeline. These expressions were not used for choosing the thresholds.</p>' + _llm_expressions(comparison, html=True)
+    text += f'<h2>{4 if comparison.get("llm_expressions") else 3}. Ontology-label controls</h2><p class="muted">EXACT uses the source fixed threshold. Self-retrieval is an implementation control, not independent clinical validation.</p>'
     text += _matrix(comparison, FULL, "correct_mapping_recall", "EXACT correct mapping recall", html=True, groups=("EXACT",))
     text += '<details><summary>Appendix · fixed thresholds on the full exploratory dataset</summary><p>This appendix includes development examples. Compare policies using the shared test tables above.</p>'
     text += _matrix(comparison, FULL, "top1_accuracy", "Top-1 accuracy", html=True) + _policy(comparison, FULL, html=True) + '</details>'
@@ -243,6 +256,8 @@ def comparison_markdown(comparison):
     text += "## Decision outcomes\n\n" + _outcomes(comparison)
     if comparison.get("retrieval_test_partition"):
         text += "## Top-k retrieval and paired AURC\n\nCommon eligible test cases across configurations. AURC uses the same examples for both signals; it is not a single-threshold error percentage.\n\n" + _ranking_tables(comparison)
+    if comparison.get("llm_expressions"):
+        text += "## Expressions written by the extraction model\n\nThe input that mapping receives in the pipeline; not used for choosing the thresholds.\n\n" + _llm_expressions(comparison)
     text += "## EXACT controls — source fixed thresholds\n\n" + _matrix(comparison, FULL, "correct_mapping_recall", "Correct mapping recall", groups=("EXACT",))
     text += "## Appendix — fixed thresholds, full exploratory dataset\n\nIncludes development cases. Use the shared test tables above to compare threshold policies.\n\n"
     text += _matrix(comparison, FULL, "top1_accuracy", "Top-1 accuracy") + _policy(comparison, FULL)

@@ -12,17 +12,19 @@ from unittest.mock import patch
 from shared.mapping import benchmark as bench
 from shared.mapping.benchmark import comparison_report, selective
 from shared.paths import NOTEBOOKS_DIR
-from shared.tests.mapping.test_benchmark import FixtureEncoder, write_fixture
+from shared.tests.mapping.test_benchmark import FixtureEncoder, llm_cases, write_fixture
 
 ROOT = NOTEBOOKS_DIR
 
 
 class ModelComparisonTests(unittest.TestCase):
+    extra_cases = ()
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.directory = Path(self.temp.name)
-        self.config, self.cases, self.ontology, self.identities, self.split = write_fixture(self.directory)
+        self.config, self.cases, self.ontology, self.identities, self.split = write_fixture(self.directory, self.extra_cases)
         self.model = FixtureEncoder()
         self.runs, self.analyses = [], {}
         self.add_run("first")
@@ -184,6 +186,35 @@ class ModelComparisonTests(unittest.TestCase):
             self.assertEqual(namespace["comparison"]["schema_version"], "2.0")
         finally:
             os.chdir(previous_dir)
+
+
+class LlmGroupComparisonTests(ModelComparisonTests):
+    """Every comparison check again, on a dataset that contains the LLM group."""
+
+    extra_cases = llm_cases()
+
+    def test_the_group_is_reported_at_both_thresholds_and_outside_the_test_partition(self):
+        comparison = self.compare()
+        rows = comparison["llm_expressions"]
+        self.assertEqual([(r["configuration"], r["policy"]) for r in rows],
+                         [("first", "fixed"), ("first", "selected"), ("second", "fixed"), ("second", "selected")])
+        self.assertTrue(all((r["map_cases"], r["reject_cases"]) == (2, 1) for r in rows))
+        self.assertFalse(any(i.startswith("LLM") for i in comparison["test_case_ids"]))
+        for text in (comparison_report.comparison_html(comparison), comparison_report.comparison_markdown(comparison)):
+            self.assertIn("Expressions written by the extraction model", text)
+
+    def test_the_other_groups_get_the_same_numbers_as_without_it(self):
+        plain = ModelComparisonTests()
+        try:
+            plain.setUp()
+            before = plain.compare()
+        finally:
+            plain.doCleanups()
+        after = self.compare()
+        drop = lambda rows: [{k: v for k, v in r.items() if k != "run_id"} for r in rows]
+        for key in ("fixed_threshold_test_partition", "development_selected_threshold_test_partition"):
+            self.assertEqual(drop(before[key]), drop(after[key]))
+        self.assertNotIn("llm_expressions", before)
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ help editors and static analysis; they do not validate data at runtime.
 from typing import Any, Literal, NotRequired, TypeAlias, TypedDict
 
 JsonObject: TypeAlias = dict[str, Any]
-Group: TypeAlias = Literal["EXACT", "SYNONYM", "PARAPHRASE", "TYPO", "NO_MATCH"]
+Group: TypeAlias = Literal["EXACT", "SYNONYM", "PARAPHRASE", "TYPO", "NO_MATCH", "LLM"]
 AnnotationStatus: TypeAlias = Literal[
     "ontology_label_control",
     "synthetic_target_control",

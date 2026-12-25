@@ -13,7 +13,7 @@ from .metrics import score_predictions
 from .candidates import retrieval_metrics, validate_prediction
 from .models import encoding_options
 from ..trace import input_encoder_identity, ontology_identity
-from .protocol import GROUPS, NOTES, PROTOCOL
+from .protocol import GROUPS, LLM_GROUP, NOTES, PROTOCOL
 from .types import (
     BenchmarkCase,
     BenchmarkConfig,
@@ -151,6 +151,19 @@ def pct(value: float | None) -> str:
     return "—" if value is None else f"{value:.2%}"
 
 
+def llm_outcomes(stats: MetricStats) -> dict[str, int]:
+    """Count what happened to the LLM expressions with and without a reference symptom."""
+    wrong = stats["accepted_evaluated"] - stats["correct_accepted"] - stats["false_acceptances_on_reject"]
+    return {
+        "with_symptom": stats["map_cases"],
+        "correct": stats["correct_accepted"],
+        "wrong": wrong,
+        "abstained": stats["map_cases"] - stats["correct_accepted"] - wrong,
+        "without_symptom": stats["reject_cases"],
+        "correctly_rejected": stats["correct_rejections"],
+    }
+
+
 def metric_table(summary: dict[str, MetricStats]) -> str:
     """Render mapping-group metrics and a separate NO_MATCH table as Markdown.
 
@@ -179,6 +192,16 @@ def metric_table(summary: dict[str, MetricStats]) -> str:
         f"{s['false_acceptances_on_reject']} | "
         f"{pct(s['no_match_false_acceptance_rate'])} |",
     ]
+    if LLM_GROUP in summary:
+        s = summary[LLM_GROUP]
+        lines += [
+            "",
+            "Expressions written by the extraction model:",
+            "",
+            "| Group | With a symptom | Mapped correctly | Mapped wrongly | Abstained | Without a symptom | Correctly rejected |",
+            "|---|---:|---:|---:|---:|---:|---:|",
+            "| " + " | ".join(map(str, (LLM_GROUP, *llm_outcomes(s).values()))) + " |",
+        ]
     return "\n".join(lines)
 
 

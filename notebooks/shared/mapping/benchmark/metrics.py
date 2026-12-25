@@ -8,7 +8,7 @@ from typing import Any, cast
 
 from .candidates import validate_prediction
 from .inputs import validate_threshold
-from .protocol import GROUPS, SCORED
+from .protocol import GROUPS, LLM_GROUP, SCORED
 from .types import (
     BenchmarkCase,
     EvaluationRecord,
@@ -130,7 +130,8 @@ def score_predictions(
     validate_threshold(threshold)
     if len(cases) != len(predictions):
         raise ValueError("Every case must have exactly one prediction.")
-    summary = {g: new_stats() for g in (*GROUPS, "TOTAL")}
+    extra = [LLM_GROUP] if any(c["group"] == LLM_GROUP for c in cases) else []
+    summary = {g: new_stats() for g in (*GROUPS, *extra, "TOTAL")}
     by_status: dict[str, MetricStats] = {}
     matches: dict[str, list[EvaluationRecord]] = {}
     for case, prediction in zip(cases, predictions, strict=True):

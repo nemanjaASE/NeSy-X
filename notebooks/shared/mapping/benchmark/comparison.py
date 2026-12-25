@@ -14,7 +14,7 @@ from pathlib import Path
 from ...files import json_hash, read_json, sha256_bytes
 from .inputs import validate_threshold
 from .metrics import score_predictions
-from .protocol import GROUPS, PROTOCOL, SCORED
+from .protocol import GROUPS, LLM_GROUP, PROTOCOL, SCORED
 from .runs import predictions_from_result
 from .selective import CONSTRAINT_ID, CRITERION_ID, risk_coverage
 from .thresholds import validate_split
@@ -195,12 +195,13 @@ def build_comparison(runs, cases, identities, split, *, policy_name="cost_sensit
     analysis_ids = {} if analysis_ids is None else analysis_ids
     if not isinstance(analysis_ids, Mapping) or set(analysis_ids) - set(names):
         raise ValueError("Analysis IDs must refer only to selected configurations.")
-    fixed_rows, fixed_test_rows, selected_rows, configurations = [], [], [], []
+    fixed_rows, fixed_test_rows, selected_rows, llm_rows, configurations = [], [], [], [], []
     missing, missing_policy, infeasible = [], [], []
     signature, parameters = None, None
     predictions_by_name = {}
     test_indices = [i for i, c in enumerate(cases) if split["assignments"][c["id"]] == "test"]
     test_cases = [cases[i] for i in test_indices]
+    llm_indices = [i for i, c in enumerate(cases) if c["group"] == LLM_GROUP]
     if not test_cases or any(c["annotation_status"] not in SCORED or c["group"] == "EXACT" for c in test_cases):
         raise ValueError("Comparison requires scored non-EXACT test examples.")
     catalogue_count = len(read_json(identities["ontology_file"]))
@@ -213,6 +214,16 @@ def build_comparison(runs, cases, identities, split, *, policy_name="cost_sensit
         test_predictions = [predictions[i] for i in test_indices]
         name = result["config_name"]
         predictions_by_name[name] = test_predictions
+
+        def score_llm(threshold, policy):
+            """Add the LLM expressions of this configuration, scored at one threshold."""
+            if llm_indices:
+                stats = score_predictions([cases[i] for i in llm_indices], [predictions[i] for i in llm_indices],
+                                          threshold)["summary"][LLM_GROUP]
+                llm_rows.append({"configuration": name, "run_id": result["run_id"], "policy": policy,
+                                 "threshold": threshold, "group": LLM_GROUP, **stats})
+
+        score_llm(result["threshold"], "fixed")
         for destination, eval_cases, eval_predictions, groups in (
             (fixed_rows, cases, predictions, GROUPS),
             (fixed_test_rows, test_cases, test_predictions, GROUPS[1:]),
@@ -254,6 +265,7 @@ def build_comparison(runs, cases, identities, split, *, policy_name="cost_sensit
             infeasible.append(name)
             continue
         provenance["selected_threshold"] = policy["threshold"]
+        score_llm(policy["threshold"], "selected")
         summary = score_predictions(test_cases, test_predictions, policy["threshold"])["summary"]
         selected_rows.extend({"configuration": name, "run_id": result["run_id"],
                               "threshold": policy["threshold"], "group": group, **summary[group]}
@@ -271,6 +283,7 @@ def build_comparison(runs, cases, identities, split, *, policy_name="cost_sensit
                             "selection_signature": signature},
         "fixed_threshold_test_partition": fixed_test_rows, "fixed_threshold_full_dataset": fixed_rows,
         "development_selected_threshold_test_partition": selected_rows,
+        **({"llm_expressions": llm_rows} if llm_rows else {}),
         "configurations_missing_threshold_analysis": missing,
         "configurations_missing_policy": missing_policy, "configurations_infeasible_policy": infeasible,
         "retrieval_test_partition": retrieval, "aurc_test_partition": aurc,

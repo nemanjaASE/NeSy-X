@@ -8,7 +8,7 @@ import numpy as np
 
 from ...files import json_hash, sha256_bytes
 from .metrics import ratio, score_predictions
-from .protocol import CRITERION, GROUPS, SCORED
+from .protocol import CRITERION, GROUPS, LLM_GROUP, SCORED
 from .types import BenchmarkCase, JsonObject, Prediction
 from ..matching import normalize_term
 
@@ -50,7 +50,8 @@ def grouped_split(
     -----
     Components connect shared reference URIs or identical normalized inputs,
     including transitive links. EXACT and unscored cases go to control, but
-    their links still participate in component construction. Eligible members
+    their links still participate in component construction. LLM cases also go
+    to control, without links, so adding them never moves another case. Eligible members
     of each component stay together. Rejection-containing components and
     mapping-only components are split in separate buckets.
 
@@ -76,6 +77,8 @@ def grouped_split(
 
     uris, texts = {}, {}
     for case in cases:
+        if case["group"] == LLM_GROUP:
+            continue
         case_id = case["id"]
         uri = case.get("expected_uri")
         if uri is not None:
@@ -89,7 +92,7 @@ def grouped_split(
     # Controls retain their grouping links but do not enter development or test.
     for component, members in components.items():
         for case in members:
-            if case["group"] == "EXACT" or case["annotation_status"] not in SCORED:
+            if case["group"] in ("EXACT", LLM_GROUP) or case["annotation_status"] not in SCORED:
                 assignments[case["id"]] = "control"
         eligible = [c for c in members if c["id"] not in assignments]
         if eligible:
@@ -128,7 +131,7 @@ def grouped_split(
         "note": (
             "This dataset has already been inspected. "
             "This is not a pristine held-out clinical test. "
-            "EXACT and pending references are controls, excluded from threshold selection."
+            "EXACT, LLM and pending references are controls, excluded from threshold selection."
         ),
         "counts": counts,
         "assignments": assignments,

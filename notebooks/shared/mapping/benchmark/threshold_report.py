@@ -103,7 +103,7 @@ def _checkpoint_tables(rows: list[dict], fixed: float, selected: float) -> list[
 
 def inputs_html(source_path: str | Path, result: dict, split: dict) -> str:
     """Describe the already validated source run and stored partition counts."""
-    groups = (*_MAPPING_GROUPS, "NO_MATCH", "EXACT")
+    groups = (*_MAPPING_GROUPS, "NO_MATCH", "EXACT", *(["LLM"] if "LLM" in split["counts"]["control"] else []))
     rows = []
     for partition, label in (("development", "Development"), ("test", "Retrospective test"), ("control", "Controls")):
         counts = split["counts"][partition]

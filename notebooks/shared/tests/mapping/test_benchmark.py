@@ -18,6 +18,7 @@ import numpy as np
 
 from shared.mapping import benchmark as bench
 from shared.mapping.benchmark import candidates, selective
+from shared.mapping.benchmark.exports import llm_outcomes, metric_table
 from shared.mapping.benchmark.metrics import score_predictions
 from shared.mapping.benchmark.models import predict_cases
 from shared.mapping.benchmark.thresholds import select_threshold
@@ -65,7 +66,7 @@ def development_fixture():
     return cases, predictions
 
 
-def write_fixture(directory):
+def write_fixture(directory, extra=()):
     """Write two independent concept components with all mapping groups each."""
     ontology = [{"uri": f"urn:{name}", "label": name} for name in ("a", "b", "c")]
     cases = []
@@ -81,7 +82,7 @@ def write_fixture(directory):
         cases.append(c)
     c = case(1, "EXACT")
     c.update(input_text="a", expected_label="a")
-    cases.append(c)
+    cases += [c, *extra]
     bench.write_json(directory / "datasets/symptom-full-test.json", cases)
     bench.write_json(directory / "datasets/ontology-symptoms.json", ontology)
     cases, ontology, identities = bench.load_inputs(directory)
@@ -254,6 +255,43 @@ class SelectivePolicyTests(unittest.TestCase):
             self.assertEqual(before["development_curve"], after["development_curve"])
             self.assertEqual([(p["name"], p["threshold"]) for p in before["policies"]],
                              [(p["name"], p["threshold"]) for p in after["policies"]])
+
+
+def llm_cases():
+    """Two expressions with a reference symptom and one without."""
+    texts = {1: ("a wording", "urn:a"), 2: ("b wording", "urn:b"), 3: ("unknown wording", None)}
+    return [{"id": f"LLM_{i:03d}", "group": "LLM", "input_text": text, "expected_uri": uri, "expected_label": uri,
+             "expected_action": "map" if uri else "reject", "annotation_status": "reviewed"} for i, (text, uri) in texts.items()]
+
+
+class LlmGroupTests(unittest.TestCase):
+    def test_adding_the_group_moves_no_case_and_changes_no_selected_threshold(self):
+        with tempfile.TemporaryDirectory() as folder:
+            _, cases, _, _, split = write_fixture(Path(folder))
+        extended = [*cases, *llm_cases()]
+        bench.validate_cases(extended, {"urn:a", "urn:b", "urn:c"})
+        after = bench.grouped_split(extended, "x", development_fraction=.5)
+        self.assertEqual({k: v for k, v in after["assignments"].items() if not k.startswith("LLM")}, split["assignments"])
+        self.assertEqual(after["counts"]["control"], {"EXACT": 1, "LLM": 3})
+        for part in ("development", "test"):
+            self.assertEqual(after["counts"][part], split["counts"][part])
+
+    def test_outcomes_separate_wrong_mapping_from_a_missed_rejection(self):
+        cases = llm_cases()
+        predictions = [prediction(cases[0], .95, "urn:a"), prediction(cases[1], .95, "urn:a"), prediction(cases[2], .95, "urn:a")]
+        summary = bench.score_predictions(cases, predictions, .9)["summary"]
+        self.assertEqual(llm_outcomes(summary["LLM"]), {"with_symptom": 2, "correct": 1, "wrong": 1, "abstained": 0,
+                                                        "without_symptom": 1, "correctly_rejected": 0})
+        summary = bench.score_predictions(cases, predictions, .99)["summary"]
+        self.assertEqual(llm_outcomes(summary["LLM"]), {"with_symptom": 2, "correct": 0, "wrong": 0, "abstained": 2,
+                                                        "without_symptom": 1, "correctly_rejected": 1})
+        self.assertIn("| LLM | 2 | 0 | 0 | 2 | 1 | 1 |", metric_table(summary))
+
+    def test_datasets_without_the_group_keep_their_summary(self):
+        cases, predictions = development_fixture()
+        summary = bench.score_predictions(cases, predictions, .9)["summary"]
+        self.assertNotIn("LLM", summary)
+        self.assertNotIn("extraction model", metric_table(summary))
 
 
 class ExportIntegrationTests(unittest.TestCase):

@@ -6,7 +6,8 @@ from collections import Counter
 import math
 
 from ...presentation import render_report
-from .protocol import GROUPS, SCORED
+from .exports import llm_outcomes
+from .protocol import GROUPS, LLM_GROUP, SCORED
 
 
 def _col(key, label, format="text", **extra):
@@ -52,6 +53,16 @@ def configuration_html(config: dict) -> str:
     )
 
 
+LLM_COLUMNS = [
+    _col("with_symptom", "With a symptom", "integer"),
+    _col("correct", "Mapped correctly", "integer"),
+    _col("wrong", "Mapped wrongly", "integer"),
+    _col("abstained", "Abstained", "integer"),
+    _col("without_symptom", "Without a symptom", "integer"),
+    _col("correctly_rejected", "Correctly rejected", "integer"),
+]
+
+
 def inputs_html(cases: list[dict], ontology: list[dict], identities: dict) -> str:
     """Show input counts and exact file fingerprints after validation."""
     counts = Counter(c["group"] for c in cases)
@@ -63,7 +74,7 @@ def inputs_html(cases: list[dict], ontology: list[dict], identities: dict) -> st
                 "title": "Evaluation groups",
                 "rows": [
                     {"group": g, "cases": counts[g], "pending": pending[g]}
-                    for g in GROUPS
+                    for g in (*GROUPS, LLM_GROUP) if g in GROUPS or counts[g]
                 ],
                 "columns": [
                     _col("group", "Group"),
@@ -89,7 +100,9 @@ def inputs_html(cases: list[dict], ontology: list[dict], identities: dict) -> st
             },
         ],
         notes=[
-            "EXACT is a catalogue control. Threshold selection uses only scored non-EXACT development examples."
+            "EXACT is a catalogue control. Threshold selection uses only scored non-EXACT development examples.",
+            *(["LLM contains expressions written by the extraction model. It is reported separately and never used for choosing a threshold."]
+              if counts[LLM_GROUP] else []),
         ],
     )
 
@@ -248,6 +261,11 @@ def result_html(result: dict) -> str:
                     ),
                 ],
             },
+            *([{
+                "title": "Expressions written by the extraction model",
+                "rows": [llm_outcomes(summary[LLM_GROUP])],
+                "columns": LLM_COLUMNS,
+            }] if LLM_GROUP in summary else []),
             {
                 "title": "Three mapping outcomes",
                 "rows": [dict(summary[g], group=g) for g in GROUPS],
