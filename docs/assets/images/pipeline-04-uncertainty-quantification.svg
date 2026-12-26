@@ -1,61 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="322" viewBox="0 0 780 322" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="346" viewBox="0 0 780 346" role="img" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
 <title>Notebook 04: uncertainty quantification</title>
-<desc>Input: mapping_trace.json from notebook 02 and inference_result.json from notebook 03. Fixed rules check the case for seven problems, grade them, decide the status and suggest questions. Output: uqm_result.json for notebook 05. Example: the denied symptom back pain was read as backache with similarity 0.96, which rules out Korean hemorrhagic fever; two diseases are tied, so the status is Cannot distinguish, and the first question is about back pain.</desc>
+<desc>Input: inference_result.json from notebook 03 and mapping_trace.json from notebook 02. Ornithosis and Haverhill fever are tied first, and Korean hemorrhagic fever is ruled out. The UQM answers three questions with fixed rules. What is doubtful? One disease may be wrongly ruled out, because back pain was only just accepted. Can it be trusted? No, the status is Cannot distinguish, because two diseases are tied first. What to ask first? Back pain, because the answer could change the ranking. Output: uqm_result.json for notebook 05.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#222222"/></marker>
 <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1.5L10 5L0 8.5z" fill="#5f6468"/></marker>
 </defs>
-<rect width="780" height="322" fill="#ffffff"/>
+<rect width="780" height="346" fill="#ffffff"/>
 <text x="143.463" y="28" font-size="12.18" fill="#5f6468">1 Extraction</text>
-<line x1="216.773" y1="24" x2="237.773" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
 <text x="247.773" y="28" font-size="12.18" fill="#5f6468">2 Mapping</text>
-<line x1="313.642" y1="24" x2="334.642" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
 <text x="344.642" y="28" font-size="12.18" fill="#5f6468">3 Inference</text>
-<line x1="414.578" y1="24" x2="435.578" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
-<text x="445.578" y="28" font-size="12.18" font-weight="bold" fill="#1f5c7a">4 Uncertainty</text>
-<line x1="531.739" y1="24" x2="552.739" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="445.578" y="28" font-size="12.18" fill="#1f5c7a" font-weight="bold">4 Uncertainty</text>
 <text x="562.739" y="28" font-size="12.18" fill="#5f6468">5 Explanation</text>
-<text x="24" y="76" font-size="15.66" font-weight="bold" fill="#222222">a</text>
-<text x="42" y="76" font-size="13.92" fill="#222222">Earlier results</text>
-<line x1="24" y1="92" x2="220" y2="92" stroke="#222222" stroke-width="1"/>
-<text x="32" y="113.25" font-size="13.05" font-weight="bold" fill="#222222">Mapping</text>
-<text x="32" y="145.75" font-size="13.05" font-weight="bold" fill="#1f5c7a">back pain → backache</text>
-<text x="32" y="178.25" font-size="13.05" font-weight="bold" fill="#222222">Ranking</text>
-<text x="32" y="210.75" font-size="13.05" fill="#222222">two diseases tied first</text>
-<line x1="24" y1="222" x2="220" y2="222" stroke="#222222" stroke-width="1"/>
-<text x="24" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">mapping_trace.json</text>
-<text x="24" y="264" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">inference_result.json</text>
-<text x="260" y="76" font-size="15.66" font-weight="bold" fill="#222222">b</text>
-<text x="278" y="76" font-size="13.92" fill="#222222">Uncertainty assessment</text>
-<rect x="260" y="92" width="212" height="37" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1"/>
-<rect x="260" y="92" width="212" height="130" fill="none" stroke="#1f5c7a" stroke-width="1"/>
-<text x="366" y="116" font-size="13.05" font-weight="bold" text-anchor="middle" fill="#17465d">UQM</text>
-<text x="274" y="145.625" font-size="13.05" fill="#222222">1.</text>
-<text x="292" y="145.625" font-size="13.05" fill="#222222">Checks for problems</text>
-<text x="274" y="168.875" font-size="13.05" fill="#222222">2.</text>
-<text x="292" y="168.875" font-size="13.05" fill="#222222">Grades each problem</text>
-<text x="274" y="192.125" font-size="13.05" fill="#222222">3.</text>
-<text x="292" y="192.125" font-size="13.05" fill="#222222">Decides the status</text>
-<text x="274" y="215.375" font-size="13.05" fill="#222222">4.</text>
-<text x="292" y="215.375" font-size="13.05" fill="#222222">Suggests questions</text>
-<rect x="260" y="258" width="212" height="46" fill="none" stroke="#8a9096" stroke-width="1"/>
-<text x="366" y="277" font-size="13.05" text-anchor="middle" fill="#222222">Fixed rules</text>
-<text x="366" y="294" font-size="11.31" font-style="italic" text-anchor="middle" fill="#5f6468">the same thresholds for every case</text>
-<line x1="366" y1="258" x2="366" y2="225" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
-<line x1="220" y1="157" x2="257" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
-<line x1="472" y1="157" x2="509" y2="157" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
-<text x="512" y="76" font-size="15.66" font-weight="bold" fill="#222222">c</text>
-<text x="530" y="76" font-size="13.92" fill="#222222">Assessment</text>
-<line x1="512" y1="92" x2="756" y2="92" stroke="#222222" stroke-width="1"/>
-<text x="520" y="113.25" font-size="13.05" font-weight="bold" fill="#222222">Status</text>
-<text x="594" y="113.25" font-size="13.05" fill="#222222">Cannot distinguish</text>
-<text x="520" y="145.75" font-size="13.05" font-weight="bold" fill="#222222">Tie</text>
-<text x="594" y="145.75" font-size="13.05" fill="#222222">two diseases rank first</text>
-<text x="520" y="178.25" font-size="13.05" font-weight="bold" fill="#222222">Doubt</text>
-<text x="594" y="178.25" font-size="13.05" fill="#222222">back pain may be misread</text>
-<text x="520" y="210.75" font-size="13.05" font-weight="bold" fill="#222222">Ask first</text>
-<text x="594" y="210.75" font-size="13.05" font-weight="bold" fill="#1f5c7a">back pain</text>
-<line x1="512" y1="222" x2="756" y2="222" stroke="#222222" stroke-width="1"/>
-<text x="512" y="246" font-size="12.5" font-family="Consolas, 'Courier New', monospace" fill="#5f6468">uqm_result.json</text>
-<text x="622.125" y="246" font-size="11.74" font-style="italic" fill="#5f6468">to 5</text>
+<line x1="216.773" y1="24" x2="237.773" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<line x1="313.642" y1="24" x2="334.642" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<line x1="414.578" y1="24" x2="435.578" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<line x1="531.739" y1="24" x2="552.739" y2="24" stroke="#5f6468" stroke-width="0.8" marker-end="url(#g)"/>
+<text x="24" y="76" font-size="15.66" fill="#222222" font-weight="bold">a</text>
+<text x="42" y="76" font-size="13.92" fill="#222222">Ranked diseases</text>
+<line x1="24" y1="92" x2="258" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="32" y="117" font-size="13.05" fill="#222222" font-weight="bold">#</text>
+<text x="62" y="117" font-size="13.05" fill="#222222" font-weight="bold">Disease</text>
+<text x="252" y="117" font-size="13.05" fill="#222222" font-weight="bold" text-anchor="end">Score</text>
+<line x1="24" y1="129" x2="258" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="32" y="151" font-size="13.05" fill="#222222">1–2</text>
+<text x="62" y="151" font-size="13.05" fill="#222222">ornithosis</text>
+<text x="252" y="151" font-size="13.05" fill="#222222" text-anchor="end">8.30</text>
+<text x="32" y="179" font-size="13.05" fill="#222222">1–2</text>
+<text x="62" y="179" font-size="13.05" fill="#222222">Haverhill fever</text>
+<text x="252" y="179" font-size="13.05" fill="#222222" text-anchor="end">8.30</text>
+<text x="32" y="207" font-size="13.05" fill="#222222">3</text>
+<text x="62" y="207" font-size="13.05" fill="#222222">schistosomiasis</text>
+<text x="252" y="207" font-size="13.05" fill="#222222" text-anchor="end">7.09</text>
+<text x="62" y="235" font-size="13.05" fill="#5f6468">Korean hemorrhagic fever</text>
+<text x="252" y="235" font-size="12.18" fill="#5f6468" font-style="italic" text-anchor="end">out</text>
+<line x1="24" y1="246" x2="258" y2="246" stroke="#222222" stroke-width="1"/>
+<text x="24" y="270" font-size="12.5" fill="#5f6468" font-family="Consolas, 'Courier New', monospace">inference_result.json</text>
+<text x="24" y="288" font-size="12.5" fill="#5f6468" font-family="Consolas, 'Courier New', monospace">mapping_trace.json</text>
+<text x="296" y="76" font-size="15.66" fill="#222222" font-weight="bold">b</text>
+<text x="314" y="76" font-size="13.92" fill="#222222">Uncertainty assessment</text>
+<rect x="296" y="92" width="172" height="37" fill="#e8f0f4" stroke="#1f5c7a" stroke-width="1"/>
+<rect x="296" y="92" width="172" height="154" fill="none" stroke="#1f5c7a" stroke-width="1"/>
+<text x="382" y="116" font-size="13.05" fill="#17465d" font-weight="bold" text-anchor="middle">UQM</text>
+<text x="310" y="153.0" font-size="13.05" fill="#222222">What is doubtful?</text>
+<text x="310" y="192.0" font-size="13.05" fill="#222222">Can it be trusted?</text>
+<line x1="296" y1="168.0" x2="468" y2="168.0" stroke="#a9bfca" stroke-width="0.6"/>
+<text x="310" y="231.0" font-size="13.05" fill="#222222">What to ask first?</text>
+<line x1="296" y1="207.0" x2="468" y2="207.0" stroke="#a9bfca" stroke-width="0.6"/>
+<rect x="296" y="282" width="172" height="46" fill="none" stroke="#8a9096" stroke-width="1"/>
+<text x="382" y="301" font-size="13.05" fill="#222222" text-anchor="middle">Fixed rules</text>
+<text x="382" y="318" font-size="11.31" fill="#5f6468" font-style="italic" text-anchor="middle">the same for every patient</text>
+<line x1="382" y1="282" x2="382" y2="249" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<text x="506" y="76" font-size="15.66" fill="#222222" font-weight="bold">c</text>
+<text x="524" y="76" font-size="13.92" fill="#222222">Assessment</text>
+<line x1="506" y1="92" x2="756" y2="92" stroke="#222222" stroke-width="1"/>
+<text x="514" y="117" font-size="13.05" fill="#222222" font-weight="bold">For this patient</text>
+<line x1="506" y1="129" x2="756" y2="129" stroke="#222222" stroke-width="0.8"/>
+<text x="514" y="146.0" font-size="13.05" fill="#222222">One disease may be wrongly ruled out</text>
+<text x="514" y="161.0" font-size="11.74" fill="#5f6468" font-style="italic">“back pain” was only just accepted</text>
+<text x="514" y="185.0" font-size="13.05" fill="#222222" font-weight="bold">No: Cannot distinguish</text>
+<text x="514" y="200.0" font-size="11.74" fill="#5f6468" font-style="italic">two diseases are tied first</text>
+<line x1="506" y1="168.0" x2="756" y2="168.0" stroke="#5f6468" stroke-width="0.5"/>
+<text x="514" y="224.0" font-size="13.05" fill="#1f5c7a" font-weight="bold">back pain</text>
+<text x="514" y="239.0" font-size="11.74" fill="#5f6468" font-style="italic">the answer could change the ranking</text>
+<line x1="506" y1="207.0" x2="756" y2="207.0" stroke="#5f6468" stroke-width="0.5"/>
+<line x1="506" y1="246" x2="756" y2="246" stroke="#222222" stroke-width="1"/>
+<text x="506" y="270" font-size="12.5" fill="#5f6468" font-family="Consolas, 'Courier New', monospace">uqm_result.json</text>
+<text x="616" y="270" font-size="11.74" fill="#5f6468" font-style="italic">to 5</text>
+<line x1="258" y1="187.5" x2="293" y2="187.5" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="468" y1="148.5" x2="503" y2="148.5" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="468" y1="187.5" x2="503" y2="187.5" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
+<line x1="468" y1="226.5" x2="503" y2="226.5" stroke="#222222" stroke-width="1" marker-end="url(#a)"/>
 </svg>

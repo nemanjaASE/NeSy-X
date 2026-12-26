@@ -1,70 +1,41 @@
-# Eksperimenti zaključivanja o bolestima
+# Benchmark zaključivanja o bolestima
 
-[English](README.md) | **Srpski**
+[English](README.md) | **Srpski** · [Nazad na benchmarkove](../README.sr.md)
 
-[Nazad na benchmarkove](../README.sr.md)
+**Pitanje:** kada sistem dobije simptome poznate bolesti, da li je stavlja na prvo mesto?
 
-Ovaj benchmark ocenjuje korak simboličkog zaključivanja u NeSy-X: rangiranje
-kandidat-bolesti na osnovu poklopljenih simptoma ponderisanih IC težinama i
-isključivanje bolesti koje sadrže simptom prijavljen kao odsutan. Pipeline
-notebook za jedan slučaj,
-[`03-inference-and-scoring.ipynb`](../../pipeline/execution/03-inference-and-scoring.ipynb),
-koristi ista pravila preko `shared/inference/scoring.py`.
+## Rezultat
 
-## Redosled pokretanja
+| Zadati simptomi | Tačno | Deli prvo mesto | Pogrešno | Bez odgovora |
+|---|---:|---:|---:|---:|
+| Svi | 80,4% | 19,6% | 0,0% | 0,0% |
+| Jedan nedostaje | 58,0% | 10,3% | 4,4% | 27,4% |
+| Dva nedostaju | 57,4% | 6,8% | 10,4% | 25,3% |
 
-1. `00-export-snapshot.ipynb` (potreban Neo4j). Izvozi zamrznut snimak svih
-   bolesti sa simptomima, svih `Symptom` čvorova i njihovih IC težina. Svaki test
-   slučaj iz benchmarka se boduje i Cypher upitom iz pipeline-a i Python
-   implementacijom (u paralelnim vezama); snimak se čuva samo ako se oba
-   poklapaju. Ponovo ga pokreni samo kada se graf ili težine promene;
-   `OVERWRITE = False` štiti postojeći snimak. Isti snimak koristi i
-   [UQM benchmark](../uqm/README.sr.md).
-2. `01-inference-benchmark.ipynb` (bez baze). Ocenjuje scenarije nad snimkom,
-   prikazuje izveštaje i čuva pokretanje.
+Sa svim simptomima sistem nikada ne greši, ali svaka peta bolest deli prvo mesto sa nekom drugom. Kada simptomi
+nedostaju, češće ne daje odgovor nego što daje pogrešan.
 
-## Organizacija fajlova
+Simptom koji pacijent poriče isključio je sličnu bolest i zadržao pravu u svih 1.263 slučaja. To pokazuje samo da
+pravilo radi kako je napisano.
 
-- `datasets/disease-profiles.json`: zamrznut snimak (bolest → URI-ji simptoma, nazivi simptoma i IC težine).
-- `datasets/dataset-manifest.json`: otisak snimka, statistika profila, otisak upita iz pipeline-a i rezultat provere jednakosti.
-- `configs/<name>.json`: `min_match`, pragovi za Hit@k, broj sačuvanih najboljih kandidata i podešavanja scenarija isključivanja.
-- `results/<config>/<run_id>/`: `inference-benchmark-results.json` i `results.md`. JSON fajl je veliki i nije u git-u; notebook 01 ga ponovo pravi.
+Detalji: [`results.md`](results/ic-sqrt-min2/20261221T172942Z-46c7a4b0/results.md).
 
-Cypher upit koji koristi pipeline nalazi se u `notebooks/shared/inference/queries/disease-inference.cyp`.
+## Kako je testirano
 
-## Scenariji
+- Testirane su sve 424 bolesti sa bar dva simptoma. Bolesti sa jednim simptomom se nikada ne predlažu.
+- Simptomi se izostavljaju jedan po jedan, a kod bolesti sa tri ili više simptoma i u parovima. Ništa se ne bira
+  nasumično.
+- Svaka bolest se računa jednako, bez obzira na broj slučajeva.
+- **Bez odgovora** znači da se sa svakom bolešću poklapa manje od dva simptoma.
 
-Test slučajevi nastaju direktno iz snimka. Svaka bolest sa bar `min_match`
-simptoma je ciljna bolest, a njen spisak simptoma je ulaz.
+## Notebookovi
 
-| Scenario | Ulaz za svaku bolest |
+| Notebook | Šta radi |
 |---|---|
-| All symptoms reported (`full`) | Ceo spisak simptoma; jedan test slučaj po bolesti. |
-| One symptom missing (`drop_1`) | Svaki simptom se izostavi po jednom; jedan slučaj po simptomu. |
-| Two symptoms missing (`drop_2`) | Svaki par simptoma se izostavi po jednom; bolesti sa tri ili više simptoma. |
-| Absent-symptom filter (`exclusion`) | Ceo spisak i jedan odsutan simptom koji pripada samo sličnoj bolesti. |
-
-Nijedan simptom se ne bira proizvoljno, pa rezultati ne zavise od redosleda
-čuvanja simptoma. Svaka bolest vredi isto: njeni test slučajevi dele jednu
-jedinicu težine (za bolest sa četiri simptoma svaki `drop_1` slučaj vredi četvrtinu).
-
-## Rezultati i izjednačeni skorovi
-
-Svaki test slučaj spada u jednu od četiri kategorije: **Correct** (tačna bolest
-je sama na prvom mestu), **Cannot decide** (deli najveći skor sa drugim
-bolestima), **Wrong** (druga bolest je rangirana više ili tačna nije rangirana) i
-**No answer** (nijedna bolest nema `min_match` poklopljenih simptoma; namerno
-uzdržavanje, a ne greška rangiranja).
-
-Bolesti sa jednakim skorom nemaju definisan redosled. Zato za Top-k (tačna bolest
-je među prvih k predloga) svaki test slučaj dobija odgovor **Yes, certainly** (u
-svakom redosledu izjednačenih bolesti), **Maybe** (samo u nekim redosledima) ili
-**No**; tri udela se sabiraju u 100%. JSON rezultat ih čuva kao `pessimistic`
-(da), `optimistic` (da ili možda) i prosek za slučajan redosled (`expected`).
+| `00-export-snapshot` | Čuva kopiju grafa i proverava da benchmark boduje bolesti isto kao pipeline. Potreban je Neo4j. Ponovo se pokreće samo ako se graf promeni. |
+| `01-inference-benchmark` | Rangira bolesti za svaki slučaj i čuva `results/`. |
 
 ## Ograničenja
 
-Scenariji su izvedeni iz samih ontoloških profila, pa mere rangiranje pri
-idealnom ili smanjenom ulazu, a ne kliničku tačnost. Scenario isključivanja
-uspeva po konstrukciji: proverava logiku filtera, a ne posledice pogrešnog ili
-nesigurnog odsutnog simptoma. Skorovi rangiraju bolesti; nisu verovatnoće.
+- Slučajevi potiču iz grafa znanja, a ne od stvarnih pacijenata, pa ovo nije tačnost dijagnoze.
+- Uticaj pogrešno pročitanog odsutnog simptoma ne testira se ovde, nego u [UQM benchmarku](../uqm/README.sr.md).

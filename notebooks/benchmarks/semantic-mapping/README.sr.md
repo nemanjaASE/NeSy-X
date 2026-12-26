@@ -1,67 +1,57 @@
-# Eksperimenti sa semantičkim mapiranjem
+# Benchmark semantičkog mapiranja
 
-[English](README.md) | **Srpski**
+[English](README.md) | **Srpski** · [Nazad na benchmarkove](../README.sr.md)
 
-[Nazad na benchmarkove](../README.sr.md)
+**Pitanje:** koji model najbolje povezuje reči pacijenta sa pravim simptomom u ontologiji?
 
-Benchmark koristi fiksni katalog URI-jeva i naziva simptoma. Za izabrani model ponovo izračunava embeddinge i ontoloških naziva i ulaznih izraza. Ne koristi niti prepisuje embeddinge u Neo4j bazi. Glavni pipeline ostaje odvojen od eksperimenata.
+## Rezultat
 
-## Trenutna verzija skupa
+**Koliko često je pravi simptom najsličniji**, test deo ([detalji](comparisons/20261221T144841Z-1de5f311/comparison.md))
 
-Aktivni skup sadrži 894 nezastarela koncepta kandidata i 4.920 primera. Nastao je iz ranijeg snimka sa 1.019 koncepata i 5.045 primera uklanjanjem 125 zastarelih koncepata i njihovih EXACT kontrola; razvojna/test podela i preostali ID-jevi nisu menjani. Pogledaj [poreklo i obuhvat ove izmene](datasets/README.sr.md#verzija-sa-aktivnim-katalogom).
+| Model | Slovne greške | Sinonimi | Parafraze |
+|---|---:|---:|---:|
+| **E5, kao u pipeline-u** | 93,2% | 29,5% | 54,9% |
+| E5 sa prefiksom `query:` | **97,0%** | 37,2% | 60,8% |
+| SapBERT | 85,9% | **44,9%** | **78,4%** |
+| Harrier | 76,9% | 30,8% | 72,5% |
+| MiniLM | 70,7% | 30,8% | 52,9% |
+| PubMedBERT | 67,1% | 42,3% | 58,8% |
 
-Veliki fajlovi rezultata (`semantic-mapping-results.json`, `threshold-policies.json`, `threshold-diagnostics.json`, `development-curve.csv` i `development-threshold-diagnostics.svg`) ne čuvaju se u gitu. Pre notebooka 03 ili UQM benchmarka ponovo pokreni notebookove 01 i 02 za svaku konfiguraciju. Izdvajanje porodica u smanjeni katalog i novi NO_MATCH podtipovi još nisu napravljeni.
+**Model iz pipeline-a sa pragom 0,90**
 
-## Redosled pokretanja
+| Grupa | Tačno | Pogrešno | Nije prihvaćeno |
+|---|---:|---:|---:|
+| Slovne greške (1.072) | 921 | 34 | 117 |
+| Sinonimi (78) | 23 | 48 | 7 |
+| Parafraze (51) | 21 | 13 | 17 |
+| Nema odgovarajućeg simptoma (17) | – | 1 | 16 |
 
-1. Posle izmena napravljenih izvan editora, ponovo učitaj notebookove sa diska, izaberi postojeće Python okruženje projekta i restartuj kernel.
-2. U `01-mapping-benchmark.ipynb` izaberi `CONFIG_NAME` i pokreni sve ćelije. Dostupne konfiguracije su: `e5-large-baseline`, `e5-large-query`, `minilm`, `pubmedbert`, `sapbert-xlmr-cls`, `harrier-0-6b`. Notebook 01 čuva kandidate i rezultate na fiksnom pragu; ne bira optimalni prag.
-3. U `02-threshold-selection.ipynb` izaberi `CONFIG_NAME`, po želji zadaj `RUN_ID`, i zabeleži `THRESHOLD_OPTIONS`. Pokreni sve ćelije za izbor praga i dijagnostiku iz sačuvanih predikcija. `RUN_ID=None` bira najnoviji rezultat podržanog formata, a zatim proverava ulaze. Model se ne učitava ponovo.
-4. Ponovi korake 2–3 za ostale konfiguracije.
-5. Pokreni `03-compare-models.ipynb` da dobiješ tabele za poređenje. RUN_IDS i ANALYSIS_IDS određuju konkretne izvoze, a POLICY_NAME zajedničku politiku.
+Model iz pipeline-a je dobar kod slovnih grešaka, a slab kod sinonima, gde je većina prihvaćenih odgovora pogrešna.
+Nijedan model nije najbolji u svim grupama. UQM postoji da bi primetio takve greške.
 
-Prvo pokretanje može preuzeti javno dostupne težine tačno određene revizije modela. Podešavanje `LOCAL_FILES_ONLY=True` zabranjuje preuzimanje. Za ove eksperimente nisu potrebni API kredencijali ni veza sa Neo4j bazom. Koristi se okruženje definisano u `notebooks/pyproject.toml`.
+**Preostaje:** 71 izraz koji je napisao model za izdvajanje simptoma biće dodat posle
+[stručnog pregleda](expert-review-expressions.xlsx).
 
-## Organizacija fajlova
+## Kako je testirano
 
-- `configs/`: jedna JSON konfiguracija za svaki model i način pripreme teksta; [vodič za konfiguracije](configs/README.sr.md).
-- `datasets/symptom-full-test.json`: skup izraza za aktivni katalog; pogledaj [verzije i opis skupa](datasets/README.sr.md).
-- `datasets/ontology-symptoms.json`: fiksni katalog URI-jeva i naziva simptoma, napravljen iz dostavljenog izvoza ontologije.
-- `datasets/concept-split.json`: ponovljiva retrospektivna podela primera na razvojni, test i kontrolni deo.
-- `results/<configuration>/<run_id>/semantic-mapping-results.json`: sve predikcije i podaci o njihovom poreklu.
-- `results/<configuration>/<run_id>/results.md`: čitljiv izveštaj za unapred zadati prag.
-- `results/<configuration>/<run_id>/threshold-policies/<export_id>/`: politike, razvojni/test rezultati, AURC i risk–coverage analiza iz notebooka 02.
-- `results/<configuration>/<run_id>/threshold-diagnostics/<export_id>/`: detaljna dijagnostika iz notebooka 02.
-- `comparisons/<export_id>/`: JSON i Markdown izveštaji za poređenje; [vodič za poređenje](comparisons/README.sr.md).
+- Ontologija ima 894 simptoma, a test skup 4.920 izraza ([skup podataka](datasets/README.sr.md)).
+- Izraz se prihvata ako njegova sličnost dostigne prag. U suprotnom ostaje nemapiran.
+- Notebook 02 za svaki model bira prag na 70% podataka i proverava ga na ostalih 30%. Pipeline koristi 0,90 (0,95 za
+  simptome koje pacijent poriče), postavljeno ručno.
 
-Notebook 01 zapisuje šemu 3.1, koja uključuje kopiju konfiguracije, reviziju modela, digitalne otiske test skupa i ontologije, verzije izvršnog okruženja i digitalne otiske implementacije.
+## Notebookovi
 
-## Tumačenje rezultata
+| Notebook | Šta radi |
+|---|---|
+| `01-mapping-benchmark` | Pokreće jedan model. Ponavlja se za svaku [konfiguraciju](configs/README.sr.md). |
+| `02-threshold-selection` | Bira prag. Ponavlja se za svaku konfiguraciju. |
+| `03-compare-models` | Poredi sve modele. |
 
-Top-1 accuracy ne zavisi od praga. Ista numerička vrednost praga ne mora imati isti efekat kod različitih modela. Rezultate grupa SYNONYM, PARAPHRASE, TYPO i NO_MATCH treba prikazivati odvojeno; EXACT služi kao kontrola pretrage originalnih ontoloških naziva. Notebook 02 bira pragove prema prosečnoj korisnosti četiri grupe uz cenu greške. Prosečna tačnost odluka (c=0) ostaje referentni kriterijum, a empirijska ograničenja predstavljaju zasebnu politiku. Prag se bira isključivo na razvojnim primerima. Ovaj kriterijum je eksperimentalni izbor, a ne zahtev koji utvrđuje kliničku bezbednost.
+Veliki fajlovi sa rezultatima nisu u git-u. Posle kloniranja pokreni 01 i 02 za svaku konfiguraciju, pa tek onda
+notebook 03 ili UQM benchmark.
 
-Ovaj skup podataka je već pregledan. Naknadno napravljena grupisana podela je retrospektivna i istraživačka; ona ne predstavlja potpuno netaknut test skup niti kliničku validaciju. Grupisanje povezuje primere sa istim referentnim URI-jem ili istim normalizovanim ulaznim izrazom, ali šire semantičke grupe nisu nezavisno stručno proverene. Ova ograničenja treba navesti pri izveštavanju. Za završne tvrdnje o generalizaciji potrebna je nova, nezavisno osmišljena evaluacija.
+## Ograničenja
 
-Detalje o nastanku podataka i poljima rezultata pogledaj u dokumentaciji za [skupove podataka](datasets/README.sr.md) i [rezultate](results/README.sr.md).
-
-## Analiza prihvatanja i grešaka
-
-Notebook 02 dodatno računa krive prihvatanja i grešaka isključivo na razvojnom delu i pravi zaseban folder `threshold-diagnostics/<export-id>/` unutar izvornog pokretanja. Posmatraj udeo prihvaćenih ulaza, broj pogrešno prihvaćenih mapiranja i stopu greške među prihvaćenima, ukupno i za svaku grupu. Pogrešno prihvatanje NO_MATCH primera prikazuje se zasebno. Kada nema prihvaćenih primera, rizik i preciznost nisu definisani.
-
-Detaljna dijagnostika koristi glavni prag uz cenu greške izabran u notebooku 02. Njene test tabele porede taj prag sa fiksnim referentnim pragom na istim primerima. Glavni izveštaj poredi sve politike. Pregled grafikona ne predstavlja nezavisnu validaciju niti statističku kontrolu rizika. Kompletne krive dostupne su u JSON/CSV formatu, a grafikoni u PNG/SVG formatu.
-
-## Evaluacija kandidata i izbor praga uz cenu greške
-
-Notebook 01 čuva top-k URI kandidate i marginu, računa Recall@1/3/5 i CA/WA/AB
-ishode, i beleži identitet stvarnog embedding indeksa i poreklo odluke.
-Opcioni `top_k` u konfiguraciji podrazumevano iznosi 5. Fiksni rezultat sada ima
-i stilizovani `results.html` izveštaj.
-
-Notebook 02 bira prag uz cenu greške i prag uz empirijska ograničenja samo na
-development delu; iste pragove primenjuje na test deo. JSON/Markdown/HTML i
-PNG/SVG se čuvaju u `results/<configuration>/<run_id>/threshold-policies/<export_id>/`.
-c=0 ponavlja legacy kriterijum. c=2 je eksperimentalna pretpostavka. Ciljna
-preciznost je empirijski uslov, a ne garancija sigurnosti.
-
-Pogledaj [Metod izbora praga i ograničenja](../../shared/mapping/benchmark/threshold-policies.sr.md). Izvorne šeme 3.0 i 3.1 ostaju podržane. Notebook 03 čita izvoze politika, proverava iste pretpostavke izbora praga i poredi pragove na istim test primerima. Dodaje top-k i uparene AURC rezultate na zajedničkim primerima. Stari
-skorovi mogu da se koriste za analizu pragova; za nedostajuće kandidate treba novo mapiranje.
+- Slovne greške su veštačke, a parafraze i izraze bez odgovarajućeg simptoma pisao je AI asistent.
+- Test skup nije pregledao stručnjak.
+- Podaci su bili pregledani pre podele, pa test deo nije potpuno nezavisan.

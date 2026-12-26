@@ -2,6 +2,15 @@
 
 [English](README.md) | **Srpski**
 
-Benchmarkovi se pokreću odvojeno od pipeline-a koji obrađuje jedan slučaj. [Izdvajanje simptoma](symptom-extraction/README.sr.md) poredi jezičke modele koji iz teksta pacijenta izdvajaju prisutne i poricane simptome. [Semantičko mapiranje](semantic-mapping/README.sr.md) podržava konfiguracije sa tačno određenim revizijama modela, fiksni snimak ontologije, izbor praga uz grupisanje povezanih primera i poređenje sačuvanih pokretanja. [Zaključivanje o bolestima](disease-inference/README.sr.md) boduje zamrznut snimak veza bolest–simptom iz grafa istim pravilima rangiranja i filtriranja kao pipeline, i eksplicitno prikazuje izjednačenja i uzdržavanja. [UQM benchmark](uqm/README.sr.md) pravi slučajeve sa poznatim odgovorom, formulisane kako bi ih pacijent rekao, da proveri da li status UQM-a razdvaja pouzdane od nepouzdanih rezultata. [Benchmark za objašnjenja](explanation/README.sr.md) poredi jezičke modele koji zaključke UQM-a pretvaraju u tekst i proverava da li ih tekst verno prenosi. Zajedničke funkcije za mapiranje, zaključivanje i evaluaciju nalaze se u `notebooks/shared`.
+Svaki korak pipeline-a testira se posebno, na mnogo slučajeva.
 
-Koristi postojeće notebook okruženje projekta. Posle izmena napravljenih izvan editora, ponovo učitaj otvorene notebookove sa diska i restartuj njihove kernele pre pokretanja svih ćelija. Skupove podataka, konfiguracije, izlaze i opise čuvaj uz odgovarajući benchmark.
+| Benchmark | Pitanje | Pipeline notebook |
+|---|---|---|
+| [Izdvajanje simptoma](symptom-extraction/README.sr.md) | Koji jezički model i prompt najbolje nalaze simptome? | 01 |
+| [Semantičko mapiranje](semantic-mapping/README.sr.md) | Koji model najbolje povezuje simptome sa ontologijom? | 02 |
+| [Zaključivanje o bolestima](disease-inference/README.sr.md) | Da li je prava bolest na prvom mestu? | 03 |
+| [UQM](uqm/README.sr.md) | Kada je rezultat označen kao Reliable, da li je tačan? | 04 |
+| [Objašnjenja](explanation/README.sr.md) | Koji jezički model verno prenosi rezultat UQM-a? | 05 |
+
+Svaki README počinje pitanjem i prikazuje rezultat. Sve tabele su u folderima `results/` i `comparisons/`.
+Kod je u folderu [`shared/`](../shared/README.sr.md).

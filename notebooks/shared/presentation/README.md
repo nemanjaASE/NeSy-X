@@ -1,9 +1,8 @@
-# Shared notebook presentation
+# Look of tables and cards
 
-**English** | [Srpski](README.sr.md)
+**English** | [Srpski](README.sr.md) · [Back to shared code](../README.md)
 
-Use this package to display different results with one consistent style.
-It requires only the Python standard library. Notebook display uses IPython.
+Gives all notebooks the same look. It only shows values and never calculates them.
 
 ```python
 from IPython.display import HTML, display
@@ -18,48 +17,12 @@ columns = [
 display(HTML(render_table(title="Example results", rows=rows, columns=columns)))
 ```
 
-`render_report(title=..., tables=..., cards=..., notes=...)` combines multiple
-tables, summary cards, notes, and optional collapsed tables in one container.
-Each table supplies `title`, `rows`, and `columns`; optional fields are
-`description`, `sample_size`, `collapsed`, and `highlight_key`.
-See `types.py` for the complete contracts.
-
-## Formatting contract
-
-- Column `format` is one of `text`, `integer`, `decimal`, `percent`, `threshold`,
-  or `badges`. The default is `text`; numeric meanings are never guessed.
-- `percent` expects fractions: `0.9` renders as `90.00%`.
-- `decimal` and `threshold` default to six decimals. `precision` overrides the
-  display precision. Threshold hover text retains the original representation.
-- `None` renders as an em dash. Zero remains zero; NaN and infinity are rejected.
-- `numerator_key` and `denominator_key` show existing counts under a value;
-  the renderer does not calculate the ratio.
-- Badge rows contain lists of `{label, tone}` records. Card and badge tones are
-  `neutral`, `reference`, or `selected`.
-- A table's `highlight_key` names a boolean field in each row. Row and column
-  order are preserved, inputs are not mutated, and all textual values are escaped.
-- Missing data keys raise `KeyError`; invalid declared formats or numeric values
-  raise `ValueError`. Empty tables display an explicit message.
-
-## Files and responsibilities
-
-| File | Responsibility |
+| File | What it does |
 |---|---|
-| `styles.py` | Shared colors, spacing, cards, badges, and table styles |
-| `rendering.py` | Generic value formatting and HTML rendering |
-| `types.py` | Explicit column, table, badge, and card contracts |
-| `../benchmark/threshold_report.py` | Domain-specific labels and table specifications for notebook 02 |
+| `styles.py` | Colours and spacing; change the look here |
+| `rendering.py` | Builds the tables; `render_report` joins several tables, cards and notes |
+| `types.py` | All options for columns, tables and cards |
 
-Notebook 02 uses `threshold_report.inputs_html`, `selection_html`,
-`development_table_html`, and `test_comparison_html`. Its calculations and
-scientific plots remain in the benchmark modules. The earlier
-`shared.mapping.benchmark.diagnostics.development_table_html` call remains supported.
-
-Change `styles.py` to restyle participating reports. To add a new result type,
-prepare its table specification and call the renderer. Arbitrary report JSON
-needs an explicit mapping to these contracts; no automatic interpretation of
-metrics or calculation of new scores is performed.
-
-Restart the notebook kernel after editing shared modules. Existing Markdown,
-CSV, JSON, PNG, and SVG exports remain available; this package adds notebook HTML
-presentation. Other notebooks can adopt it separately.
+- Column formats: `text`, `integer`, `decimal`, `percent`, `threshold`, `badges`.
+- Percentages are given as fractions: `0.9` is shown as `90.00%`.
+- A missing value (`None`) is shown as a dash.
