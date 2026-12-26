@@ -33,12 +33,13 @@ shared/
 │   └── benchmark/      UQM benchmark
 ├── explanation/        faza 05 — objašnjenje pomoću LLM-a
 │   ├── brief.py …      podaci za LLM, prompt, pisanje, provere, klijent
-│   └── report.py       izveštaji pipeline notebooka 05
+│   ├── report.py       izveštaji pipeline notebooka 05
+│   └── benchmark/      benchmark za objašnjenja
 └── tests/              testovi, po jedan folder za svaku fazu
 ```
 
 Svaki paket faze ima isti oblik: logiku faze, `report.py` za njen pipeline
-notebook i `benchmark/` za njen benchmark (objašnjenje ga još nema). Svaka faza opisuje svoje module u
+notebook i `benchmark/` za njen benchmark. Svaka faza opisuje svoje module u
 sopstvenom README-u: [izdvajanje](extraction/README.sr.md), [mapiranje](mapping/README.sr.md),
 [zaključivanje](inference/README.sr.md), [UQM](uqm/README.sr.md),
 [objašnjenje](explanation/README.sr.md).

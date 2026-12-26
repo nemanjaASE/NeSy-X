@@ -65,7 +65,8 @@ def _disease(record: Mapping, present: Iterable[str]) -> dict:
 
 
 def _question(item: Mapping) -> dict:
-    return {"ask_about": list(item["ask_about"]), "why": item["why"]}
+    """A question of the UQM without the internal term that the text must not contain."""
+    return {"ask_about": list(item["ask_about"]), "why": item["why"].replace("in the knowledge graph", "in the system")}
 
 
 def _sentence(reason: Mapping, has_leader: bool) -> str:

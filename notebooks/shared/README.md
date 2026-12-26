@@ -33,13 +33,13 @@ shared/
 │   └── benchmark/      UQM benchmark
 ├── explanation/        stage 05 — explanation by an LLM
 │   ├── brief.py …      facts for the LLM, prompt, generation, checks, client
-│   └── report.py       reports of pipeline notebook 05
+│   ├── report.py       reports of pipeline notebook 05
+│   └── benchmark/      explanation benchmark
 └── tests/              unit tests, one folder per stage
 ```
 
 Every stage package has the same shape: the domain logic, `report.py` for its
-pipeline notebook and `benchmark/` for its benchmark (the explanation has no
-benchmark yet). Each stage documents its
+pipeline notebook and `benchmark/` for its benchmark. Each stage documents its
 modules in its own README: [extraction](extraction/README.md), [mapping](mapping/README.md),
 [inference](inference/README.md), [UQM](uqm/README.md),
 [explanation](explanation/README.md).

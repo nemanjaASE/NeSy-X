@@ -1,7 +1,7 @@
 {
   "schema_version": "case-explanation-v1",
   "case_id": "a2761057-24aa-40ec-9613-12db90fb557d",
-  "created_at": "2026-12-25T10:10:22.038185+00:00",
+  "created_at": "2026-12-25T19:51:23.679947+00:00",
   "sources": {
     "uqm_result": "pipeline/execution/results/uncertainty-quantification/uqm_result.json",
     "uqm_sha256": "4709f4f53961e1e00e4334dd44db9a767b0c7128e9a56fe9f603b18a595fa17e",
@@ -11,8 +11,8 @@
   "model": {
     "provider": "local",
     "name": "gemma4:12b",
-    "prompt_version": "explanation-prompt-v3",
-    "prompt_sha256": "1c02bd7b5191e529ad930507dbb64091b52688ce7f0ae5b7dcb5688e38b8aa00"
+    "prompt_version": "explanation-prompt-v4",
+    "prompt_sha256": "35cd17a2e4a486b504c21e4d28ca0787005ec8ec5571dbdee6f15fa9069dff6b"
   },
   "from_uqm": {
     "status": "cannot_distinguish",
@@ -123,11 +123,11 @@
     ]
   },
   "text": {
-    "summary": "The leading diseases are ornithosis and Haverhill fever. These diseases cannot be told apart based on the reported symptoms.",
-    "why_this_result": "For both ornithosis and Haverhill fever, the symptoms of rash, fever, and chills are explained, while abdominal pain and bloodshot eye are not. Additionally, the patient did not mention headache for ornithosis or joint pain for Haverhill fever.",
-    "reliability": "Cannot distinguish. Korean hemorrhagic fever would rank above the leading disease, but it was ruled out because the patient denied 'back pain'. The patient denied 'back pain', which the system understood as 'backache', which may be a misunderstanding. The leading disease does not explain these symptoms of the patient: abdominal pain, bloodshot eye.",
+    "summary": "The leading diseases are ornithosis and Haverhill fever, which cannot be told apart. The status of the result is Cannot distinguish.",
+    "why_this_result": "Both ornithosis and Haverhill fever explain the patient's rash, fever, and chills, but do not explain the abdominal pain or bloodshot eye. For ornithosis, the patient did not mention headache, and for Haverhill fever, the patient did not mention joint pain.",
+    "reliability": "Cannot distinguish. Several diseases share the top score; the reported symptoms cannot tell them apart. Korean hemorrhagic fever would rank above the leading disease, but it was ruled out because the patient denied 'back pain', which the system understood as 'backache'. The patient's words 'back pain' may have been misunderstood as 'backache'. The leading disease does not explain these symptoms of the patient: abdominal pain, bloodshot eye.",
     "alternatives": "Schistosomiasis explains rash, abdominal pain, fever, and chills, but not bloodshot eye. Septicemic plague explains abdominal pain, fever, and chills, but not rash or bloodshot eye. Endemic typhus explains rash, fever, and chills, but not abdominal pain or bloodshot eye. Korean hemorrhagic fever was ruled out because the patient denied 'back pain'.",
-    "next_steps": "Ask about back pain; if this symptom is in fact present, Korean hemorrhagic fever would rank first. Ask about headache; only ornithosis has these symptoms among ornithosis, Haverhill fever. Ask about joint pain; only Haverhill fever has these symptoms among ornithosis, Haverhill fever."
+    "next_steps": "Ask about back pain; if this symptom is in fact present, Korean hemorrhagic fever would rank first. Ask about headache; only ornithosis has these symptoms among ornithosis and Haverhill fever. Ask about joint pain; only Haverhill fever has these symptoms among ornithosis and Haverhill fever."
   },
   "verification": {
     "passed": true,

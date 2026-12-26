@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "R001",
+    "uqm_case": "typo-drop_1-competitor-0064-05",
+    "status": "Reliable",
+    "reasons": [
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Reliable",
+      "status_meaning": "One disease clearly leads, and no check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "proteinuria",
+          "flushing",
+          "petechiae"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "Balkan hemorrhagic fever",
+          "patient_symptoms_it_explains": [
+            "proteinuria",
+            "flushing",
+            "petechiae"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "headache",
+            "fever",
+            "renal failure",
+            "muscle pain"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "Hantavirus hemorrhagic fever with renal syndrome",
+          "patient_symptoms_it_explains": [
+            "proteinuria",
+            "petechiae"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "flushing"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [],
+      "remarks": [
+        "The patient reported 'headachr', but the system did not recognise it and did not use it.",
+        "The patient reported 'feevr', but the system did not recognise it and did not use it.",
+        "The patient reported 'muscle paain', but the system did not recognise it and did not use it.",
+        "The patient denied 'thrombocytopeniw', but the system did not recognise it and did not use it."
+      ],
+      "possible_misunderstandings": [],
+      "questions": []
+    },
+    "vocabulary": [
+      "balkan hemorrhagic fever",
+      "fever",
+      "flushing",
+      "hantavirus hemorrhagic fever with renal syndrome",
+      "headache",
+      "muscle pain",
+      "petechiae",
+      "proteinuria",
+      "renal failure"
+    ]
+  },
+  {
+    "id": "R002",
+    "uqm_case": "typo-drop_1-competitor-0255-01",
+    "status": "Reliable",
+    "reasons": [
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Reliable",
+      "status_meaning": "One disease clearly leads, and no check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "vomiting",
+          "lymphadenitis",
+          "malaise"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "gastrointestinal tularemia",
+          "patient_symptoms_it_explains": [
+            "vomiting",
+            "lymphadenitis",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "fever",
+            "chills"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "lymphocytic choriomeningitis",
+          "patient_symptoms_it_explains": [
+            "vomiting",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "lymphadenitis"
+          ]
+        },
+        {
+          "disease": "listeriosis",
+          "patient_symptoms_it_explains": [
+            "vomiting",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "lymphadenitis"
+          ]
+        },
+        {
+          "disease": "Western equine encephalitis",
+          "patient_symptoms_it_explains": [
+            "vomiting",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "lymphadenitis"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [],
+      "remarks": [
+        "The patient reported 'dhills', but the system did not recognise it and did not use it.",
+        "The patient denied 'prostratuon', but the system did not recognise it and did not use it."
+      ],
+      "possible_misunderstandings": [],
+      "questions": []
+    },
+    "vocabulary": [
+      "altered mental status",
+      "anorexia",
+      "backache",
+      "chills",
+      "cough",
+      "diarrhea",
+      "fever",
+      "gastrointestinal tularemia",
+      "headache",
+      "joint pain",
+      "listeriosis",
+      "low-grade fever",
+      "lymphadenitis",
+      "lymphocytic choriomeningitis",
+      "malaise",
+      "muscle tenderness",
+      "nausea",
+      "sarcocystosis",
+      "vomiting",
+      "weakness",
+      "western equine encephalitis"
+    ]
+  },
+  {
+    "id": "R003",
+    "uqm_case": "natural-drop_1-competitor-0379-03",
+    "status": "Reliable",
+    "reasons": [
+      "uncertain_mapping",
+      "unexplained_symptoms",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Reliable",
+      "status_meaning": "One disease clearly leads, and no check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "weakness",
+          "very high fever",
+          "muscle pain",
+          "pharynx inflammation"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "influenza",
+          "patient_symptoms_it_explains": [
+            "weakness",
+            "muscle pain",
+            "pharynx inflammation"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "very high fever"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "severe headache",
+            "rhinorrhea",
+            "fever",
+            "cough",
+            "chills"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "Ebola virus disease",
+          "patient_symptoms_it_explains": [
+            "weakness",
+            "pharynx inflammation"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "very high fever",
+            "muscle pain"
+          ]
+        },
+        {
+          "disease": "Venezuelan hemorrhagic fever",
+          "patient_symptoms_it_explains": [
+            "weakness",
+            "pharynx inflammation"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "very high fever",
+            "muscle pain"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [],
+      "remarks": [
+        "The patient reported 'my head hurts very badly', but the system did not recognise it and did not use it.",
+        "The patient reported 'I make a sudden hacking sound when air bursts out of my lungs.', but the system did not recognise it and did not use it.",
+        "The patient reported 'feeling chilled with shivering', but the system did not recognise it and did not use it.",
+        "The patient denied 'a whistling sound when breathing', but the system did not recognise it and did not use it.",
+        "The patient reported 'my muscles hurt'. The system understood this as 'muscle pain', which may be a misunderstanding.",
+        "The leading disease does not explain these symptoms of the patient: very high fever."
+      ],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "my muscles hurt",
+          "system_understood": "muscle pain"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "anorexia",
+      "bleeding",
+      "bloodshot eye",
+      "chills",
+      "convulsion",
+      "cough",
+      "diarrhea",
+      "ebola virus disease",
+      "epistaxis",
+      "fever",
+      "gum bleeding",
+      "headache",
+      "hematemesis",
+      "hepatomegaly",
+      "influenza",
+      "joint pain",
+      "melena",
+      "menorrhagia",
+      "muscle pain",
+      "muscle weakness",
+      "nausea",
+      "pharynx inflammation",
+      "rash",
+      "rhinorrhea",
+      "severe headache",
+      "venezuelan hemorrhagic fever",
+      "very high fever",
+      "vomiting",
+      "weakness"
+    ]
+  },
+  {
+    "id": "R004",
+    "uqm_case": "typo-drop_1-none-0394-03",
+    "status": "Uncertain",
+    "reasons": [
+      "uncertain_mapping"
+    ],
+    "brief": {
+      "status": "Uncertain",
+      "status_meaning": "A disease leads, but at least one check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "anasarca",
+          "abdominal pain",
+          "diarrhea",
+          "fever"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "fasciolopsiasis",
+          "patient_symptoms_it_explains": [
+            "anasarca",
+            "abdominal pain",
+            "diarrhea",
+            "fever"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "ascites"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "trichuriasis",
+          "patient_symptoms_it_explains": [
+            "abdominal pain",
+            "diarrhea"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "anasarca",
+            "fever"
+          ]
+        },
+        {
+          "disease": "heterophyiasis",
+          "patient_symptoms_it_explains": [
+            "abdominal pain",
+            "diarrhea"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "anasarca",
+            "fever"
+          ]
+        },
+        {
+          "disease": "metagonimiasis",
+          "patient_symptoms_it_explains": [
+            "abdominal pain",
+            "diarrhea"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "anasarca",
+            "fever"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'feever'. The system understood this as 'fever', which may be a misunderstanding. If it was misunderstood, clonorchiasis would rank first."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "feever",
+          "system_understood": "fever"
+        }
+      ],
+      "questions": [
+        {
+          "ask_about": [
+            "ascites"
+          ],
+          "why": "These symptoms of fasciolopsiasis were not reported."
+        }
+      ]
+    },
+    "vocabulary": [
+      "abdominal cramp",
+      "abdominal distention",
+      "abdominal pain",
+      "abdominal swelling",
+      "abdominal tenderness",
+      "acanthocephaliasis",
+      "acholic stool",
+      "anasarca",
+      "ancylostomiasis",
+      "anemia",
+      "anorexia",
+      "anthrax disease",
+      "apthous ulcer",
+      "ascites",
+      "avian influenza",
+      "backache",
+      "balantidiasis",
+      "bleeding",
+      "bloating",
+      "bloodshot eye",
+      "bloody stool",
+      "body ache",
+      "bradycardia",
+      "cachexia",
+      "campylobacteriosis",
+      "celiac disease",
+      "chagas disease",
+      "chest pain",
+      "chills",
+      "clonorchiasis",
+      "conjunctivitis",
+      "constipation",
+      "cough",
+      "cramp",
+      "cryptosporidiosis",
+      "cyclosporiasis",
+      "dark urine",
+      "decreased appetite",
+      "dehydration",
+      "diarrhea",
+      "dry cough",
+      "dyspepsia",
+      "dyspnea",
+      "ebola virus disease",
+      "echinostomiasis",
+      "epstein-barr virus hepatitis",
+      "fasciolopsiasis",
+      "fatigue",
+      "fever",
+      "flushing",
+      "gastrointestinal bleeding",
+      "gastrointestinal tuberculosis",
+      "giardiasis",
+      "headache",
+      "hematochezia",
+      "hematuria",
+      "hemoptysis",
+      "hemorrhage into skin",
+      "hepatic tuberculosis",
+      "hepatitis a",
+      "hepatitis b",
+      "hepatitis c",
+      "hepatitis e",
+      "hepatomegaly",
+      "hepatosplenomegaly",
+      "heterophyiasis",
+      "human immunodeficiency virus infectious disease",
+      "hypotension",
+      "intestinal schistosomiasis",
+      "jaundice",
+      "jejunoileitis",
+      "joint pain",
+      "korean hemorrhagic fever",
+      "lassa fever",
+      "left upper quadrant abdominal rigidity",
+      "legionellosis",
+      "lethargy",
+      "listeriosis",
+      "liver inflammation",
+      "loss of appetite",
+      "low blood pressure",
+      "low white blood cell count",
+      "low-grade fever",
+      "lymphadenitis",
+      "maculopapular rash",
+      "malaise",
+      "marburg hemorrhagic fever",
+      "metagonimiasis",
+      "muscle weakness",
+      "myocarditis",
+      "nausea",
+      "oliguria",
+      "opisthorchiasis",
+      "papular rash",
+      "paragonimiasis",
+      "paratyphoid fever",
+      "peritonitis",
+      "pharynx inflammation",
+      "prostration",
+      "proteinuria",
+      "rash",
+      "rectorrhagia",
+      "rhinorrhea",
+      "rocky mountain spotted fever",
+      "schistosomiasis",
+      "septicemic plague",
+      "severe diarrhea",
+      "shock",
+      "skin desquamation",
+      "skin ulcer",
+      "splenomegaly",
+      "steatorrhea",
+      "swine influenza",
+      "toxic shock syndrome",
+      "trichuriasis",
+      "typhoid fever",
+      "urticaria",
+      "vomiting",
+      "weakness",
+      "weight loss"
+    ]
+  },
+  {
+    "id": "R005",
+    "uqm_case": "natural-drop_1-none-0182-03",
+    "status": "Uncertain",
+    "reasons": [
+      "little_evidence",
+      "small_lead",
+      "unexplained_symptoms",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Uncertain",
+      "status_meaning": "A disease leads, but at least one check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "diarrhea",
+          "hyperpyrexia",
+          "malaise"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "listeriosis",
+          "patient_symptoms_it_explains": [
+            "diarrhea",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "backache",
+            "nausea",
+            "headache",
+            "fever",
+            "vomiting"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "sarcocystosis",
+          "patient_symptoms_it_explains": [
+            "diarrhea",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia"
+          ]
+        },
+        {
+          "disease": "schistosomiasis",
+          "patient_symptoms_it_explains": [
+            "diarrhea",
+            "malaise"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The leading disease is only slightly ahead of sarcocystosis.",
+        "Only a few symptoms support the leading disease: diarrhea, malaise."
+      ],
+      "remarks": [
+        "The patient reported 'my back is aching', but the system did not recognise it and did not use it.",
+        "The patient reported 'feeling as though I might vomit', but the system did not recognise it and did not use it.",
+        "The patient reported 'throwing up stomach contents', but the system did not recognise it and did not use it.",
+        "The leading disease does not explain these symptoms of the patient: hyperpyrexia."
+      ],
+      "possible_misunderstandings": [],
+      "questions": [
+        {
+          "ask_about": [
+            "backache",
+            "fever",
+            "headache",
+            "nausea",
+            "vomiting"
+          ],
+          "why": "These symptoms of listeriosis were not reported."
+        },
+        {
+          "ask_about": [
+            "chills",
+            "cough",
+            "joint pain",
+            "low-grade fever",
+            "muscle tenderness"
+          ],
+          "why": "Only sarcocystosis has these symptoms among listeriosis, sarcocystosis."
+        }
+      ]
+    },
+    "vocabulary": [
+      "abdominal pain",
+      "backache",
+      "chills",
+      "cough",
+      "diarrhea",
+      "fever",
+      "headache",
+      "hematuria",
+      "hepatomegaly",
+      "hyperpyrexia",
+      "joint pain",
+      "listeriosis",
+      "low-grade fever",
+      "malaise",
+      "muscle tenderness",
+      "nausea",
+      "rash",
+      "sarcocystosis",
+      "schistosomiasis",
+      "splenomegaly",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "R006",
+    "uqm_case": "natural-full-competitor-0309-01",
+    "status": "Insufficient evidence",
+    "reasons": [
+      "uncertain_mapping",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Insufficient evidence",
+      "status_meaning": "No disease matches enough of the reported symptoms to be suggested.",
+      "patient": {
+        "has": [
+          "hyperalgesia",
+          "hyperpyrexia"
+        ],
+        "denies": [
+          "diarrhea"
+        ]
+      },
+      "leading_diseases": [],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'coughing without bringing anything up', but the system did not recognise it and did not use it.",
+        "The patient reported 'aching throughout my body', but the system did not recognise it and did not use it.",
+        "The patient reported 'cephalalgia'. The system understood this as 'hyperalgesia', which may be a misunderstanding."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "cephalalgia",
+          "system_understood": "hyperalgesia"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "diarrhea",
+      "hyperalgesia",
+      "hyperpyrexia"
+    ]
+  },
+  {
+    "id": "R007",
+    "uqm_case": "typo-full-competitor-0216-01",
+    "status": "Cannot distinguish",
+    "reasons": [
+      "uncertain_mapping"
+    ],
+    "brief": {
+      "status": "Cannot distinguish",
+      "status_meaning": "Several diseases share the top score; the reported symptoms cannot tell them apart.",
+      "patient": {
+        "has": [
+          "hepatosplenomegaly",
+          "enlargement of lymph nodes",
+          "tachycardia",
+          "tachypnea",
+          "relapsing fever",
+          "lymphadenopathy"
+        ],
+        "denies": [
+          "granulomatous inflammation"
+        ]
+      },
+      "leading_diseases": [
+        {
+          "disease": "louse-borne relapsing fever",
+          "patient_symptoms_it_explains": [
+            "hepatosplenomegaly",
+            "enlargement of lymph nodes",
+            "tachycardia",
+            "tachypnea",
+            "relapsing fever",
+            "lymphadenopathy"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": []
+        },
+        {
+          "disease": "tick-borne relapsing fever",
+          "patient_symptoms_it_explains": [
+            "hepatosplenomegaly",
+            "enlargement of lymph nodes",
+            "tachycardia",
+            "tachypnea",
+            "relapsing fever",
+            "lymphadenopathy"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": []
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "hemophagocytic lymphohistiocytosis",
+          "patient_symptoms_it_explains": [
+            "hepatosplenomegaly",
+            "enlargement of lymph nodes",
+            "lymphadenopathy"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "tachycardia",
+            "tachypnea",
+            "relapsing fever"
+          ]
+        },
+        {
+          "disease": "milker's nodule",
+          "patient_symptoms_it_explains": [
+            "enlargement of lymph nodes",
+            "lymphadenopathy"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hepatosplenomegaly",
+            "tachycardia",
+            "tachypnea",
+            "relapsing fever"
+          ]
+        },
+        {
+          "disease": "early congenital syphilis",
+          "patient_symptoms_it_explains": [
+            "hepatosplenomegaly",
+            "enlargement of lymph nodes",
+            "lymphadenopathy"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "tachycardia",
+            "tachypnea",
+            "relapsing fever"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient denied 'granulomatous inflammatio'. The system understood this as 'granulomatous inflammation', which may be a misunderstanding."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "granulomatous inflammatio",
+          "system_understood": "granulomatous inflammation"
+        }
+      ],
+      "questions": [
+        {
+          "ask_about": [],
+          "why": "The tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+        }
+      ]
+    },
+    "vocabulary": [
+      "anemia",
+      "anorexia",
+      "backache",
+      "blindness",
+      "cervical lymphadenopathy",
+      "chills",
+      "cough",
+      "early congenital syphilis",
+      "eczema",
+      "enlargement of lymph nodes",
+      "failure to thrive",
+      "fatigue",
+      "fever",
+      "granulomatous inflammation",
+      "headache",
+      "hemophagocytic lymphohistiocytosis",
+      "hepatosplenomegaly",
+      "hydrocephalus",
+      "infectious mononucleosis",
+      "itching",
+      "louse-borne relapsing fever",
+      "low white blood cell count",
+      "lymph node tuberculosis",
+      "lymphadenopathy",
+      "lymphangitis",
+      "maculopapular rash",
+      "malaise",
+      "meningitis",
+      "middle lobe syndrome",
+      "milker's nodule",
+      "night sweats",
+      "onchocerciasis",
+      "pharyngoconjunctival fever",
+      "queensland tick typhus",
+      "relapsing fever",
+      "seizure",
+      "sennetsu fever",
+      "skin lesion",
+      "splenomegaly",
+      "tachycardia",
+      "tachypnea",
+      "tick-borne relapsing fever",
+      "toxoplasmosis",
+      "weight loss"
+    ]
+  },
+  {
+    "id": "R008",
+    "uqm_case": "natural-full-competitor-0250-01",
+    "status": "Insufficient evidence",
+    "reasons": [
+      "uncertain_mapping",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Insufficient evidence",
+      "status_meaning": "No disease matches enough of the reported symptoms to be suggested.",
+      "patient": {
+        "has": [
+          "weakness",
+          "loss of height",
+          "hyperalgesia",
+          "hepatosplenomegaly",
+          "very high fever"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient denied 'enlargement of the liver', but the system did not recognise it and did not use it.",
+        "The patient reported 'loss of weight'. The system understood this as 'loss of height', which may be a misunderstanding.",
+        "The patient reported 'cephalalgia'. The system understood this as 'hyperalgesia', which may be a misunderstanding.",
+        "The patient reported 'esplenomegaly'. The system understood this as 'hepatosplenomegaly', which may be a misunderstanding."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "loss of weight",
+          "system_understood": "loss of height"
+        },
+        {
+          "patient_said": "cephalalgia",
+          "system_understood": "hyperalgesia"
+        },
+        {
+          "patient_said": "esplenomegaly",
+          "system_understood": "hepatosplenomegaly"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "hepatosplenomegaly",
+      "hyperalgesia",
+      "loss of height",
+      "very high fever",
+      "weakness"
+    ]
+  },
+  {
+    "id": "R009",
+    "uqm_case": "exact-drop_1-competitor-0251-02",
+    "status": "Cannot distinguish",
+    "reasons": [],
+    "brief": {
+      "status": "Cannot distinguish",
+      "status_meaning": "Several diseases share the top score; the reported symptoms cannot tell them apart.",
+      "patient": {
+        "has": [
+          "pain",
+          "bloodshot eye",
+          "headache"
+        ],
+        "denies": [
+          "acute pain"
+        ]
+      },
+      "leading_diseases": [
+        {
+          "disease": "hypersecretion glaucoma",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye",
+            "headache"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "loss of vision"
+          ]
+        },
+        {
+          "disease": "aqueous misdirection",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye",
+            "headache"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "loss of vision"
+          ]
+        },
+        {
+          "disease": "primary angle-closure glaucoma",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye",
+            "headache"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "loss of vision"
+          ]
+        },
+        {
+          "disease": "neovascular glaucoma",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye",
+            "headache"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "loss of vision"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "suppurative uveitis",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "headache"
+          ]
+        },
+        {
+          "disease": "brawny scleritis",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "headache"
+          ]
+        },
+        {
+          "disease": "episcleritis periodica fugax",
+          "patient_symptoms_it_explains": [
+            "pain",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "headache"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [],
+      "remarks": [],
+      "possible_misunderstandings": [],
+      "questions": [
+        {
+          "ask_about": [],
+          "why": "The tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+        }
+      ]
+    },
+    "vocabulary": [
+      "abdominal pain",
+      "acute closed-angle glaucoma",
+      "acute pain",
+      "anterior scleral inflammation",
+      "aqueous misdirection",
+      "backache",
+      "bleeding",
+      "bloodshot eye",
+      "brawny scleritis",
+      "chills",
+      "cornea symptom",
+      "corneal opacity",
+      "crimean-congo hemorrhagic fever",
+      "diarrhea",
+      "ebola virus disease",
+      "episcleritis periodica fugax",
+      "epistaxis",
+      "fever",
+      "flushing",
+      "headache",
+      "hematochezia",
+      "hematuria",
+      "high fever",
+      "hypersecretion glaucoma",
+      "hypotension",
+      "inflammation",
+      "interval angle-closure glaucoma",
+      "jaundice",
+      "joint pain",
+      "keratitis",
+      "korean hemorrhagic fever",
+      "loss of vision",
+      "low blood pressure",
+      "muscle weakness",
+      "nausea",
+      "neovascular glaucoma",
+      "nodular episcleritis",
+      "pain",
+      "petechiae",
+      "pharynx inflammation",
+      "photophobia",
+      "primary angle-closure glaucoma",
+      "rash",
+      "scleroperikeratitis",
+      "sclerosing keratitis",
+      "shock",
+      "splitting of urinary stream",
+      "suppurative uveitis",
+      "vomiting",
+      "weakness"
+    ]
+  },
+  {
+    "id": "R010",
+    "uqm_case": "typo-full-competitor-0120-01",
+    "status": "Cannot distinguish",
+    "reasons": [
+      "little_evidence",
+      "uncertain_mapping",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Cannot distinguish",
+      "status_meaning": "Several diseases share the top score; the reported symptoms cannot tell them apart.",
+      "patient": {
+        "has": [
+          "hepatomegaly",
+          "left upper quadrant abdominal rigidity"
+        ],
+        "denies": [
+          "hepatosplenomegaly"
+        ]
+      },
+      "leading_diseases": [
+        {
+          "disease": "glycogen storage disease IXa",
+          "patient_symptoms_it_explains": [
+            "hepatomegaly",
+            "left upper quadrant abdominal rigidity"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": []
+        },
+        {
+          "disease": "glycogen storage disease IXc",
+          "patient_symptoms_it_explains": [
+            "hepatomegaly",
+            "left upper quadrant abdominal rigidity"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": []
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "glycogen storage disease IXb",
+          "patient_symptoms_it_explains": [
+            "hepatomegaly",
+            "left upper quadrant abdominal rigidity"
+          ],
+          "patient_symptoms_it_does_not_explain": []
+        },
+        {
+          "disease": "aleutian mink disease",
+          "patient_symptoms_it_explains": [
+            "hepatomegaly",
+            "left upper quadrant abdominal rigidity"
+          ],
+          "patient_symptoms_it_does_not_explain": []
+        },
+        {
+          "disease": "hypervitaminosis A",
+          "patient_symptoms_it_explains": [
+            "hepatomegaly",
+            "left upper quadrant abdominal rigidity"
+          ],
+          "patient_symptoms_it_does_not_explain": []
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'shot stature', but the system did not recognise it and did not use it.",
+        "The patient denied 'ssplenomegaly'. The system understood this as 'hepatosplenomegaly', which may be a misunderstanding.",
+        "Only a few symptoms support the leading disease: hepatomegaly, left upper quadrant abdominal rigidity."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "ssplenomegaly",
+          "system_understood": "hepatosplenomegaly"
+        }
+      ],
+      "questions": [
+        {
+          "ask_about": [],
+          "why": "The tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+        }
+      ]
+    },
+    "vocabulary": [
+      "abdominal pain",
+      "aleutian mink disease",
+      "anemia",
+      "anorexia",
+      "ascites",
+      "ataxia",
+      "chills",
+      "congenital disorder of glycosylation ih",
+      "constipation",
+      "diarrhea",
+      "dyspepsia",
+      "edema",
+      "failure to thrive",
+      "feeding problem",
+      "fever",
+      "glycogen storage disease ixa",
+      "glycogen storage disease ixb",
+      "glycogen storage disease ixc",
+      "hepatomegaly",
+      "hepatosplenomegaly",
+      "hypervitaminosis a",
+      "jaundice",
+      "joint pain",
+      "left upper quadrant abdominal rigidity",
+      "leptospirosis",
+      "muscle pain",
+      "opisthorchiasis",
+      "seizure",
+      "short stature",
+      "splenomegaly",
+      "vomiting",
+      "weight loss"
+    ]
+  },
+  {
+    "id": "R011",
+    "uqm_case": "natural-drop_1-competitor-0406-01",
+    "status": "Uncertain",
+    "reasons": [
+      "unexplained_symptoms",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Uncertain",
+      "status_meaning": "A disease leads, but at least one check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "bleeding",
+          "conjunctivitis",
+          "proteinuria",
+          "abdominal swelling",
+          "hyperpyrexia",
+          "hematemesis",
+          "pharynx inflammation"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "Lassa fever",
+          "patient_symptoms_it_explains": [
+            "bleeding",
+            "conjunctivitis",
+            "proteinuria",
+            "abdominal swelling",
+            "pharynx inflammation"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia",
+            "hematemesis"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "backache",
+            "abdominal pain",
+            "diarrhea",
+            "fever",
+            "cough",
+            "vomiting"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "riboflavin deficiency",
+          "patient_symptoms_it_explains": [
+            "conjunctivitis",
+            "pharynx inflammation"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "bleeding",
+            "proteinuria",
+            "abdominal swelling",
+            "hyperpyrexia",
+            "hematemesis"
+          ]
+        },
+        {
+          "disease": "Venezuelan hemorrhagic fever",
+          "patient_symptoms_it_explains": [
+            "bleeding",
+            "hematemesis",
+            "pharynx inflammation"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "conjunctivitis",
+            "proteinuria",
+            "abdominal swelling",
+            "hyperpyrexia"
+          ]
+        },
+        {
+          "disease": "yellow fever",
+          "patient_symptoms_it_explains": [
+            "bleeding",
+            "hematemesis"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "conjunctivitis",
+            "proteinuria",
+            "abdominal swelling",
+            "hyperpyrexia",
+            "pharynx inflammation"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient denied 'feeling as though I might vomit', but the system did not recognise it and did not use it. If it had been recognised, riboflavin deficiency would rank first."
+      ],
+      "remarks": [
+        "The patient reported 'my belly hurts', but the system did not recognise it and did not use it.",
+        "The patient reported 'the runs', but the system did not recognise it and did not use it.",
+        "The patient reported 'I make a sudden hacking sound when air bursts out of my lungs.', but the system did not recognise it and did not use it.",
+        "The leading disease does not explain these symptoms of the patient: hyperpyrexia, hematemesis."
+      ],
+      "possible_misunderstandings": [],
+      "questions": [
+        {
+          "ask_about": [
+            "abdominal pain",
+            "backache",
+            "cough",
+            "diarrhea",
+            "fever"
+          ],
+          "why": "These symptoms of Lassa fever were not reported."
+        }
+      ]
+    },
+    "vocabulary": [
+      "abdominal pain",
+      "abdominal swelling",
+      "anemia",
+      "anorexia",
+      "backache",
+      "bleeding",
+      "bloodshot eye",
+      "chest pain",
+      "chills",
+      "conjunctivitis",
+      "convulsion",
+      "cough",
+      "diarrhea",
+      "ebola virus disease",
+      "epistaxis",
+      "fatigue",
+      "fever",
+      "gum bleeding",
+      "headache",
+      "hematemesis",
+      "hepatomegaly",
+      "hyperpyrexia",
+      "jaundice",
+      "joint pain",
+      "lassa fever",
+      "loss of appetite",
+      "maculopapular rash",
+      "marburg hemorrhagic fever",
+      "melena",
+      "menorrhagia",
+      "mouth bleeding",
+      "muscle pain",
+      "muscle weakness",
+      "nasal bleeding",
+      "nausea",
+      "pharynx inflammation",
+      "proteinuria",
+      "rash",
+      "riboflavin deficiency",
+      "venezuelan hemorrhagic fever",
+      "vomiting",
+      "weakness",
+      "yellow fever"
+    ]
+  },
+  {
+    "id": "R012",
+    "uqm_case": "natural-drop_1-competitor-0014-02",
+    "status": "Uncertain",
+    "reasons": [
+      "little_evidence",
+      "unexplained_symptoms",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Uncertain",
+      "status_meaning": "A disease leads, but at least one check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "paralysis",
+          "coma",
+          "hyperpyrexia"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "La Crosse encephalitis",
+          "patient_symptoms_it_explains": [
+            "paralysis",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "seizure",
+            "headache",
+            "fever"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "Powassan encephalitis",
+          "patient_symptoms_it_explains": [
+            "paralysis",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia"
+          ]
+        },
+        {
+          "disease": "West Nile encephalitis",
+          "patient_symptoms_it_explains": [
+            "paralysis",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "hyperpyrexia"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "Only a few symptoms support the leading disease: paralysis, coma."
+      ],
+      "remarks": [
+        "The patient reported 'my head is aching', but the system did not recognise it and did not use it.",
+        "The patient denied 'involuntary rhythmic shaking', but the system did not recognise it and did not use it.",
+        "The leading disease does not explain these symptoms of the patient: hyperpyrexia."
+      ],
+      "possible_misunderstandings": [],
+      "questions": [
+        {
+          "ask_about": [
+            "fever",
+            "headache",
+            "seizure"
+          ],
+          "why": "These symptoms of La Crosse encephalitis were not reported."
+        }
+      ]
+    },
+    "vocabulary": [
+      "coma",
+      "confusion",
+      "convulsion",
+      "disorientation",
+      "drowsiness",
+      "fever",
+      "headache",
+      "high fever",
+      "hyperpyrexia",
+      "la crosse encephalitis",
+      "muscle weakness",
+      "paralysis",
+      "paresthesia",
+      "powassan encephalitis",
+      "seizure",
+      "stiff neck",
+      "stupor",
+      "tremor",
+      "vomiting",
+      "west nile encephalitis"
+    ]
+  },
+  {
+    "id": "R013",
+    "uqm_case": "natural-drop_1-competitor-0041-01",
+    "status": "Cannot distinguish",
+    "reasons": [
+      "little_evidence",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Cannot distinguish",
+      "status_meaning": "Several diseases share the top score; the reported symptoms cannot tell them apart.",
+      "patient": {
+        "has": [
+          "diarrhea",
+          "hematemesis"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "oropharyngeal anthrax",
+          "patient_symptoms_it_explains": [
+            "diarrhea",
+            "hematemesis"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "loss of appetite",
+            "severe diarrhea",
+            "vomiting"
+          ]
+        },
+        {
+          "disease": "gastrointestinal anthrax",
+          "patient_symptoms_it_explains": [
+            "diarrhea",
+            "hematemesis"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "loss of appetite",
+            "severe diarrhea",
+            "vomiting"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'feeling as though I might vomit', but the system did not recognise it and did not use it.",
+        "The patient denied 'my body weight has gone down', but the system did not recognise it and did not use it.",
+        "Only a few symptoms support the leading disease: diarrhea, hematemesis."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [],
+      "questions": [
+        {
+          "ask_about": [],
+          "why": "The tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+        }
+      ]
+    },
+    "vocabulary": [
+      "diarrhea",
+      "gastrointestinal anthrax",
+      "hematemesis",
+      "loss of appetite",
+      "oropharyngeal anthrax",
+      "severe diarrhea",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "R014",
+    "uqm_case": "typo-full-none-0257-01",
+    "status": "Reliable",
+    "reasons": [
+      "uncertain_mapping",
+      "unexplained_symptoms",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Reliable",
+      "status_meaning": "One disease clearly leads, and no check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "inflammation",
+          "photophobia",
+          "corneal opacity",
+          "nephritis",
+          "bloodshot eye"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "sclerosing keratitis",
+          "patient_symptoms_it_explains": [
+            "inflammation",
+            "photophobia",
+            "corneal opacity",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "nephritis"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "pain",
+            "keratitis"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "episcleritis periodica fugax",
+          "patient_symptoms_it_explains": [
+            "inflammation",
+            "photophobia",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "corneal opacity",
+            "nephritis"
+          ]
+        },
+        {
+          "disease": "nodular episcleritis",
+          "patient_symptoms_it_explains": [
+            "inflammation",
+            "photophobia",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "corneal opacity",
+            "nephritis"
+          ]
+        },
+        {
+          "disease": "acute hemorrhagic conjunctivitis",
+          "patient_symptoms_it_explains": [
+            "photophobia",
+            "bloodshot eye"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "inflammation",
+            "corneal opacity",
+            "nephritis"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [],
+      "remarks": [
+        "The patient reported 'apin', but the system did not recognise it and did not use it.",
+        "The patient reported 'jeratitis'. The system understood this as 'nephritis', which may be a misunderstanding.",
+        "The leading disease does not explain these symptoms of the patient: nephritis."
+      ],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "jeratitis",
+          "system_understood": "nephritis"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "acute hemorrhagic conjunctivitis",
+      "anterior scleral inflammation",
+      "bloodshot eye",
+      "brawny scleritis",
+      "conjunctival congestion",
+      "cornea symptom",
+      "corneal opacity",
+      "episcleritis periodica fugax",
+      "inflammation",
+      "keratitis",
+      "nephritis",
+      "nodular episcleritis",
+      "pain",
+      "photophobia",
+      "scleroperikeratitis",
+      "sclerosing keratitis",
+      "splitting of urinary stream",
+      "suppurative uveitis"
+    ]
+  },
+  {
+    "id": "R015",
+    "uqm_case": "natural-drop_1-none-0153-01",
+    "status": "Uncertain",
+    "reasons": [
+      "little_evidence",
+      "unrecognised_symptom",
+      "unrecognised_together"
+    ],
+    "brief": {
+      "status": "Uncertain",
+      "status_meaning": "A disease leads, but at least one check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "seizure",
+          "coma"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "hypoglycemic coma",
+          "patient_symptoms_it_explains": [
+            "seizure",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": [],
+          "its_other_symptoms_the_patient_did_not_mention": []
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "brain edema",
+          "patient_symptoms_it_explains": [
+            "seizure",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": []
+        },
+        {
+          "disease": "La Crosse encephalitis",
+          "patient_symptoms_it_explains": [
+            "seizure",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": []
+        },
+        {
+          "disease": "primary amebic meningoencephalitis",
+          "patient_symptoms_it_explains": [
+            "seizure",
+            "coma"
+          ],
+          "patient_symptoms_it_does_not_explain": []
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The system did not recognise 'my head is aching' and 'a high body temperature described as high fever' and 'throwing up stomach contents' and 'feeling chilled with shivering'. If it had recognised all of them, Eastern equine encephalitis would rank first.",
+        "Only a few symptoms support the leading disease: seizure, coma."
+      ],
+      "remarks": [
+        "The patient reported 'my head is aching', but the system did not recognise it and did not use it.",
+        "The patient reported 'a high body temperature described as high fever', but the system did not recognise it and did not use it.",
+        "The patient reported 'throwing up stomach contents', but the system did not recognise it and did not use it.",
+        "The patient reported 'feeling chilled with shivering', but the system did not recognise it and did not use it."
+      ],
+      "possible_misunderstandings": [],
+      "questions": []
+    },
+    "vocabulary": [
+      "brain edema",
+      "chills",
+      "coma",
+      "confusion",
+      "delirium",
+      "disorientation",
+      "drowsiness",
+      "eastern equine encephalitis",
+      "fever",
+      "headache",
+      "high fever",
+      "hypoglycemic coma",
+      "la crosse encephalitis",
+      "nausea",
+      "paralysis",
+      "powassan encephalitis",
+      "primary amebic meningoencephalitis",
+      "seizure",
+      "stiff neck",
+      "tremor",
+      "vomiting"
+    ]
+  },
+  {
+    "id": "R016",
+    "uqm_case": "natural-drop_1-competitor-0260-02",
+    "status": "Insufficient evidence",
+    "reasons": [
+      "uncertain_mapping",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Insufficient evidence",
+      "status_meaning": "No disease matches enough of the reported symptoms to be suggested.",
+      "patient": {
+        "has": [
+          "shock",
+          "very high fever",
+          "hematemesis",
+          "lesions in lung",
+          "severe myalgia"
+        ],
+        "denies": [
+          "anorexia"
+        ]
+      },
+      "leading_diseases": [],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'I make a sudden hacking sound when air bursts out of my lungs.', but the system did not recognise it and did not use it.",
+        "The patient reported 'feeling chilled with shivering', but the system did not recognise it and did not use it.",
+        "The patient reported 'oedematous lungs'. The system understood this as 'lesions in lung', which may be a misunderstanding."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "oedematous lungs",
+          "system_understood": "lesions in lung"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "anorexia",
+      "hematemesis",
+      "lesions in lung",
+      "severe myalgia",
+      "shock",
+      "very high fever"
+    ]
+  },
+  {
+    "id": "R017",
+    "uqm_case": "typo-drop_1-none-0221-01",
+    "status": "Insufficient evidence",
+    "reasons": [
+      "uncertain_mapping",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Insufficient evidence",
+      "status_meaning": "No disease matches enough of the reported symptoms to be suggested.",
+      "patient": {
+        "has": [
+          "fever"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'rah', but the system did not recognise it and did not use it.",
+        "The patient reported 'chils', but the system did not recognise it and did not use it.",
+        "The patient reported 'feever'. The system understood this as 'fever', which may be a misunderstanding."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "feever",
+          "system_understood": "fever"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "fever"
+    ]
+  },
+  {
+    "id": "R018",
+    "uqm_case": "typo-drop_1-competitor-0061-03",
+    "status": "Insufficient evidence",
+    "reasons": [
+      "uncertain_mapping",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Insufficient evidence",
+      "status_meaning": "No disease matches enough of the reported symptoms to be suggested.",
+      "patient": {
+        "has": [],
+        "denies": [
+          "lymphadenitis"
+        ]
+      },
+      "leading_diseases": [],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'joint apin', but the system did not recognise it and did not use it.",
+        "The patient reported 'rahs', but the system did not recognise it and did not use it.",
+        "The patient denied 'lympahdenitis'. The system understood this as 'lymphadenitis', which may be a misunderstanding."
+      ],
+      "remarks": [],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "lympahdenitis",
+          "system_understood": "lymphadenitis"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "lymphadenitis"
+    ]
+  },
+  {
+    "id": "R019",
+    "uqm_case": "typo-drop_1-competitor-0333-01",
+    "status": "Cannot distinguish",
+    "reasons": [
+      "uncertain_mapping",
+      "unexplained_symptoms"
+    ],
+    "brief": {
+      "status": "Cannot distinguish",
+      "status_meaning": "Several diseases share the top score; the reported symptoms cannot tell them apart.",
+      "patient": {
+        "has": [
+          "dyspepsia",
+          "abdominal mass",
+          "nausea",
+          "vomiting"
+        ],
+        "denies": [
+          "steatorrhea"
+        ]
+      },
+      "leading_diseases": [
+        {
+          "disease": "viral gastritis",
+          "patient_symptoms_it_explains": [
+            "dyspepsia",
+            "nausea",
+            "vomiting"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "abdominal mass"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "bloating",
+            "abdominal pain"
+          ]
+        },
+        {
+          "disease": "bacterial gastritis",
+          "patient_symptoms_it_explains": [
+            "dyspepsia",
+            "nausea",
+            "vomiting"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "abdominal mass"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "bloating",
+            "abdominal pain"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "vestibular neuronitis",
+          "patient_symptoms_it_explains": [
+            "nausea",
+            "vomiting"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "dyspepsia",
+            "abdominal mass"
+          ]
+        },
+        {
+          "disease": "ovarian hyperstimulation syndrome",
+          "patient_symptoms_it_explains": [
+            "nausea",
+            "vomiting"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "dyspepsia",
+            "abdominal mass"
+          ]
+        },
+        {
+          "disease": "anisakiasis",
+          "patient_symptoms_it_explains": [
+            "nausea",
+            "vomiting"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "dyspepsia",
+            "abdominal mass"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [
+        "The patient reported 'abdominal pani'. The system understood this as 'abdominal mass', which may be a misunderstanding.",
+        "The patient denied 'steatlrrhea'. The system understood this as 'steatorrhea', which may be a misunderstanding."
+      ],
+      "remarks": [
+        "The leading disease does not explain these symptoms of the patient: abdominal mass."
+      ],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "abdominal pani",
+          "system_understood": "abdominal mass"
+        },
+        {
+          "patient_said": "steatlrrhea",
+          "system_understood": "steatorrhea"
+        }
+      ],
+      "questions": [
+        {
+          "ask_about": [],
+          "why": "The tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+        }
+      ]
+    },
+    "vocabulary": [
+      "abdominal cramp",
+      "abdominal discomfort",
+      "abdominal distention",
+      "abdominal mass",
+      "abdominal pain",
+      "abdominal tenderness",
+      "abnormality of gait",
+      "acanthocephaliasis",
+      "acholic stool",
+      "altered mental status",
+      "anisakiasis",
+      "anorexia",
+      "appendicitis",
+      "ascariasis",
+      "avian influenza",
+      "backache",
+      "bacterial gastritis",
+      "bleeding",
+      "bloating",
+      "bloody stool",
+      "body ache",
+      "brain edema",
+      "brain glioblastoma multiforme",
+      "celiac disease",
+      "central nervous system origin vertigo",
+      "chest pain",
+      "chills",
+      "coma",
+      "confusion",
+      "constipation",
+      "convulsion",
+      "cough",
+      "cramp",
+      "cryptosporidiosis",
+      "cyclosporiasis",
+      "dark urine",
+      "decreased appetite",
+      "dehydration",
+      "delirium",
+      "diarrhea",
+      "dizziness",
+      "drowsiness",
+      "dyspepsia",
+      "echinostomiasis",
+      "endemic typhus",
+      "epistaxis",
+      "fatigue",
+      "fever",
+      "gastroduodenal crohn's disease",
+      "gastroenteritis",
+      "gastrointestinal bleeding",
+      "gastrointestinal tuberculosis",
+      "giardiasis",
+      "gum bleeding",
+      "headache",
+      "hematemesis",
+      "hemorrhage",
+      "hepatitis a",
+      "hepatitis b",
+      "hepatitis c",
+      "hepatitis e",
+      "hepatomegaly",
+      "inflammation",
+      "intestinal tuberculosis",
+      "jaundice",
+      "joint pain",
+      "lethargy",
+      "limited attention",
+      "listeriosis",
+      "liver inflammation",
+      "loss of appetite",
+      "loss of balance",
+      "low-grade fever",
+      "lymphocytic choriomeningitis",
+      "maculopapular rash",
+      "malaise",
+      "marburg hemorrhagic fever",
+      "melena",
+      "memory loss",
+      "menorrhagia",
+      "mesocestoidiasis",
+      "murray valley encephalitis",
+      "nausea",
+      "nephropathia epidemica",
+      "oliguria",
+      "ovarian hyperstimulation syndrome",
+      "peritonitis",
+      "pharynx inflammation",
+      "primary amebic meningoencephalitis",
+      "rash",
+      "renal failure",
+      "rhinorrhea",
+      "seizure",
+      "staphyloenterotoxemia",
+      "steatorrhea",
+      "swine influenza",
+      "tinnitus",
+      "venezuelan hemorrhagic fever",
+      "vertigo",
+      "vestibular neuronitis",
+      "viral gastritis",
+      "viral labyrinthitis",
+      "vomiting",
+      "weakness",
+      "weight loss",
+      "west nile fever",
+      "western equine encephalitis",
+      "wheezing"
+    ]
+  },
+  {
+    "id": "R020",
+    "uqm_case": "typo-full-none-0222-01",
+    "status": "Reliable",
+    "reasons": [
+      "uncertain_mapping",
+      "unexplained_symptoms",
+      "unrecognised_symptom"
+    ],
+    "brief": {
+      "status": "Reliable",
+      "status_meaning": "One disease clearly leads, and no check found a reason for doubt.",
+      "patient": {
+        "has": [
+          "earache",
+          "splenomegaly",
+          "diarrhea",
+          "low white blood cell count"
+        ],
+        "denies": []
+      },
+      "leading_diseases": [
+        {
+          "disease": "typhoid fever",
+          "patient_symptoms_it_explains": [
+            "splenomegaly",
+            "diarrhea",
+            "low white blood cell count"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "earache"
+          ],
+          "its_other_symptoms_the_patient_did_not_mention": [
+            "prostration",
+            "headache",
+            "fever"
+          ]
+        }
+      ],
+      "further_diseases_with_the_same_score": 0,
+      "alternatives": [
+        {
+          "disease": "schistosomiasis",
+          "patient_symptoms_it_explains": [
+            "splenomegaly",
+            "diarrhea"
+          ],
+          "patient_symptoms_it_does_not_explain": [
+            "earache",
+            "low white blood cell count"
+          ]
+        }
+      ],
+      "ruled_out_diseases": [],
+      "reasons_for_doubt": [],
+      "remarks": [
+        "The patient reported 'prostratoin', but the system did not recognise it and did not use it.",
+        "The patient reported 'fver', but the system did not recognise it and did not use it.",
+        "The patient reported 'heaadache'. The system understood this as 'earache', which may be a misunderstanding.",
+        "The leading disease does not explain these symptoms of the patient: earache."
+      ],
+      "possible_misunderstandings": [
+        {
+          "patient_said": "heaadache",
+          "system_understood": "earache"
+        }
+      ],
+      "questions": []
+    },
+    "vocabulary": [
+      "abdominal pain",
+      "chills",
+      "diarrhea",
+      "earache",
+      "fever",
+      "headache",
+      "hematuria",
+      "hepatomegaly",
+      "low white blood cell count",
+      "malaise",
+      "nausea",
+      "prostration",
+      "rash",
+      "schistosomiasis",
+      "splenomegaly",
+      "typhoid fever"
+    ]
+  }
+]

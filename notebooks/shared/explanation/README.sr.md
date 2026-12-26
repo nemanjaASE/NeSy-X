@@ -9,11 +9,12 @@ velikog jezičkog modela (LLM). Koristi ga pipeline notebook
 | Modul | Uloga |
 |---|---|
 | `brief.py` | Šta se kaže LLM-u: rezultat UQM-a i simptomi bolesti koje on navodi. |
-| `prompt.md` | Sistemski prompt (`explanation-prompt-v3`). Verzije 1 i 2 su u `pipeline/execution/tests/xai-llm-test/prompts`. |
+| `prompt.md` | Sistemski prompt (`explanation-prompt-v4`). Verzije 1–3 su u `pipeline/execution/tests/xai-llm-test/prompts`. |
 | `generation.py` | Poziva LLM, vraća mu greške i pravi dokument koji se čuva. |
 | `checks.py` | Poredi tekst sa podacima koje je LLM dobio. |
 | `client.py` | Pristup lokalnom (Ollama) ili cloud (Groq) modelu. |
 | `report.py` | Izveštaji notebooka 05. |
+| `benchmark/` | Benchmark za objašnjenja: pravljenje slučajeva, pokretanje, ocenjivanje, poređenje i izveštaji. |
 
 ## Ko o čemu odlučuje
 
@@ -41,5 +42,5 @@ spiskom grešaka i `passed: false`; kod ga ne popravlja i ne zamenjuje.
 - Provere porede nazive i obavezne delove. Ne dokazuju da je svaka rečenica tačna:
   pogrešna tvrdnja o ispravnom simptomu može da prođe.
 - Strane bolesti se prepoznaju samo ako se nalaze u rezultatu zaključivanja.
-- Kvalitet teksta je pregledan samo na primeru iz pipeline-a, a nije ocenjen na
-  test skupu.
+- Da li tekst verno prenosi zaključke UQM-a meri
+  [benchmark za objašnjenja](../../benchmarks/explanation/README.sr.md).

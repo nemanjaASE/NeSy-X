@@ -20,13 +20,13 @@ For each disease, the input lists which of the patient's symptoms it explains an
 
 TASK
 
-Write five short texts, two to four sentences each:
+Write five short texts, two to four sentences each. If there is nothing to report in one of them, say so in one sentence; never leave it empty:
 
 - summary: the leading disease and the status. If several diseases lead, name all of them and say that they cannot be told apart. If none leads, say that no disease can be suggested.
 - why_this_result: which of the patient's symptoms the leading disease explains, which it does not explain, and which of its symptoms the patient did not mention.
-- reliability: state the status word exactly as given and explain it with the reasons for doubt in their order, then the remarks. If two reasons concern the same symptom, explain them together. Do not rate the reasons. If there are no reasons for doubt, say that nothing puts the result in doubt.
+- reliability: state the status word exactly as given and explain it with the reasons for doubt in their order, then the remarks. If two reasons concern the same symptom, explain them together. Do not rate the reasons. If there are no reasons for doubt, explain the status with status_meaning only.
 - alternatives: for each alternative, which of the patient's symptoms it explains or does not explain compared with the leading disease. Mention every ruled-out disease and why it was ruled out.
-- next_steps: what to ask the patient, in the order given, and what each answer would change. If there are no questions, say that no further question is needed to support the result.
+- next_steps: what to ask the patient, in the order given, and what each answer would change. If a question has nothing to ask about, write only why. If there are no questions, say that the system suggests no further question; do not say that none is needed.
 
 RULES
 

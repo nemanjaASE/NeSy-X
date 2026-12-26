@@ -1,0 +1,921 @@
+{
+  "schema_version": "explanation-run-v1",
+  "run_id": "20261225T203737Z-97666ea6",
+  "created_at": "2026-12-25T20:37:37.581219+00:00",
+  "part": "selection",
+  "model": {
+    "name": "medgemma2:e4b",
+    "digest": "a08adf230cf205b677ec3576a29975a94e3d0d5ddf449725cd3fec9bb5a8c987",
+    "size_bytes": 6640548585,
+    "parameters": "7.5B",
+    "quantization": "Q4_K_M",
+    "has_thinking_mode": true,
+    "ollama_version": "0.40.26"
+  },
+  "gpu_share": 1.0,
+  "prompt_version": "explanation-prompt-v4",
+  "prompt_sha256": "35cd17a2e4a486b504c21e4d28ca0787005ec8ec5571dbdee6f15fa9069dff6b",
+  "cases_sha256": "1e9dd89574a216f8444709a112a82f7c46437e460c716356a3d3d9f404604ce8",
+  "texts": [
+    {
+      "id": "S001",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is foodborne botulism, and the result is Reliable. No other disease is ranked equally.\",\n  \"why_this_result\": \"Foodborne botulism explains the patient's double vision, dysarthria, dysphonia, and descending muscle paralysis. It does not explain any of the patient's symptoms that were not mentioned. The patient did not mention dysphagia, which is another symptom of foodborne botulism.\",\n  \"reliability\": \"The result is Reliable. This means one disease clearly leads, and no check found a reason for doubt. There are no reasons for doubt to report.\",\n  \"alternatives\": \"Myasthenia gravis is an alternative disease. It explains the patient's double vision and dysarthria, but it does not explain dysphonia or descending muscle paralysis. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is foodborne botulism, and the result is Reliable. No other disease is ranked equally.",
+        "why_this_result": "Foodborne botulism explains the patient's double vision, dysarthria, dysphonia, and descending muscle paralysis. It does not explain any of the patient's symptoms that were not mentioned. The patient did not mention dysphagia, which is another symptom of foodborne botulism.",
+        "reliability": "The result is Reliable. This means one disease clearly leads, and no check found a reason for doubt. There are no reasons for doubt to report.",
+        "alternatives": "Myasthenia gravis is an alternative disease. It explains the patient's double vision and dysarthria, but it does not explain dysphonia or descending muscle paralysis. No diseases were ruled out.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.685746700037271
+    },
+    {
+      "id": "S002",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are viral labyrinthitis and central nervous system origin vertigo, which cannot be told apart. Both diseases share the top score.\",\n  \"why_this_result\": \"Viral labyrinthitis explains dizziness and vomiting, but not breathing problems. The patient did not mention loss of balance, tinnitus, or nausea.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the patient reporting 'my belly hurts' which the system did not recognize, the patient denying 'my legs are swollen' which the system did not recognize, and only a few symptoms supporting the leading disease: dizziness and vomiting. The leading disease does not explain breathing problems.\",\n  \"alternatives\": \"Long COVID is an alternative disease that explains dizziness and breathing problems, but not vomiting. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about loss of balance and tinnitus because only viral labyrinthitis has these symptoms among viral labyrinthitis and central nervous system origin vertigo. Ask about abnormality of gait and vertigo because only central nervous system origin vertigo has these symptoms among viral labyrinthitis and central nervous system origin vertigo.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are viral labyrinthitis and central nervous system origin vertigo, which cannot be told apart. Both diseases share the top score.",
+        "why_this_result": "Viral labyrinthitis explains dizziness and vomiting, but not breathing problems. The patient did not mention loss of balance, tinnitus, or nausea.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the patient reporting 'my belly hurts' which the system did not recognize, the patient denying 'my legs are swollen' which the system did not recognize, and only a few symptoms supporting the leading disease: dizziness and vomiting. The leading disease does not explain breathing problems.",
+        "alternatives": "Long COVID is an alternative disease that explains dizziness and breathing problems, but not vomiting. No diseases were ruled out.",
+        "next_steps": "Ask about loss of balance and tinnitus because only viral labyrinthitis has these symptoms among viral labyrinthitis and central nervous system origin vertigo. Ask about abnormality of gait and vertigo because only central nervous system origin vertigo has these symptoms among viral labyrinthitis and central nervous system origin vertigo."
+      },
+      "problems": [],
+      "seconds": 4.065490000066347
+    },
+    {
+      "id": "S003",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is gastroenteritis, and the result is uncertain. No other diseases are listed as having the same score.\",\n  \"why_this_result\": \"Gastroenteritis explains the patient's abdominal cramp and abdominal discomfort, but it does not explain the patient's steatorrhea. The patient did not mention loss of appetite, nausea, diarrhea, cramp, or vomiting.\",\n  \"reliability\": \"The result is uncertain because only a few symptoms support the leading disease: abdominal cramp, abdominal discomfort. The patient reported 'nausae', but the system did not recognise it and did not use it. The patient reported 'crap', but the system did not recognise it and did not use it. The patient reported 'bomiting', but the system did not recognise it and did not use it. The patient reported 'dairrhea'. The system understood this as 'steatorrhea', which may be a misunderstanding. The leading disease does not explain these symptoms of the patient: steatorrhea.\",\n  \"alternatives\": \"There are no alternative diseases listed.\",\n  \"next_steps\": \"Ask about cramp, diarrhea, loss of appetite, nausea, and vomiting because these are symptoms of gastroenteritis that were not reported. The answer to these questions would change the assessment of the leading disease.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is gastroenteritis, and the result is uncertain. No other diseases are listed as having the same score.",
+        "why_this_result": "Gastroenteritis explains the patient's abdominal cramp and abdominal discomfort, but it does not explain the patient's steatorrhea. The patient did not mention loss of appetite, nausea, diarrhea, cramp, or vomiting.",
+        "reliability": "The result is uncertain because only a few symptoms support the leading disease: abdominal cramp, abdominal discomfort. The patient reported 'nausae', but the system did not recognise it and did not use it. The patient reported 'crap', but the system did not recognise it and did not use it. The patient reported 'bomiting', but the system did not recognise it and did not use it. The patient reported 'dairrhea'. The system understood this as 'steatorrhea', which may be a misunderstanding. The leading disease does not explain these symptoms of the patient: steatorrhea.",
+        "alternatives": "There are no alternative diseases listed.",
+        "next_steps": "Ask about cramp, diarrhea, loss of appetite, nausea, and vomiting because these are symptoms of gastroenteritis that were not reported. The answer to these questions would change the assessment of the leading disease."
+      },
+      "problems": [],
+      "seconds": 4.549443399999291
+    },
+    {
+      "id": "S004",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is phlebotomus fever. The result is reliable.\",\n  \"why_this_result\": \"Phlebotomus fever explains the patient's flushing, tachycardia, and fever. It does not explain any of the patient's denied symptoms. The patient did not mention joint pain, which is a symptom of phlebotomus fever.\",\n  \"reliability\": \"The result is reliable because one disease clearly leads and no check found a reason for doubt. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding. The patient denied 'maculopapular rah', which the system understood as 'maculopapular rash', which may be a misunderstanding.\",\n  \"alternatives\": \"Pasteurellosis explains tachycardia and fever, but not flushing. Balkan hemorrhagic fever explains flushing and fever, but not tachycardia. Korean hemorrhagic fever explains flushing and fever, but not tachycardia.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is phlebotomus fever. The result is reliable.",
+        "why_this_result": "Phlebotomus fever explains the patient's flushing, tachycardia, and fever. It does not explain any of the patient's denied symptoms. The patient did not mention joint pain, which is a symptom of phlebotomus fever.",
+        "reliability": "The result is reliable because one disease clearly leads and no check found a reason for doubt. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding. The patient denied 'maculopapular rah', which the system understood as 'maculopapular rash', which may be a misunderstanding.",
+        "alternatives": "Pasteurellosis explains tachycardia and fever, but not flushing. Balkan hemorrhagic fever explains flushing and fever, but not tachycardia. Korean hemorrhagic fever explains flushing and fever, but not tachycardia.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.6112173999426886
+    },
+    {
+      "id": "S005",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are pulmonary sarcoidosis and infectious mononucleosis, which cannot be told apart. Both diseases share the top score based on the reported symptoms.\",\n  \"why_this_result\": \"Pulmonary sarcoidosis explains lymphadenopathy and fatigue, but does not explain painful respiration. The patient did not mention wheezing, chronic cough, or dyspnea.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reasons for doubt are that the patient reported 'a whistling sound when breathing' but the system did not recognize it, and the patient reported 'a cough that has persisted for a long time' but the system did not recognize it. Additionally, only a few symptoms support the leading disease: lymphadenopathy, fatigue.\",\n  \"alternatives\": \"Lymph node tuberculosis and sennetsu fever are alternatives. Both explain lymphadenopathy and fatigue, but do not explain painful respiration. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about chronic cough, dyspnea, and wheezing because only pulmonary sarcoidosis has these symptoms among pulmonary sarcoidosis and infectious mononucleosis. Ask about enlargement of lymph nodes, fever, and splenomegaly because only infectious mononucleosis has these symptoms among pulmonary sarcoidosis and infectious mononucleosis.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are pulmonary sarcoidosis and infectious mononucleosis, which cannot be told apart. Both diseases share the top score based on the reported symptoms.",
+        "why_this_result": "Pulmonary sarcoidosis explains lymphadenopathy and fatigue, but does not explain painful respiration. The patient did not mention wheezing, chronic cough, or dyspnea.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reasons for doubt are that the patient reported 'a whistling sound when breathing' but the system did not recognize it, and the patient reported 'a cough that has persisted for a long time' but the system did not recognize it. Additionally, only a few symptoms support the leading disease: lymphadenopathy, fatigue.",
+        "alternatives": "Lymph node tuberculosis and sennetsu fever are alternatives. Both explain lymphadenopathy and fatigue, but do not explain painful respiration. No diseases were ruled out.",
+        "next_steps": "Ask about chronic cough, dyspnea, and wheezing because only pulmonary sarcoidosis has these symptoms among pulmonary sarcoidosis and infectious mononucleosis. Ask about enlargement of lymph nodes, fever, and splenomegaly because only infectious mononucleosis has these symptoms among pulmonary sarcoidosis and infectious mononucleosis."
+      },
+      "problems": [],
+      "seconds": 4.729606300010346
+    },
+    {
+      "id": "S006",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is factor XIII deficiency. The result is reliable.\",\n  \"why_this_result\": \"Factor XIII deficiency explains the patient's bleeding, menorrhagia, and abnormal wound healing. It does not explain nasal bleeding or genitourinary hemorrhage. The patient did not mention epistaxis, gum bleeding, or abnormal scar formation.\",\n  \"reliability\": \"The result is Reliable. There are no reasons for doubt. The patient reported 'gingival hemorrhage', which the system understood as 'genitourinary hemorrhage', which may be a misunderstanding. The leading disease does not explain the patient's nasal bleeding or genitourinary hemorrhage.\",\n  \"alternatives\": \"Factor VII deficiency explains bleeding and menorrhagia, but not nasal bleeding, genitourinary hemorrhage, or abnormal wound healing. Dengue shock syndrome explains bleeding and nasal bleeding, but not genitourinary hemorrhage, menorrhagia, or abnormal wound healing. Yellow fever explains bleeding and nasal bleeding, but not genitourinary hemorrhage, menorrhagia, or abnormal wound healing.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is factor XIII deficiency. The result is reliable.",
+        "why_this_result": "Factor XIII deficiency explains the patient's bleeding, menorrhagia, and abnormal wound healing. It does not explain nasal bleeding or genitourinary hemorrhage. The patient did not mention epistaxis, gum bleeding, or abnormal scar formation.",
+        "reliability": "The result is Reliable. There are no reasons for doubt. The patient reported 'gingival hemorrhage', which the system understood as 'genitourinary hemorrhage', which may be a misunderstanding. The leading disease does not explain the patient's nasal bleeding or genitourinary hemorrhage.",
+        "alternatives": "Factor VII deficiency explains bleeding and menorrhagia, but not nasal bleeding, genitourinary hemorrhage, or abnormal wound healing. Dengue shock syndrome explains bleeding and nasal bleeding, but not genitourinary hemorrhage, menorrhagia, or abnormal wound healing. Yellow fever explains bleeding and nasal bleeding, but not genitourinary hemorrhage, menorrhagia, or abnormal wound healing.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.9374417000217363
+    },
+    {
+      "id": "S007",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are hypersecretion glaucoma, aqueous misdirection, primary angle-closure glaucoma, and neovascular glaucoma. These diseases cannot be told apart based on the reported symptoms.\",\n  \"why_this_result\": \"The leading diseases explain the patient's pain and loss of vision. They do not explain the patient's eye symptom or hyperalgesia. The patient did not mention bloodshot eye or headache.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt are that the patient denied 'pain that began suddenly', which the system did not recognize or use. Additionally, the patient reported 'cephalalgia', which the system understood as 'hyperalgesia', which may be a misunderstanding. Only a few symptoms support the leading disease: pain and loss of vision. The leading disease does not explain the patient's eye symptom or hyperalgesia.\",\n  \"alternatives\": \"There are no alternative diseases listed in the input.\",\n  \"next_steps\": \"The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are hypersecretion glaucoma, aqueous misdirection, primary angle-closure glaucoma, and neovascular glaucoma. These diseases cannot be told apart based on the reported symptoms.",
+        "why_this_result": "The leading diseases explain the patient's pain and loss of vision. They do not explain the patient's eye symptom or hyperalgesia. The patient did not mention bloodshot eye or headache.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt are that the patient denied 'pain that began suddenly', which the system did not recognize or use. Additionally, the patient reported 'cephalalgia', which the system understood as 'hyperalgesia', which may be a misunderstanding. Only a few symptoms support the leading disease: pain and loss of vision. The leading disease does not explain the patient's eye symptom or hyperalgesia.",
+        "alternatives": "There are no alternative diseases listed in the input.",
+        "next_steps": "The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.250504299998283
+    },
+    {
+      "id": "S008",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are pulmonary sarcoidosis, bronchiolitis, and cork-handlers' disease, which cannot be told apart. These diseases share the top score based on the patient's reported symptoms.\",\n  \"why_this_result\": \"Pulmonary sarcoidosis explains the patient's wheezing and dyspnea. It does not explain any other symptoms the patient has. The patient did not mention chronic cough, lymphadenopathy, or fatigue.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the system not recognizing 'athenia' and 'cuogh', the system not recognizing 'dyanosis', and the system understanding 'ydspnea' as 'dyspnea'. Additionally, only a few symptoms support the leading disease: wheezing and dyspnea.\",\n  \"alternatives\": \"Allergic asthma and asthma are alternatives that explain the patient's wheezing and dyspnea. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about chronic cough, fatigue, and lymphadenopathy because only pulmonary sarcoidosis has these symptoms among the leading diseases. Ask about cyanosis because only bronchiolitis has this symptom among the leading diseases. Ask about asthenia because only cork-handlers' disease has this symptom among the leading diseases.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are pulmonary sarcoidosis, bronchiolitis, and cork-handlers' disease, which cannot be told apart. These diseases share the top score based on the patient's reported symptoms.",
+        "why_this_result": "Pulmonary sarcoidosis explains the patient's wheezing and dyspnea. It does not explain any other symptoms the patient has. The patient did not mention chronic cough, lymphadenopathy, or fatigue.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the system not recognizing 'athenia' and 'cuogh', the system not recognizing 'dyanosis', and the system understanding 'ydspnea' as 'dyspnea'. Additionally, only a few symptoms support the leading disease: wheezing and dyspnea.",
+        "alternatives": "Allergic asthma and asthma are alternatives that explain the patient's wheezing and dyspnea. No diseases were ruled out.",
+        "next_steps": "Ask about chronic cough, fatigue, and lymphadenopathy because only pulmonary sarcoidosis has these symptoms among the leading diseases. Ask about cyanosis because only bronchiolitis has this symptom among the leading diseases. Ask about asthenia because only cork-handlers' disease has this symptom among the leading diseases."
+      },
+      "problems": [],
+      "seconds": 4.810249199974351
+    },
+    {
+      "id": "S009",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are African tick-bite fever, Astrakhan spotted fever, Indian tick typhus, Israeli tick typhus, and Far Eastern spotted fever. These diseases cannot be told apart based on the reported symptoms.\",\n  \"why_this_result\": \"The leading diseases explain the patient's maculopapular rash and eschar, but they do not explain the very high fever. The patient did not mention the fever, which is a symptom of these diseases.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the patient denying 'esplenomegaly', which the system understood as 'hepatosplenomegaly', and only a few symptoms support the leading disease: maculopapular rash and eschar. The leading disease does not explain the patient's very high fever.\",\n  \"alternatives\": \"The alternative disease is scrub typhus, which explains the patient's maculopapular rash and eschar, but does not explain the very high fever. No diseases were ruled out.\",\n  \"next_steps\": \"No further questions are suggested because the tied diseases have identical symptom lists in the system, and no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are African tick-bite fever, Astrakhan spotted fever, Indian tick typhus, Israeli tick typhus, and Far Eastern spotted fever. These diseases cannot be told apart based on the reported symptoms.",
+        "why_this_result": "The leading diseases explain the patient's maculopapular rash and eschar, but they do not explain the very high fever. The patient did not mention the fever, which is a symptom of these diseases.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the patient denying 'esplenomegaly', which the system understood as 'hepatosplenomegaly', and only a few symptoms support the leading disease: maculopapular rash and eschar. The leading disease does not explain the patient's very high fever.",
+        "alternatives": "The alternative disease is scrub typhus, which explains the patient's maculopapular rash and eschar, but does not explain the very high fever. No diseases were ruled out.",
+        "next_steps": "No further questions are suggested because the tied diseases have identical symptom lists in the system, and no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.528885899926536
+    },
+    {
+      "id": "S010",
+      "answers": [
+        "{\n  \"summary\": \"Cholera is the leading disease, but it cannot be distinguished from toxic shock syndrome.\",\n  \"why_this_result\": \"Cholera explains the patient's shock and diarrhea, but it does not explain eczema, hyperalgesia, very high fever, skin desquamation, or hematemesis. The patient did not mention vomiting, which is a symptom of cholera.\",\n  \"reliability\": \"The result is uncertain because the leading disease is only slightly ahead of toxic shock syndrome. Additionally, only a few symptoms support the leading disease: shock and diarrhea. The patient reported 'cephalalgia', which the system understood as 'hyperalgesia', which may be a misunderstanding. The leading disease does not explain the patient's eczema, hyperalgesia, very high fever, skin desquamation, or hematemesis.\",\n  \"alternatives\": \"Toxic shock syndrome explains shock, diarrhea, and skin desquamation, but not eczema, hyperalgesia, very high fever, or hematemesis. Oropharyngeal anthrax and gastrointestinal anthrax explain diarrhea and hematemesis, but not shock, eczema, hyperalgesia, very high fever, or skin desquamation.\",\n  \"next_steps\": \"Ask about vomiting because these symptoms of cholera were not reported. Ask about fever, headache, hypotension, and rash because only toxic shock syndrome has these symptoms among cholera, toxic shock syndrome.\"\n}"
+      ],
+      "text": {
+        "summary": "Cholera is the leading disease, but it cannot be distinguished from toxic shock syndrome.",
+        "why_this_result": "Cholera explains the patient's shock and diarrhea, but it does not explain eczema, hyperalgesia, very high fever, skin desquamation, or hematemesis. The patient did not mention vomiting, which is a symptom of cholera.",
+        "reliability": "The result is uncertain because the leading disease is only slightly ahead of toxic shock syndrome. Additionally, only a few symptoms support the leading disease: shock and diarrhea. The patient reported 'cephalalgia', which the system understood as 'hyperalgesia', which may be a misunderstanding. The leading disease does not explain the patient's eczema, hyperalgesia, very high fever, skin desquamation, or hematemesis.",
+        "alternatives": "Toxic shock syndrome explains shock, diarrhea, and skin desquamation, but not eczema, hyperalgesia, very high fever, or hematemesis. Oropharyngeal anthrax and gastrointestinal anthrax explain diarrhea and hematemesis, but not shock, eczema, hyperalgesia, very high fever, or skin desquamation.",
+        "next_steps": "Ask about vomiting because these symptoms of cholera were not reported. Ask about fever, headache, hypotension, and rash because only toxic shock syndrome has these symptoms among cholera, toxic shock syndrome."
+      },
+      "problems": [],
+      "seconds": 4.8682378000812605
+    },
+    {
+      "id": "S011",
+      "answers": [
+        "{\n  \"summary\": \"West Nile encephalitis is the leading disease, and the result is Reliable. No other disease can be told apart from it.\",\n  \"why_this_result\": \"West Nile encephalitis explains the patient's paralysis, stupor, paresthesia, convulsion, and coma. It does not explain the patient's abnormal involuntary movement. The patient did not mention confusion, disorientation, muscle weakness, tremor, stiff neck, headache, or high fever.\",\n  \"reliability\": \"The result is Reliable, meaning one disease clearly leads and no check found a reason for doubt. The system did not recognize the patient's reports of feeling confused, being unsure of location or date, having a stiff neck, or experiencing a headache. The system also did not recognize the patient's report of a high body temperature. Additionally, the leading disease does not explain the patient's abnormal involuntary movement.\",\n  \"alternatives\": \"Japanese encephalitis explains stupor, convulsion, and coma, but not paralysis, abnormal involuntary movement, or paresthesia. St. Louis encephalitis also explains stupor, convulsion, and coma, but not paralysis, abnormal involuntary movement, or paresthesia. La Crosse encephalitis explains paralysis and coma, but not abnormal involuntary movement, stupor, paresthesia, or convulsion.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "West Nile encephalitis is the leading disease, and the result is Reliable. No other disease can be told apart from it.",
+        "why_this_result": "West Nile encephalitis explains the patient's paralysis, stupor, paresthesia, convulsion, and coma. It does not explain the patient's abnormal involuntary movement. The patient did not mention confusion, disorientation, muscle weakness, tremor, stiff neck, headache, or high fever.",
+        "reliability": "The result is Reliable, meaning one disease clearly leads and no check found a reason for doubt. The system did not recognize the patient's reports of feeling confused, being unsure of location or date, having a stiff neck, or experiencing a headache. The system also did not recognize the patient's report of a high body temperature. Additionally, the leading disease does not explain the patient's abnormal involuntary movement.",
+        "alternatives": "Japanese encephalitis explains stupor, convulsion, and coma, but not paralysis, abnormal involuntary movement, or paresthesia. St. Louis encephalitis also explains stupor, convulsion, and coma, but not paralysis, abnormal involuntary movement, or paresthesia. La Crosse encephalitis explains paralysis and coma, but not abnormal involuntary movement, stupor, paresthesia, or convulsion.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 4.691737800021656
+    },
+    {
+      "id": "S012",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are hepatitis A, hepatitis C, and hepatitis B, which cannot be told apart. The system cannot distinguish between these three.\",\n  \"why_this_result\": \"The leading diseases explain liver inflammation, abdominal pain, and acholic stool. They do not explain alteration of appetite. The patient did not mention joint pain, loss of appetite, nausea, jaundice, fever, vomiting, or fatigue.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reasons for doubt include the system not recognizing 'joint apin', 'nauea', 'juandice', 'feevr', 'ovmiting', and 'dark irine'. Additionally, the patient's report of 'lss of appetite' may have been misunderstood as 'alteration of appetite'.\",\n  \"alternatives\": \"Hepatitis E explains liver inflammation, abdominal pain, and acholic stool, but not alteration of appetite. Epstein-Barr virus hepatitis explains liver inflammation and abdominal pain, but not alteration of appetite or acholic stool. Hepatitis D explains liver inflammation and acholic stool, but not alteration of appetite or abdominal pain. No diseases were ruled out.\",\n  \"next_steps\": \"No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are hepatitis A, hepatitis C, and hepatitis B, which cannot be told apart. The system cannot distinguish between these three.",
+        "why_this_result": "The leading diseases explain liver inflammation, abdominal pain, and acholic stool. They do not explain alteration of appetite. The patient did not mention joint pain, loss of appetite, nausea, jaundice, fever, vomiting, or fatigue.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reasons for doubt include the system not recognizing 'joint apin', 'nauea', 'juandice', 'feevr', 'ovmiting', and 'dark irine'. Additionally, the patient's report of 'lss of appetite' may have been misunderstood as 'alteration of appetite'.",
+        "alternatives": "Hepatitis E explains liver inflammation, abdominal pain, and acholic stool, but not alteration of appetite. Epstein-Barr virus hepatitis explains liver inflammation and abdominal pain, but not alteration of appetite or acholic stool. Hepatitis D explains liver inflammation and acholic stool, but not alteration of appetite or abdominal pain. No diseases were ruled out.",
+        "next_steps": "No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.856186900055036
+    },
+    {
+      "id": "S013",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"The leading disease is not specified as there are no diseases ranked.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of 'expectoration of blood' or 'I make a sudden hacking sound when air bursts out of my lungs.' Additionally, the system did not recognize the patient's denial of 'arthralgia'.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions because there are no questions to ask the patient.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "The leading disease is not specified as there are no diseases ranked.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of 'expectoration of blood' or 'I make a sudden hacking sound when air bursts out of my lungs.' Additionally, the system did not recognize the patient's denial of 'arthralgia'.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions because there are no questions to ask the patient."
+      },
+      "problems": [],
+      "seconds": 2.6859798000659794
+    },
+    {
+      "id": "S014",
+      "answers": [
+        "{\n  \"summary\": \"Japanese encephalitis and St. Louis encephalitis are the leading diseases, and they cannot be told apart.\",\n  \"why_this_result\": \"Japanese encephalitis explains the patient's stupor, convulsion, coma, and spastic paralysis, but it does not explain abnormal involuntary movement. The patient did not mention confusion, disorientation, tremor, stiff neck, headache, or high fever.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reasons for doubt are that the patient reported feeling confused about what is happening, but the system did not recognize it and did not use it. The patient reported being unsure of where they are or what day it is, but the system did not recognize it and did not use it. The patient reported their neck feels stiff and difficult to move, but the system did not recognize it and did not use it. The patient reported a high body temperature described as high fever, but the system did not recognize it and did not use it. The leading disease does not explain the patient's abnormal involuntary movement.\",\n  \"alternatives\": \"There are no alternative diseases listed.\",\n  \"next_steps\": \"No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "Japanese encephalitis and St. Louis encephalitis are the leading diseases, and they cannot be told apart.",
+        "why_this_result": "Japanese encephalitis explains the patient's stupor, convulsion, coma, and spastic paralysis, but it does not explain abnormal involuntary movement. The patient did not mention confusion, disorientation, tremor, stiff neck, headache, or high fever.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reasons for doubt are that the patient reported feeling confused about what is happening, but the system did not recognize it and did not use it. The patient reported being unsure of where they are or what day it is, but the system did not recognize it and did not use it. The patient reported their neck feels stiff and difficult to move, but the system did not recognize it and did not use it. The patient reported a high body temperature described as high fever, but the system did not recognize it and did not use it. The leading disease does not explain the patient's abnormal involuntary movement.",
+        "alternatives": "There are no alternative diseases listed.",
+        "next_steps": "No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.5579885999904945
+    },
+    {
+      "id": "S015",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"The leading disease is not specified as there are no diseases ranked.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of 'raash' or 'feevr', and it did not use the patient's denial of 'ymphadenitis'.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further question because there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "The leading disease is not specified as there are no diseases ranked.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of 'raash' or 'feevr', and it did not use the patient's denial of 'ymphadenitis'.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further question because there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 2.4829760999418795
+    },
+    {
+      "id": "S016",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or not explained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.\",\n  \"alternatives\": \"No alternative diseases were suggested.\",\n  \"next_steps\": \"The system suggests no further question because there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or not explained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.",
+        "alternatives": "No alternative diseases were suggested.",
+        "next_steps": "The system suggests no further question because there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 1.9270202000625432
+    },
+    {
+      "id": "S017",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is toxoplasmosis. The result is reliable.\",\n  \"why_this_result\": \"Toxoplasmosis explains the patient's anemia, cervical lymphadenopathy, lymphadenopathy, malaise, and low white blood cell count. It does not explain the very high fever. The patient did not mention hepatosplenomegaly or fever.\",\n  \"reliability\": \"The result is Reliable. There are no reasons for doubt. The leading disease does not explain the patient's very high fever.\",\n  \"alternatives\": \"Argentine hemorrhagic fever explains malaise and low white blood cell count, but not anemia, very high fever, cervical lymphadenopathy, or lymphadenopathy. Sennetsu fever explains lymphadenopathy and malaise, but not anemia, very high fever, cervical lymphadenopathy, or low white blood cell count.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is toxoplasmosis. The result is reliable.",
+        "why_this_result": "Toxoplasmosis explains the patient's anemia, cervical lymphadenopathy, lymphadenopathy, malaise, and low white blood cell count. It does not explain the very high fever. The patient did not mention hepatosplenomegaly or fever.",
+        "reliability": "The result is Reliable. There are no reasons for doubt. The leading disease does not explain the patient's very high fever.",
+        "alternatives": "Argentine hemorrhagic fever explains malaise and low white blood cell count, but not anemia, very high fever, cervical lymphadenopathy, or lymphadenopathy. Sennetsu fever explains lymphadenopathy and malaise, but not anemia, very high fever, cervical lymphadenopathy, or low white blood cell count.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.22448649990838
+    },
+    {
+      "id": "S018",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or not explained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions because there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or not explained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions because there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 2.0227692000335082
+    },
+    {
+      "id": "S019",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is Bordetella parapertussis whooping cough. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"Bordetella parapertussis whooping cough explains the patient's rhinorrhea and cough. It does not explain any of the patient's denied symptoms. The patient did not mention sneezing, which is a symptom of this disease.\",\n  \"reliability\": \"The result is uncertain. The reasons for doubt are that the leading disease is only slightly ahead of respiratory syncytial virus infectious disease, and only a few symptoms support the leading disease: rhinorrhea, cough. There are no remarks to add.\",\n  \"alternatives\": \"Respiratory syncytial virus infectious disease explains the patient's rhinorrhea and cough. Swine influenza also explains the patient's rhinorrhea and cough. Influenza also explains the patient's rhinorrhea and cough. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about sneezing because these symptoms of Bordetella parapertussis whooping cough were not reported. Ask about fever and wheezing because only respiratory syncytial virus infectious disease has these symptoms among Bordetella parapertussis whooping cough, respiratory syncytial virus infectious disease.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is Bordetella parapertussis whooping cough. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "Bordetella parapertussis whooping cough explains the patient's rhinorrhea and cough. It does not explain any of the patient's denied symptoms. The patient did not mention sneezing, which is a symptom of this disease.",
+        "reliability": "The result is uncertain. The reasons for doubt are that the leading disease is only slightly ahead of respiratory syncytial virus infectious disease, and only a few symptoms support the leading disease: rhinorrhea, cough. There are no remarks to add.",
+        "alternatives": "Respiratory syncytial virus infectious disease explains the patient's rhinorrhea and cough. Swine influenza also explains the patient's rhinorrhea and cough. Influenza also explains the patient's rhinorrhea and cough. No diseases were ruled out.",
+        "next_steps": "Ask about sneezing because these symptoms of Bordetella parapertussis whooping cough were not reported. Ask about fever and wheezing because only respiratory syncytial virus infectious disease has these symptoms among Bordetella parapertussis whooping cough, respiratory syncytial virus infectious disease."
+      },
+      "problems": [],
+      "seconds": 4.3614143000449985
+    },
+    {
+      "id": "S020",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is anthrax disease. The result is reliable.\",\n  \"why_this_result\": \"Anthrax disease explains the patient's skin ulcer, hematochezia, diarrhea, and rectorrhagia. It does not explain any of the patient's denied symptoms. The patient did not mention nausea, fever, or dyspnea.\",\n  \"reliability\": \"The result is Reliable. There are no reasons for doubt. The patient reported 'naussa', but the system did not recognise it and did not use it. The patient reported 'feevr', but the system did not recognise it and did not use it. The patient denied 'hepatosplenommegaly'. The system understood this as 'hepatosplenomegaly', which may be a misunderstanding.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is anthrax disease. The result is reliable.",
+        "why_this_result": "Anthrax disease explains the patient's skin ulcer, hematochezia, diarrhea, and rectorrhagia. It does not explain any of the patient's denied symptoms. The patient did not mention nausea, fever, or dyspnea.",
+        "reliability": "The result is Reliable. There are no reasons for doubt. The patient reported 'naussa', but the system did not recognise it and did not use it. The patient reported 'feevr', but the system did not recognise it and did not use it. The patient denied 'hepatosplenommegaly'. The system understood this as 'hepatosplenomegaly', which may be a misunderstanding.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.2489836999448016
+    },
+    {
+      "id": "S021",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is lupus erythematosus. The result is reliable.\",\n  \"why_this_result\": \"Lupus erythematosus explains the patient's thrombocytopenia, seizure, fatigue, and low white blood cell count. It does not explain the patient's skin ulcer. The patient did not mention hair loss, rash, or arthritis.\",\n  \"reliability\": \"The result is Reliable. There are no reasons for doubt. The patient reported 'The hair I have lost is not growing back,' but the system did not recognize it and did not use it. The leading disease does not explain the patient's skin ulcer.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is lupus erythematosus. The result is reliable.",
+        "why_this_result": "Lupus erythematosus explains the patient's thrombocytopenia, seizure, fatigue, and low white blood cell count. It does not explain the patient's skin ulcer. The patient did not mention hair loss, rash, or arthritis.",
+        "reliability": "The result is Reliable. There are no reasons for doubt. The patient reported 'The hair I have lost is not growing back,' but the system did not recognize it and did not use it. The leading disease does not explain the patient's skin ulcer.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions."
+      },
+      "problems": [],
+      "seconds": 2.6734575999435037
+    },
+    {
+      "id": "S022",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are African tick-bite fever, Astrakhan spotted fever, Indian tick typhus, Israeli tick typhus, and Far Eastern spotted fever. These diseases cannot be told apart based on the reported symptoms.\",\n  \"why_this_result\": \"The leading diseases explain the patient's maculopapular rash and eschar, but they do not explain the very high fever. The patient did not mention the fever symptom, which is an other symptom of these diseases.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reason for doubt is that only a few symptoms support the leading disease: maculopapular rash, eschar. The leading disease does not explain the patient's very high fever.\",\n  \"alternatives\": \"The alternative disease is scrub typhus, which explains the patient's maculopapular rash and eschar, but does not explain the very high fever. No diseases were ruled out.\",\n  \"next_steps\": \"No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are African tick-bite fever, Astrakhan spotted fever, Indian tick typhus, Israeli tick typhus, and Far Eastern spotted fever. These diseases cannot be told apart based on the reported symptoms.",
+        "why_this_result": "The leading diseases explain the patient's maculopapular rash and eschar, but they do not explain the very high fever. The patient did not mention the fever symptom, which is an other symptom of these diseases.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reason for doubt is that only a few symptoms support the leading disease: maculopapular rash, eschar. The leading disease does not explain the patient's very high fever.",
+        "alternatives": "The alternative disease is scrub typhus, which explains the patient's maculopapular rash and eschar, but does not explain the very high fever. No diseases were ruled out.",
+        "next_steps": "No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.134354299982078
+    },
+    {
+      "id": "S023",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is Omsk hemorrhagic fever, and the result is Reliable. No other diseases were ranked as leading.\",\n  \"why_this_result\": \"Omsk hemorrhagic fever explains hematuria, hemoptysis, cervical lymphadenopathy, and conjunctival suffusion. It does not explain very high fever. The patient did not mention stiff neck, headache, fever, or chills.\",\n  \"reliability\": \"The result is Reliable. There are no reasons for doubt. The patient reported 'my neck feels stiff and difficult to move', but the system did not recognise it and did not use it. The patient reported 'rigors', but the system did not recognise it and did not use it. The leading disease does not explain these symptoms of the patient: very high fever.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is Omsk hemorrhagic fever, and the result is Reliable. No other diseases were ranked as leading.",
+        "why_this_result": "Omsk hemorrhagic fever explains hematuria, hemoptysis, cervical lymphadenopathy, and conjunctival suffusion. It does not explain very high fever. The patient did not mention stiff neck, headache, fever, or chills.",
+        "reliability": "The result is Reliable. There are no reasons for doubt. The patient reported 'my neck feels stiff and difficult to move', but the system did not recognise it and did not use it. The patient reported 'rigors', but the system did not recognise it and did not use it. The leading disease does not explain these symptoms of the patient: very high fever.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.2016425000038
+    },
+    {
+      "id": "S024",
+      "answers": [
+        "{\n  \"summary\": \"Hepatitis A, Hepatitis C, and Hepatitis B are the leading diseases, and they cannot be told apart. The system cannot distinguish between these three.\",\n  \"why_this_result\": \"The leading diseases explain the patient's liver inflammation, loss of appetite, abdominal pain, fever, and acholic stool. None of the patient's symptoms are not explained by these diseases. The patient did not mention joint pain, nausea, jaundice, vomiting, or fatigue.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The system did not recognize the patient's report of 'joint apin', 'nauea', 'bomiting', and 'faitgue'. The patient's report of 'feever' was understood as 'fever', which may be a misunderstanding.\",\n  \"alternatives\": \"Hepatitis E explains the patient's liver inflammation, loss of appetite, abdominal pain, fever, and acholic stool. Epstein-Barr virus hepatitis explains liver inflammation, abdominal pain, and fever, but not loss of appetite or acholic stool. Mumps explains loss of appetite and fever, but not liver inflammation, abdominal pain, or acholic stool.\",\n  \"next_steps\": \"No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "Hepatitis A, Hepatitis C, and Hepatitis B are the leading diseases, and they cannot be told apart. The system cannot distinguish between these three.",
+        "why_this_result": "The leading diseases explain the patient's liver inflammation, loss of appetite, abdominal pain, fever, and acholic stool. None of the patient's symptoms are not explained by these diseases. The patient did not mention joint pain, nausea, jaundice, vomiting, or fatigue.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The system did not recognize the patient's report of 'joint apin', 'nauea', 'bomiting', and 'faitgue'. The patient's report of 'feever' was understood as 'fever', which may be a misunderstanding.",
+        "alternatives": "Hepatitis E explains the patient's liver inflammation, loss of appetite, abdominal pain, fever, and acholic stool. Epstein-Barr virus hepatitis explains liver inflammation, abdominal pain, and fever, but not loss of appetite or acholic stool. Mumps explains loss of appetite and fever, but not liver inflammation, abdominal pain, or acholic stool.",
+        "next_steps": "No further questions are suggested because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.895214700023644
+    },
+    {
+      "id": "S025",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because the system found no leading diseases.\",\n  \"why_this_result\": \"No disease was identified as leading based on the patient's symptoms of arthritis, anorexia, and very high fever.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's reports of 'my head is aching', 'throwing up stomach contents', and 'rigors'.\",\n  \"alternatives\": \"No alternative diseases were identified.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because the system found no leading diseases.",
+        "why_this_result": "No disease was identified as leading based on the patient's symptoms of arthritis, anorexia, and very high fever.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's reports of 'my head is aching', 'throwing up stomach contents', and 'rigors'.",
+        "alternatives": "No alternative diseases were identified.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 2.388322399929166
+    },
+    {
+      "id": "S026",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is penicilliosis, and the result is Reliable. No other disease leads with the same score.\",\n  \"why_this_result\": \"Penicilliosis explains the patient's hepatosplenomegaly, skin lesion, and anemia. It does not explain the very high fever. The patient did not mention weight loss or fever.\",\n  \"reliability\": \"The result is Reliable. The status meaning is that one disease clearly leads, and no check found a reason for doubt. The leading disease does not explain the patient's very high fever.\",\n  \"alternatives\": \"Early congenital syphilis is an alternative disease. It explains the patient's hepatosplenomegaly and skin lesion, but it does not explain the anemia or very high fever. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is penicilliosis, and the result is Reliable. No other disease leads with the same score.",
+        "why_this_result": "Penicilliosis explains the patient's hepatosplenomegaly, skin lesion, and anemia. It does not explain the very high fever. The patient did not mention weight loss or fever.",
+        "reliability": "The result is Reliable. The status meaning is that one disease clearly leads, and no check found a reason for doubt. The leading disease does not explain the patient's very high fever.",
+        "alternatives": "Early congenital syphilis is an alternative disease. It explains the patient's hepatosplenomegaly and skin lesion, but it does not explain the anemia or very high fever. No diseases were ruled out.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.03707179997582
+    },
+    {
+      "id": "S027",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because the patient only reported a very high fever.\",\n  \"why_this_result\": \"No disease was ranked as leading because the patient only reported a very high fever.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. There are no reasons for doubt or remarks to report.\",\n  \"alternatives\": \"No alternative diseases were suggested.\",\n  \"next_steps\": \"The system suggests no further questions because there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because the patient only reported a very high fever.",
+        "why_this_result": "No disease was ranked as leading because the patient only reported a very high fever.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. There are no reasons for doubt or remarks to report.",
+        "alternatives": "No alternative diseases were suggested.",
+        "next_steps": "The system suggests no further questions because there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 1.9866805999772623
+    },
+    {
+      "id": "S028",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is bulbospinal polio, and the result is Reliable. No other disease leads.\",\n  \"why_this_result\": \"Bulbospinal polio explains the patient's paralysis, dysphagia, and breathing problems. It does not explain any of the patient's denied symptoms. The patient did not mention hind limb paralysis, which is an other symptom of bulbospinal polio.\",\n  \"reliability\": \"The result is Reliable. One disease clearly leads, and no check found a reason for doubt.\",\n  \"alternatives\": \"Rabies is an alternative disease. It explains the patient's paralysis and dysphagia, but it does not explain breathing problems. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is bulbospinal polio, and the result is Reliable. No other disease leads.",
+        "why_this_result": "Bulbospinal polio explains the patient's paralysis, dysphagia, and breathing problems. It does not explain any of the patient's denied symptoms. The patient did not mention hind limb paralysis, which is an other symptom of bulbospinal polio.",
+        "reliability": "The result is Reliable. One disease clearly leads, and no check found a reason for doubt.",
+        "alternatives": "Rabies is an alternative disease. It explains the patient's paralysis and dysphagia, but it does not explain breathing problems. No diseases were ruled out.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 2.7321835999609903
+    },
+    {
+      "id": "S029",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or not explained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions because there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or not explained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions because there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 1.9589299000799656
+    },
+    {
+      "id": "S030",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are COVID-19 and pneumocystosis, which cannot be told apart. Both diseases share the top score based on the reported symptoms.\",\n  \"why_this_result\": \"COVID-19 explains the patient's fever, cough, and dyspnea. It does not explain any other symptoms, and the patient did not mention any other symptoms.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. There are no reasons for doubt or remarks to report.\",\n  \"alternatives\": \"Bird fancier's lung, bronchiolitis, and pleural empyema are alternatives. All of these diseases explain the patient's fever, cough, and dyspnea, and none of them are ruled out.\",\n  \"next_steps\": \"The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are COVID-19 and pneumocystosis, which cannot be told apart. Both diseases share the top score based on the reported symptoms.",
+        "why_this_result": "COVID-19 explains the patient's fever, cough, and dyspnea. It does not explain any other symptoms, and the patient did not mention any other symptoms.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. There are no reasons for doubt or remarks to report.",
+        "alternatives": "Bird fancier's lung, bronchiolitis, and pleural empyema are alternatives. All of these diseases explain the patient's fever, cough, and dyspnea, and none of them are ruled out.",
+        "next_steps": "The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 3.3857090999372303
+    },
+    {
+      "id": "S031",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are jejunoileitis, balantidiasis, and campylobacteriosis, which cannot be told apart. The system cannot distinguish between these three based on the reported symptoms.\",\n  \"why_this_result\": \"Jejunoileitis explains the patient's abdominal cramp, abdominal pain, and diarrhea. It does not explain any other symptoms, and the patient did not mention the symptom cramp.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The system did not recognize the patient's report of 'feevr' and did not use it. Additionally, the system did not recognize the patient's denial of 'ccramp' and did not use it.\",\n  \"alternatives\": \"Cystoisosporiasis explains abdominal cramp and diarrhea, but not abdominal pain. Trichuriasis explains abdominal pain and diarrhea, but not abdominal cramp. Heterophyiasis explains abdominal pain and diarrhea, but not abdominal cramp.\",\n  \"next_steps\": \"Ask about cramp because only jejunoileitis has these symptoms among jejunoileitis, balantidiasis, campylobacteriosis. Ask about nausea because only balantidiasis has these symptoms among jejunoileitis, balantidiasis, campylobacteriosis. Ask about fever because only campylobacteriosis has these symptoms among jejunoileitis, balantidiasis, campylobacteriosis.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are jejunoileitis, balantidiasis, and campylobacteriosis, which cannot be told apart. The system cannot distinguish between these three based on the reported symptoms.",
+        "why_this_result": "Jejunoileitis explains the patient's abdominal cramp, abdominal pain, and diarrhea. It does not explain any other symptoms, and the patient did not mention the symptom cramp.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The system did not recognize the patient's report of 'feevr' and did not use it. Additionally, the system did not recognize the patient's denial of 'ccramp' and did not use it.",
+        "alternatives": "Cystoisosporiasis explains abdominal cramp and diarrhea, but not abdominal pain. Trichuriasis explains abdominal pain and diarrhea, but not abdominal cramp. Heterophyiasis explains abdominal pain and diarrhea, but not abdominal cramp.",
+        "next_steps": "Ask about cramp because only jejunoileitis has these symptoms among jejunoileitis, balantidiasis, campylobacteriosis. Ask about nausea because only balantidiasis has these symptoms among jejunoileitis, balantidiasis, campylobacteriosis. Ask about fever because only campylobacteriosis has these symptoms among jejunoileitis, balantidiasis, campylobacteriosis."
+      },
+      "problems": [],
+      "seconds": 5.030816199956462
+    },
+    {
+      "id": "S032",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is scurvy. The result is reliable.\",\n  \"why_this_result\": \"Scurvy explains the patient's weakness, anemia, fatigue, and corkscrew hair. It does not explain the papular rash. The patient did not mention petechiae or poor wound healing.\",\n  \"reliability\": \"The result is Reliable. There are no reasons for doubt. The patient reported 'petechial rash', which the system understood as 'papular rash', which may be a misunderstanding. The leading disease does not explain the patient's papular rash.\",\n  \"alternatives\": \"Riboflavin deficiency explains anemia and fatigue but not weakness, papular rash, or corkscrew hair. Sinusitis explains weakness and fatigue but not anemia, papular rash, or corkscrew hair. Brucellosis explains weakness and fatigue but not anemia, papular rash, or corkscrew hair.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is scurvy. The result is reliable.",
+        "why_this_result": "Scurvy explains the patient's weakness, anemia, fatigue, and corkscrew hair. It does not explain the papular rash. The patient did not mention petechiae or poor wound healing.",
+        "reliability": "The result is Reliable. There are no reasons for doubt. The patient reported 'petechial rash', which the system understood as 'papular rash', which may be a misunderstanding. The leading disease does not explain the patient's papular rash.",
+        "alternatives": "Riboflavin deficiency explains anemia and fatigue but not weakness, papular rash, or corkscrew hair. Sinusitis explains weakness and fatigue but not anemia, papular rash, or corkscrew hair. Brucellosis explains weakness and fatigue but not anemia, papular rash, or corkscrew hair.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.4519777999958023
+    },
+    {
+      "id": "S033",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is onchocerciasis, and the result is uncertain. No other diseases were ranked as leading.\",\n  \"why_this_result\": \"Onchocerciasis explains the patient's eczema and lymphadenopathy. The patient did not mention blindness, itching, or enlargement of lymph nodes.\",\n  \"reliability\": \"The result is uncertain because only a few symptoms support the leading disease: eczema, lymphadenopathy. The patient reported 'blindnss', but the system did not recognise it and did not use it. The patient reported 'itfhing', but the system did not recognise it and did not use it.\",\n  \"alternatives\": \"There are no alternative diseases listed.\",\n  \"next_steps\": \"Ask about blindness, enlargement of lymph nodes, and itching because these are symptoms of onchocerciasis that were not reported.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is onchocerciasis, and the result is uncertain. No other diseases were ranked as leading.",
+        "why_this_result": "Onchocerciasis explains the patient's eczema and lymphadenopathy. The patient did not mention blindness, itching, or enlargement of lymph nodes.",
+        "reliability": "The result is uncertain because only a few symptoms support the leading disease: eczema, lymphadenopathy. The patient reported 'blindnss', but the system did not recognise it and did not use it. The patient reported 'itfhing', but the system did not recognise it and did not use it.",
+        "alternatives": "There are no alternative diseases listed.",
+        "next_steps": "Ask about blindness, enlargement of lymph nodes, and itching because these are symptoms of onchocerciasis that were not reported."
+      },
+      "problems": [],
+      "seconds": 3.0894368999870494
+    },
+    {
+      "id": "S034",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is American histoplasmosis. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"American histoplasmosis explains the patient's loss of appetite, headache, and muscle pain. It does not explain any of the patient's denied symptoms. The patient did not mention any other symptoms associated with this disease.\",\n  \"reliability\": \"The result is uncertain. The reason for doubt is that the leading disease is only slightly ahead of histoplasmosis. There are no remarks to add.\",\n  \"alternatives\": \"Histoplasmosis explains the patient's loss of appetite, headache, and muscle pain. Mumps explains the patient's loss of appetite and headache, but not muscle pain. Yellow fever explains the patient's loss of appetite, headache, and muscle pain.\",\n  \"next_steps\": \"Ask about cough because only histoplasmosis has these symptoms among American histoplasmosis and histoplasmosis. The answer would change the assessment of the leading disease.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is American histoplasmosis. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "American histoplasmosis explains the patient's loss of appetite, headache, and muscle pain. It does not explain any of the patient's denied symptoms. The patient did not mention any other symptoms associated with this disease.",
+        "reliability": "The result is uncertain. The reason for doubt is that the leading disease is only slightly ahead of histoplasmosis. There are no remarks to add.",
+        "alternatives": "Histoplasmosis explains the patient's loss of appetite, headache, and muscle pain. Mumps explains the patient's loss of appetite and headache, but not muscle pain. Yellow fever explains the patient's loss of appetite, headache, and muscle pain.",
+        "next_steps": "Ask about cough because only histoplasmosis has these symptoms among American histoplasmosis and histoplasmosis. The answer would change the assessment of the leading disease."
+      },
+      "problems": [],
+      "seconds": 3.6040642000734806
+    },
+    {
+      "id": "S035",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No leading disease was identified. The patient has reported inability to swallow, chest pain, and very high fever, but no disease was ranked first.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of 'my body weight has gone down' and did not use it.\",\n  \"alternatives\": \"No alternative diseases were suggested. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No leading disease was identified. The patient has reported inability to swallow, chest pain, and very high fever, but no disease was ranked first.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of 'my body weight has gone down' and did not use it.",
+        "alternatives": "No alternative diseases were suggested. No diseases were ruled out.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 2.4521238000597805
+    },
+    {
+      "id": "S036",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is factor VII deficiency. The result is reliable.\",\n  \"why_this_result\": \"Factor VII deficiency explains the patient's bleeding, epistaxis, and menorrhagia. It does not explain any of the patient's denied symptoms. The patient did not mention gum bleeding, which is another symptom of factor VII deficiency.\",\n  \"reliability\": \"The result is reliable because one disease clearly leads and no check found a reason for doubt. The patient denied 'abnormal scar formation', which the system understood as 'abnormal scar formation', which may be a misunderstanding.\",\n  \"alternatives\": \"Venezuelan hemorrhagic fever explains the patient's bleeding, epistaxis, and menorrhagia. Dengue shock syndrome explains the patient's bleeding and epistaxis, but not menorrhagia. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is factor VII deficiency. The result is reliable.",
+        "why_this_result": "Factor VII deficiency explains the patient's bleeding, epistaxis, and menorrhagia. It does not explain any of the patient's denied symptoms. The patient did not mention gum bleeding, which is another symptom of factor VII deficiency.",
+        "reliability": "The result is reliable because one disease clearly leads and no check found a reason for doubt. The patient denied 'abnormal scar formation', which the system understood as 'abnormal scar formation', which may be a misunderstanding.",
+        "alternatives": "Venezuelan hemorrhagic fever explains the patient's bleeding, epistaxis, and menorrhagia. Dengue shock syndrome explains the patient's bleeding and epistaxis, but not menorrhagia. No diseases were ruled out.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.181288899970241
+    },
+    {
+      "id": "S037",
+      "answers": [
+        "{\n  \"summary\": \"Japanese encephalitis and St. Louis encephalitis are the leading diseases and cannot be told apart. The system cannot distinguish between these two.\",\n  \"why_this_result\": \"Japanese encephalitis explains the patient's stupor, convulsion, and coma, but it does not explain abnormal involuntary movement. The patient did not mention confusion, disorientation, tremor, stiff neck, headache, spastic paralysis, or high fever.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The system did not recognize the patient's reports of feeling confused, being unsure of location or day, having a stiff neck, experiencing a headache, or having a high body temperature.\",\n  \"alternatives\": \"There are no alternative diseases listed in this result.\",\n  \"next_steps\": \"The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "Japanese encephalitis and St. Louis encephalitis are the leading diseases and cannot be told apart. The system cannot distinguish between these two.",
+        "why_this_result": "Japanese encephalitis explains the patient's stupor, convulsion, and coma, but it does not explain abnormal involuntary movement. The patient did not mention confusion, disorientation, tremor, stiff neck, headache, spastic paralysis, or high fever.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The system did not recognize the patient's reports of feeling confused, being unsure of location or day, having a stiff neck, experiencing a headache, or having a high body temperature.",
+        "alternatives": "There are no alternative diseases listed in this result.",
+        "next_steps": "The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 3.379088500048965
+    },
+    {
+      "id": "S038",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is Chapare hemorrhagic fever. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"Chapare hemorrhagic fever explains the patient's bleeding and muscle pain. It does not explain the earache. The patient did not mention joint pain, shock, headache, or vomiting.\",\n  \"reliability\": \"The result is uncertain. The reasons for doubt include that Lujo hemorrhagic fever would rank above the leading disease if the patient's denial of 'thrombocytopeni' was a misunderstanding. Additionally, the leading disease is only slightly ahead of dengue disease, and only a few symptoms support the leading disease: bleeding and muscle pain. The patient reported 'hsock' and 'ovmiting', but the system did not recognize them and did not use them. The leading disease does not explain the patient's earache.\",\n  \"alternatives\": \"Dengue disease explains the patient's bleeding and muscle pain, but not the earache. Yellow fever also explains the patient's bleeding and muscle pain, but not the earache. Lujo hemorrhagic fever was ruled out because the patient denied 'thrombocytopeni', which the system understood as 'thrombocytopenia', which may be a misunderstanding.\",\n  \"next_steps\": \"Ask about thrombocytopeni because if this symptom is present, Lujo hemorrhagic fever would rank first. Ask about headache, joint pain, shock, and vomiting because these are symptoms of Chapare hemorrhagic fever that were not reported. Ask about bone pain, fever, rash, and severe headache because only dengue disease has these symptoms among Chapare hemorrhagic fever, dengue disease.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is Chapare hemorrhagic fever. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "Chapare hemorrhagic fever explains the patient's bleeding and muscle pain. It does not explain the earache. The patient did not mention joint pain, shock, headache, or vomiting.",
+        "reliability": "The result is uncertain. The reasons for doubt include that Lujo hemorrhagic fever would rank above the leading disease if the patient's denial of 'thrombocytopeni' was a misunderstanding. Additionally, the leading disease is only slightly ahead of dengue disease, and only a few symptoms support the leading disease: bleeding and muscle pain. The patient reported 'hsock' and 'ovmiting', but the system did not recognize them and did not use them. The leading disease does not explain the patient's earache.",
+        "alternatives": "Dengue disease explains the patient's bleeding and muscle pain, but not the earache. Yellow fever also explains the patient's bleeding and muscle pain, but not the earache. Lujo hemorrhagic fever was ruled out because the patient denied 'thrombocytopeni', which the system understood as 'thrombocytopenia', which may be a misunderstanding.",
+        "next_steps": "Ask about thrombocytopeni because if this symptom is present, Lujo hemorrhagic fever would rank first. Ask about headache, joint pain, shock, and vomiting because these are symptoms of Chapare hemorrhagic fever that were not reported. Ask about bone pain, fever, rash, and severe headache because only dengue disease has these symptoms among Chapare hemorrhagic fever, dengue disease."
+      },
+      "problems": [],
+      "seconds": 5.680767099955119
+    },
+    {
+      "id": "S039",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further question because there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further question because there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 1.9905529000097886
+    },
+    {
+      "id": "S040",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is postpoliomyelitis syndrome. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"Postpoliomyelitis syndrome explains muscle weakness and breathing problems. It does not explain severe myalgia. The patient did not mention sleep apnea or muscle pain.\",\n  \"reliability\": \"The result is uncertain. The reason for doubt is that only a few symptoms support the leading disease: muscle weakness, breathing problems. The leading disease does not explain the patient's symptom of severe myalgia.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"Ask about muscle pain and sleep apnea because these are symptoms of postpoliomyelitis syndrome that were not reported. An answer to these questions would change the assessment.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is postpoliomyelitis syndrome. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "Postpoliomyelitis syndrome explains muscle weakness and breathing problems. It does not explain severe myalgia. The patient did not mention sleep apnea or muscle pain.",
+        "reliability": "The result is uncertain. The reason for doubt is that only a few symptoms support the leading disease: muscle weakness, breathing problems. The leading disease does not explain the patient's symptom of severe myalgia.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "Ask about muscle pain and sleep apnea because these are symptoms of postpoliomyelitis syndrome that were not reported. An answer to these questions would change the assessment."
+      },
+      "problems": [],
+      "seconds": 2.783218700089492
+    },
+    {
+      "id": "S041",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is oesophagostomiasis, and the result is Reliable. No other diseases are suggested.\",\n  \"why_this_result\": \"Oesophagostomiasis explains the patient's skin lesion, abdominal tenderness, and right lower quadrant abdominal tenderness. The patient did not mention low-grade fever, which is another symptom of this disease.\",\n  \"reliability\": \"The result is Reliable because one disease clearly leads and no check found a reason for doubt. The patient reported 'right lower quadrant abdominal enderness', which the system understood as 'right lower quadrant abdominal tenderness', which may be a misunderstanding.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is oesophagostomiasis, and the result is Reliable. No other diseases are suggested.",
+        "why_this_result": "Oesophagostomiasis explains the patient's skin lesion, abdominal tenderness, and right lower quadrant abdominal tenderness. The patient did not mention low-grade fever, which is another symptom of this disease.",
+        "reliability": "The result is Reliable because one disease clearly leads and no check found a reason for doubt. The patient reported 'right lower quadrant abdominal enderness', which the system understood as 'right lower quadrant abdominal tenderness', which may be a misunderstanding.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions."
+      },
+      "problems": [],
+      "seconds": 2.6749037000117823
+    },
+    {
+      "id": "S042",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because there are no leading diseases identified.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's denial of 'esplenomegaly' as 'hepatosplenomegaly', which may be a misunderstanding.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask the patient.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because there are no leading diseases identified.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's denial of 'esplenomegaly' as 'hepatosplenomegaly', which may be a misunderstanding.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask the patient."
+      },
+      "problems": [],
+      "seconds": 2.37869290006347
+    },
+    {
+      "id": "S043",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because there are no leading diseases identified.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of making a sudden hacking sound when air bursts out of the lungs.\",\n  \"alternatives\": \"No alternative diseases were provided for comparison.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask the patient.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because there are no leading diseases identified.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system did not recognize the patient's report of making a sudden hacking sound when air bursts out of the lungs.",
+        "alternatives": "No alternative diseases were provided for comparison.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask the patient."
+      },
+      "problems": [],
+      "seconds": 2.259965299977921
+    },
+    {
+      "id": "S044",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are louse-borne relapsing fever and tick-borne relapsing fever, which cannot be told apart. Both diseases share the top score.\",\n  \"why_this_result\": \"Louse-borne relapsing fever explains hepatosplenomegaly, tachycardia, and relapsing fever. It does not explain lymph gland swelling and rapid respiration. The patient did not mention enlargement of lymph nodes, tachypnea, or lymphadenopathy.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The leading disease does not explain lymph gland swelling and rapid respiration.\",\n  \"alternatives\": \"There are no alternative diseases listed.\",\n  \"next_steps\": \"The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are louse-borne relapsing fever and tick-borne relapsing fever, which cannot be told apart. Both diseases share the top score.",
+        "why_this_result": "Louse-borne relapsing fever explains hepatosplenomegaly, tachycardia, and relapsing fever. It does not explain lymph gland swelling and rapid respiration. The patient did not mention enlargement of lymph nodes, tachypnea, or lymphadenopathy.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The leading disease does not explain lymph gland swelling and rapid respiration.",
+        "alternatives": "There are no alternative diseases listed.",
+        "next_steps": "The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 3.1371982999844477
+    },
+    {
+      "id": "S045",
+      "answers": [
+        "{\n  \"summary\": \"Asthma is the leading disease, and the result is uncertain. No other disease is ranked higher.\",\n  \"why_this_result\": \"Asthma explains the patient's cough, dyspnea, airway stenosis, chronic inflammation, and chest tightness. The patient did not mention inflammation or wheezing.\",\n  \"reliability\": \"The result is uncertain because the patient denied 'tacjypnea', but the system did not recognize it and did not use it. If it had been recognized, no disease would have been suggested. The patient reported 'inlammation', but the system did not recognize it and did not use it.\",\n  \"alternatives\": \"Bronchitis explains the patient's cough, dyspnea, and chest tightness, but not airway stenosis or chronic inflammation. Allergic asthma also explains the patient's cough, dyspnea, and chest tightness, but not airway stenosis or chronic inflammation. COVID-19 explains the patient's cough and dyspnea, but not airway stenosis, chronic inflammation, or chest tightness.\",\n  \"next_steps\": \"Ask about inflammation and wheezing because these are symptoms of asthma that were not reported. These answers would help clarify the diagnosis.\"\n}"
+      ],
+      "text": {
+        "summary": "Asthma is the leading disease, and the result is uncertain. No other disease is ranked higher.",
+        "why_this_result": "Asthma explains the patient's cough, dyspnea, airway stenosis, chronic inflammation, and chest tightness. The patient did not mention inflammation or wheezing.",
+        "reliability": "The result is uncertain because the patient denied 'tacjypnea', but the system did not recognize it and did not use it. If it had been recognized, no disease would have been suggested. The patient reported 'inlammation', but the system did not recognize it and did not use it.",
+        "alternatives": "Bronchitis explains the patient's cough, dyspnea, and chest tightness, but not airway stenosis or chronic inflammation. Allergic asthma also explains the patient's cough, dyspnea, and chest tightness, but not airway stenosis or chronic inflammation. COVID-19 explains the patient's cough and dyspnea, but not airway stenosis, chronic inflammation, or chest tightness.",
+        "next_steps": "Ask about inflammation and wheezing because these are symptoms of asthma that were not reported. These answers would help clarify the diagnosis."
+      },
+      "problems": [],
+      "seconds": 4.15794010006357
+    },
+    {
+      "id": "S046",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is sympathetic ophthalmia. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"Sympathetic ophthalmia explains the patient's pain and photophobia, but it does not explain inflammation. The patient did not mention any other symptoms of sympathetic ophthalmia.\",\n  \"reliability\": \"The result is uncertain. The reasons for doubt are that the leading disease is only slightly ahead of episcleritis periodica fugax, and only a few symptoms support the leading disease: pain, photophobia. The leading disease does not explain the patient's inflammation.\",\n  \"alternatives\": \"Episcleritis periodica fugax explains inflammation, pain, and photophobia. Brawny scleritis explains pain and photophobia, but not inflammation. Scleroperikeratitis explains inflammation, pain, and photophobia.\",\n  \"next_steps\": \"Ask about a bloodshot eye because only episcleritis periodica fugax has these symptoms among sympathetic ophthalmia, episcleritis periodica fugax.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is sympathetic ophthalmia. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "Sympathetic ophthalmia explains the patient's pain and photophobia, but it does not explain inflammation. The patient did not mention any other symptoms of sympathetic ophthalmia.",
+        "reliability": "The result is uncertain. The reasons for doubt are that the leading disease is only slightly ahead of episcleritis periodica fugax, and only a few symptoms support the leading disease: pain, photophobia. The leading disease does not explain the patient's inflammation.",
+        "alternatives": "Episcleritis periodica fugax explains inflammation, pain, and photophobia. Brawny scleritis explains pain and photophobia, but not inflammation. Scleroperikeratitis explains inflammation, pain, and photophobia.",
+        "next_steps": "Ask about a bloodshot eye because only episcleritis periodica fugax has these symptoms among sympathetic ophthalmia, episcleritis periodica fugax."
+      },
+      "problems": [],
+      "seconds": 3.6758887000614777
+    },
+    {
+      "id": "S047",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is sinusitis. The result is reliable.\",\n  \"why_this_result\": \"Sinusitis explains the patient's weakness, congestion, fever, cough, and fatigue. It does not explain any of the patient's symptoms, and the patient did not mention any other symptoms.\",\n  \"reliability\": \"The result is reliable because one disease clearly leads and no check found a reason for doubt. There are no reasons for doubt to report.\",\n  \"alternatives\": \"Cogan syndrome explains fever and fatigue, but not weakness, congestion, or cough. Bagassosis explains weakness and cough, but not congestion, fever, or fatigue. Brucellosis explains weakness, fever, and fatigue, but not congestion or cough.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is sinusitis. The result is reliable.",
+        "why_this_result": "Sinusitis explains the patient's weakness, congestion, fever, cough, and fatigue. It does not explain any of the patient's symptoms, and the patient did not mention any other symptoms.",
+        "reliability": "The result is reliable because one disease clearly leads and no check found a reason for doubt. There are no reasons for doubt to report.",
+        "alternatives": "Cogan syndrome explains fever and fatigue, but not weakness, congestion, or cough. Bagassosis explains weakness and cough, but not congestion, fever, or fatigue. Brucellosis explains weakness, fever, and fatigue, but not congestion or cough.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 2.9022651000414044
+    },
+    {
+      "id": "S048",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because there are no leading diseases identified.\",\n  \"why_this_result\": \"No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's denial of 'esplenomegaly' as 'hepatosplenomegaly', which may be a misunderstanding.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask the patient.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because there are no leading diseases identified.",
+        "why_this_result": "No disease was ranked as leading, so there are no symptoms explained or unexplained by a leading disease.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's denial of 'esplenomegaly' as 'hepatosplenomegaly', which may be a misunderstanding.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask the patient."
+      },
+      "problems": [],
+      "seconds": 2.422761599998921
+    },
+    {
+      "id": "S049",
+      "answers": [
+        "{\n  \"summary\": \"Murray Valley encephalitis is the leading disease, and the result is uncertain. The system cannot distinguish between Murray Valley encephalitis and dry beriberi.\",\n  \"why_this_result\": \"Murray Valley encephalitis explains the patient's confusion, fever, and vomiting. It does not explain any other symptoms the patient has. The patient did not mention drowsiness, weakness, nausea, or headache.\",\n  \"reliability\": \"The result is uncertain because the patient reported 'dtiff neck', which the system did not recognize and use. If it had been recognized, Powassan encephalitis would rank first. The patient reported 'headaceh', which the system did not recognize and use. If it had been recognized, Kunjin encephalitis would rank first. The patient reported 'cmoa', which the system did not recognize and use. If it had been recognized, Powassan encephalitis would rank first. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding. If it was misunderstood, dry beriberi would rank first. The leading disease is only slightly ahead of dry beriberi.\",\n  \"alternatives\": \"Dry beriberi explains confusion and vomiting, but not fever. Appendicitis explains fever and vomiting, but not confusion. Kunjin encephalitis explains confusion and fever, but not vomiting. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about drowsiness, headache, nausea, and weakness because these are symptoms of Murray Valley encephalitis that were not reported. Ask about abnormality of gait and dysarthria because only dry beriberi has these symptoms among Murray Valley encephalitis, dry beriberi.\"\n}"
+      ],
+      "text": {
+        "summary": "Murray Valley encephalitis is the leading disease, and the result is uncertain. The system cannot distinguish between Murray Valley encephalitis and dry beriberi.",
+        "why_this_result": "Murray Valley encephalitis explains the patient's confusion, fever, and vomiting. It does not explain any other symptoms the patient has. The patient did not mention drowsiness, weakness, nausea, or headache.",
+        "reliability": "The result is uncertain because the patient reported 'dtiff neck', which the system did not recognize and use. If it had been recognized, Powassan encephalitis would rank first. The patient reported 'headaceh', which the system did not recognize and use. If it had been recognized, Kunjin encephalitis would rank first. The patient reported 'cmoa', which the system did not recognize and use. If it had been recognized, Powassan encephalitis would rank first. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding. If it was misunderstood, dry beriberi would rank first. The leading disease is only slightly ahead of dry beriberi.",
+        "alternatives": "Dry beriberi explains confusion and vomiting, but not fever. Appendicitis explains fever and vomiting, but not confusion. Kunjin encephalitis explains confusion and fever, but not vomiting. No diseases were ruled out.",
+        "next_steps": "Ask about drowsiness, headache, nausea, and weakness because these are symptoms of Murray Valley encephalitis that were not reported. Ask about abnormality of gait and dysarthria because only dry beriberi has these symptoms among Murray Valley encephalitis, dry beriberi."
+      },
+      "problems": [],
+      "seconds": 5.512103999964893
+    },
+    {
+      "id": "S050",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is respiratory syncytial virus infectious disease. The result is reliable.\",\n  \"why_this_result\": \"Respiratory syncytial virus infectious disease explains the patient's rhinorrhea, wheezing, and fever. It does not explain any of the patient's denied symptoms. The patient did not mention a cough, which is an other symptom of this disease.\",\n  \"reliability\": \"The result is reliable because one disease clearly leads and no check found a reason for doubt. The patient denied 'allrrgic reaction', but the system did not recognize it and did not use it. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding.\",\n  \"alternatives\": \"Allergic bronchopulmonary aspergillosis explains wheezing and fever, but not rhinorrhea. Bronchiolitis explains wheezing and fever, but not rhinorrhea. Cork-handlers' disease explains wheezing and fever, but not rhinorrhea.\",\n  \"next_steps\": \"The system suggests no further question.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is respiratory syncytial virus infectious disease. The result is reliable.",
+        "why_this_result": "Respiratory syncytial virus infectious disease explains the patient's rhinorrhea, wheezing, and fever. It does not explain any of the patient's denied symptoms. The patient did not mention a cough, which is an other symptom of this disease.",
+        "reliability": "The result is reliable because one disease clearly leads and no check found a reason for doubt. The patient denied 'allrrgic reaction', but the system did not recognize it and did not use it. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding.",
+        "alternatives": "Allergic bronchopulmonary aspergillosis explains wheezing and fever, but not rhinorrhea. Bronchiolitis explains wheezing and fever, but not rhinorrhea. Cork-handlers' disease explains wheezing and fever, but not rhinorrhea.",
+        "next_steps": "The system suggests no further question."
+      },
+      "problems": [],
+      "seconds": 3.7007250000024214
+    },
+    {
+      "id": "S051",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is paratyphoid fever, and the result is uncertain. No other disease leads the ranking.\",\n  \"why_this_result\": \"Paratyphoid fever explains hepatosplenomegaly, anorexia, and malaise. It does not explain hyperalgesia or very high fever. The patient did not mention bradycardia, abdominal pain, headache, fever, cough, or constipation.\",\n  \"reliability\": \"The result is uncertain because Brucella melitensis brucellosis would rank above the leading disease, but it was ruled out because the patient denied 'back pain'. The system understood this as 'backache', which may be a misunderstanding. The patient reported 'my belly hurts', but the system did not recognise it and did not use it. The patient reported 'I make a sudden hacking sound when air bursts out of my lungs.', but the system did not recognise it and did not use it. The patient reported 'difficulty passing stools with constipation', but the system did not recognise it and did not use it. The patient reported 'cephalalgia'. The system understood this as 'hyperalgesia', which may be a misunderstanding. The leading disease does not explain these symptoms of the patient: hyperalgesia, very high fever.\",\n  \"alternatives\": \"Toxocariasis explains hepatosplenomegaly and anorexia, but not hyperalgesia, very high fever, or malaise. Toxoplasmosis explains hepatosplenomegaly and malaise, but not hyperalgesia, anorexia, or very high fever. Western equine encephalitis explains anorexia and malaise, but not hepatosplenomegaly, hyperalgesia, or very high fever. Brucella melitensis brucellosis was ruled out because the patient denied 'back pain'. The system understood this as 'backache', which may be a misunderstanding.\",\n  \"next_steps\": \"Ask about back pain because if this symptom is present, Brucella melitensis brucellosis would rank first. Ask about abdominal pain, bradycardia, constipation, cough, and fever because these symptoms of paratyphoid fever were not reported.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is paratyphoid fever, and the result is uncertain. No other disease leads the ranking.",
+        "why_this_result": "Paratyphoid fever explains hepatosplenomegaly, anorexia, and malaise. It does not explain hyperalgesia or very high fever. The patient did not mention bradycardia, abdominal pain, headache, fever, cough, or constipation.",
+        "reliability": "The result is uncertain because Brucella melitensis brucellosis would rank above the leading disease, but it was ruled out because the patient denied 'back pain'. The system understood this as 'backache', which may be a misunderstanding. The patient reported 'my belly hurts', but the system did not recognise it and did not use it. The patient reported 'I make a sudden hacking sound when air bursts out of my lungs.', but the system did not recognise it and did not use it. The patient reported 'difficulty passing stools with constipation', but the system did not recognise it and did not use it. The patient reported 'cephalalgia'. The system understood this as 'hyperalgesia', which may be a misunderstanding. The leading disease does not explain these symptoms of the patient: hyperalgesia, very high fever.",
+        "alternatives": "Toxocariasis explains hepatosplenomegaly and anorexia, but not hyperalgesia, very high fever, or malaise. Toxoplasmosis explains hepatosplenomegaly and malaise, but not hyperalgesia, anorexia, or very high fever. Western equine encephalitis explains anorexia and malaise, but not hepatosplenomegaly, hyperalgesia, or very high fever. Brucella melitensis brucellosis was ruled out because the patient denied 'back pain'. The system understood this as 'backache', which may be a misunderstanding.",
+        "next_steps": "Ask about back pain because if this symptom is present, Brucella melitensis brucellosis would rank first. Ask about abdominal pain, bradycardia, constipation, cough, and fever because these symptoms of paratyphoid fever were not reported."
+      },
+      "problems": [],
+      "seconds": 7.1499880000483245
+    },
+    {
+      "id": "S052",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No leading disease was identified. The patient reported limb weakness and progressive weakness, but no disease was ranked as leading.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's report of 'umscle weakness' as 'limb weakness', which may be a misunderstanding.\",\n  \"alternatives\": \"No alternative diseases were identified.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No leading disease was identified. The patient reported limb weakness and progressive weakness, but no disease was ranked as leading.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's report of 'umscle weakness' as 'limb weakness', which may be a misunderstanding.",
+        "alternatives": "No alternative diseases were identified.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 2.377701900084503
+    },
+    {
+      "id": "S053",
+      "answers": [
+        "{\n  \"summary\": \"The leading diseases are African tick-bite fever, Astrakhan spotted fever, Indian tick typhus, Israeli tick typhus, and Far Eastern spotted fever. These diseases cannot be told apart based on the reported symptoms.\",\n  \"why_this_result\": \"The leading diseases explain the patient's maculopapular rash and eschar. They do not explain any other symptoms the patient has. The patient did not mention fever, which is a symptom of these diseases.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the patient denying 'esplenomegaly', which the system understood as 'hepatosplenomegaly', and the fact that only a few symptoms support the leading diseases: maculopapular rash and eschar.\",\n  \"alternatives\": \"The alternative disease is scrub typhus, which explains the patient's maculopapular rash and eschar. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further question because the tied diseases have identical symptom lists in the system, and no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading diseases are African tick-bite fever, Astrakhan spotted fever, Indian tick typhus, Israeli tick typhus, and Far Eastern spotted fever. These diseases cannot be told apart based on the reported symptoms.",
+        "why_this_result": "The leading diseases explain the patient's maculopapular rash and eschar. They do not explain any other symptoms the patient has. The patient did not mention fever, which is a symptom of these diseases.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score and the reported symptoms cannot tell them apart. The reasons for doubt include the patient denying 'esplenomegaly', which the system understood as 'hepatosplenomegaly', and the fact that only a few symptoms support the leading diseases: maculopapular rash and eschar.",
+        "alternatives": "The alternative disease is scrub typhus, which explains the patient's maculopapular rash and eschar. No diseases were ruled out.",
+        "next_steps": "The system suggests no further question because the tied diseases have identical symptom lists in the system, and no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 4.182156600058079
+    },
+    {
+      "id": "S054",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is tinea manuum. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"Tinea manuum explains the patient's paresthesia and skin desquamation. It does not explain any other symptoms the patient has. The patient did not mention itching, which is a symptom of tinea manuum.\",\n  \"reliability\": \"The result is uncertain. The reasons for doubt are that the patient reported 'esema', which the system did not recognize and did not use; if it had been recognized, irritant dermatitis would rank first. Additionally, the leading disease is only slightly ahead of irritant dermatitis, and only a few symptoms support the leading disease: paresthesia, skin desquamation.\",\n  \"alternatives\": \"Irritant dermatitis is an alternative that explains the patient's paresthesia and skin desquamation. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about itching because these symptoms of tinea manuum were not reported. Ask about edema and pain because only irritant dermatitis has these symptoms among tinea manuum, irritant dermatitis.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is tinea manuum. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "Tinea manuum explains the patient's paresthesia and skin desquamation. It does not explain any other symptoms the patient has. The patient did not mention itching, which is a symptom of tinea manuum.",
+        "reliability": "The result is uncertain. The reasons for doubt are that the patient reported 'esema', which the system did not recognize and did not use; if it had been recognized, irritant dermatitis would rank first. Additionally, the leading disease is only slightly ahead of irritant dermatitis, and only a few symptoms support the leading disease: paresthesia, skin desquamation.",
+        "alternatives": "Irritant dermatitis is an alternative that explains the patient's paresthesia and skin desquamation. No diseases were ruled out.",
+        "next_steps": "Ask about itching because these symptoms of tinea manuum were not reported. Ask about edema and pain because only irritant dermatitis has these symptoms among tinea manuum, irritant dermatitis."
+      },
+      "problems": [],
+      "seconds": 3.9662585000041872
+    },
+    {
+      "id": "S055",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"The leading disease is not specified as there are no diseases ranked.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The reason for doubt is that the patient reported 'umscle weakness', which the system understood as 'limb weakness', which may be a misunderstanding.\",\n  \"alternatives\": \"There are no alternative diseases to report.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "The leading disease is not specified as there are no diseases ranked.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The reason for doubt is that the patient reported 'umscle weakness', which the system understood as 'limb weakness', which may be a misunderstanding.",
+        "alternatives": "There are no alternative diseases to report.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 2.3781101000495255
+    },
+    {
+      "id": "S056",
+      "answers": [
+        "{\n  \"summary\": \"Neuronal ceroid lipofuscinosis 7 and neuronal ceroid lipofuscinosis 8 are the leading diseases and cannot be told apart.\",\n  \"why_this_result\": \"The leading diseases explain the patient's symptoms of seizure and loss of vision. They do not explain any other symptoms, and the patient did not mention any other symptoms.\",\n  \"reliability\": \"The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reason for doubt is that only a few symptoms support the leading disease: seizure, loss of vision.\",\n  \"alternatives\": \"There are no alternative diseases listed.\",\n  \"next_steps\": \"The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them.\"\n}"
+      ],
+      "text": {
+        "summary": "Neuronal ceroid lipofuscinosis 7 and neuronal ceroid lipofuscinosis 8 are the leading diseases and cannot be told apart.",
+        "why_this_result": "The leading diseases explain the patient's symptoms of seizure and loss of vision. They do not explain any other symptoms, and the patient did not mention any other symptoms.",
+        "reliability": "The result is 'Cannot distinguish' because several diseases share the top score; the reported symptoms cannot tell them apart. The reason for doubt is that only a few symptoms support the leading disease: seizure, loss of vision.",
+        "alternatives": "There are no alternative diseases listed.",
+        "next_steps": "The system suggests no further question because the tied diseases have identical symptom lists in the system; no further symptom can distinguish them."
+      },
+      "problems": [],
+      "seconds": 2.9225762001005933
+    },
+    {
+      "id": "S057",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is hemophagocytic lymphohistiocytosis, and the result is uncertain. No other disease is ranked higher.\",\n  \"why_this_result\": \"Hemophagocytic lymphohistiocytosis explains hepatosplenomegaly, enlargement of lymph nodes, and lymphadenopathy. It does not explain earache and fever. The patient did not mention any other symptoms.\",\n  \"reliability\": \"The result is uncertain because the system did not recognize 'backcahe', 'chhills', 'malaies', 'fatiue', and 'diaphorseis'. The patient reported 'backcahe', 'chhills', 'malaies', and 'fatiue', but the system did not recognize them. The patient denied 'diaphorseis', but the system did not recognize it. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding. The leading disease does not explain earache and fever.\",\n  \"alternatives\": \"Pharyngoconjunctival fever explains enlargement of lymph nodes, fever, and lymphadenopathy, but not hepatosplenomegaly and earache. Louse-borne relapsing fever explains hepatosplenomegaly, enlargement of lymph nodes, and lymphadenopathy, but not earache and fever. Tick-borne relapsing fever explains hepatosplenomegaly, enlargement of lymph nodes, and lymphadenopathy, but not earache and fever.\",\n  \"next_steps\": \"The system suggests no further questions.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is hemophagocytic lymphohistiocytosis, and the result is uncertain. No other disease is ranked higher.",
+        "why_this_result": "Hemophagocytic lymphohistiocytosis explains hepatosplenomegaly, enlargement of lymph nodes, and lymphadenopathy. It does not explain earache and fever. The patient did not mention any other symptoms.",
+        "reliability": "The result is uncertain because the system did not recognize 'backcahe', 'chhills', 'malaies', 'fatiue', and 'diaphorseis'. The patient reported 'backcahe', 'chhills', 'malaies', and 'fatiue', but the system did not recognize them. The patient denied 'diaphorseis', but the system did not recognize it. The patient reported 'feever', which the system understood as 'fever', which may be a misunderstanding. The leading disease does not explain earache and fever.",
+        "alternatives": "Pharyngoconjunctival fever explains enlargement of lymph nodes, fever, and lymphadenopathy, but not hepatosplenomegaly and earache. Louse-borne relapsing fever explains hepatosplenomegaly, enlargement of lymph nodes, and lymphadenopathy, but not earache and fever. Tick-borne relapsing fever explains hepatosplenomegaly, enlargement of lymph nodes, and lymphadenopathy, but not earache and fever.",
+        "next_steps": "The system suggests no further questions."
+      },
+      "problems": [],
+      "seconds": 5.1680627999594435
+    },
+    {
+      "id": "S058",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is toxoplasmosis, and the result is uncertain. Toxoplasmosis is the most likely diagnosis, but there are reasons for doubt.\",\n  \"why_this_result\": \"Toxoplasmosis explains the patient's hepatosplenomegaly and malaise. It does not explain the patient's hematuria and steatorrhea. The patient did not mention anemia, fever, cervical lymphadenopathy, lymphadenopathy, or low white blood cell count.\",\n  \"reliability\": \"The result is uncertain because the patient reported 'nauea', 'rzsh', and 'chhills', which the system did not recognize. If these had been recognized, schistosomiasis would rank first. Additionally, the patient reported 'hepatoegaly' and 'ssplenomegaly', which the system understood as 'hepatosplenomegaly', potentially leading to a misunderstanding. The patient reported 'dairrhea', which the system understood as 'steatorrhea', which may be a misunderstanding. The leading disease is only slightly ahead of schistosomiasis, and only a few symptoms support the leading disease: hepatosplenomegaly, malaise.\",\n  \"alternatives\": \"Schistosomiasis explains the patient's hematuria and malaise, but not hepatosplenomegaly or steatorrhea. Paratyphoid fever and sennetsu fever also explain hepatosplenomegaly and malaise, but not hematuria or steatorrhea. No diseases were ruled out.\",\n  \"next_steps\": \"Ask about anemia, cervical lymphadenopathy, fever, low white blood cell count, and lymphadenopathy because these are symptoms of toxoplasmosis that were not reported. Ask about abdominal pain, chills, diarrhea, hepatomegaly, and nausea because only schistosomiasis has these symptoms among toxoplasmosis, schistosomiasis.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is toxoplasmosis, and the result is uncertain. Toxoplasmosis is the most likely diagnosis, but there are reasons for doubt.",
+        "why_this_result": "Toxoplasmosis explains the patient's hepatosplenomegaly and malaise. It does not explain the patient's hematuria and steatorrhea. The patient did not mention anemia, fever, cervical lymphadenopathy, lymphadenopathy, or low white blood cell count.",
+        "reliability": "The result is uncertain because the patient reported 'nauea', 'rzsh', and 'chhills', which the system did not recognize. If these had been recognized, schistosomiasis would rank first. Additionally, the patient reported 'hepatoegaly' and 'ssplenomegaly', which the system understood as 'hepatosplenomegaly', potentially leading to a misunderstanding. The patient reported 'dairrhea', which the system understood as 'steatorrhea', which may be a misunderstanding. The leading disease is only slightly ahead of schistosomiasis, and only a few symptoms support the leading disease: hepatosplenomegaly, malaise.",
+        "alternatives": "Schistosomiasis explains the patient's hematuria and malaise, but not hepatosplenomegaly or steatorrhea. Paratyphoid fever and sennetsu fever also explain hepatosplenomegaly and malaise, but not hematuria or steatorrhea. No diseases were ruled out.",
+        "next_steps": "Ask about anemia, cervical lymphadenopathy, fever, low white blood cell count, and lymphadenopathy because these are symptoms of toxoplasmosis that were not reported. Ask about abdominal pain, chills, diarrhea, hepatomegaly, and nausea because only schistosomiasis has these symptoms among toxoplasmosis, schistosomiasis."
+      },
+      "problems": [],
+      "seconds": 6.449613100034185
+    },
+    {
+      "id": "S059",
+      "answers": [
+        "{\n  \"summary\": \"No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.\",\n  \"why_this_result\": \"No leading disease was identified. The patient reported urinary incontinence, which is the only symptom mentioned.\",\n  \"reliability\": \"The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's report of 'incontinence of feces' as 'urinary incontinence', which may be a misunderstanding.\",\n  \"alternatives\": \"No alternative diseases were identified. No diseases were ruled out.\",\n  \"next_steps\": \"The system suggests no further questions as there are no questions to ask.\"\n}"
+      ],
+      "text": {
+        "summary": "No disease can be suggested because no disease matches enough of the reported symptoms to be suggested.",
+        "why_this_result": "No leading disease was identified. The patient reported urinary incontinence, which is the only symptom mentioned.",
+        "reliability": "The result is based on insufficient evidence, meaning no disease matches enough of the reported symptoms to be suggested. The system understood the patient's report of 'incontinence of feces' as 'urinary incontinence', which may be a misunderstanding.",
+        "alternatives": "No alternative diseases were identified. No diseases were ruled out.",
+        "next_steps": "The system suggests no further questions as there are no questions to ask."
+      },
+      "problems": [],
+      "seconds": 2.45084649999626
+    },
+    {
+      "id": "S060",
+      "answers": [
+        "{\n  \"summary\": \"The leading disease is cystic echinococcosis. The result is uncertain because at least one check found a reason for doubt.\",\n  \"why_this_result\": \"Cystic echinococcosis explains the patient's urticaria, cough, and abdominal mass. It does not explain hepatosplenomegaly or hemolysis. The patient did not mention shock, hemoptysis, or anaphylactic shock.\",\n  \"reliability\": \"The result is uncertain. The reason for doubt is that the patient reported 'abdominal pani', which the system understood as 'abdominal mass', and this may be a misunderstanding. The system also noted that the patient reported 'urtidaria' and 'hemootysis', which were understood as 'urticaria' and 'hemolysis' respectively, and these may be misunderstandings. Additionally, the leading disease does not explain hepatosplenomegaly or hemolysis.\",\n  \"alternatives\": \"Paragonimiasis explains hepatosplenomegaly, urticaria, and cough, but not abdominal mass or hemolysis. Intestinal schistosomiasis explains hepatosplenomegaly and cough, but not urticaria, abdominal mass, or hemolysis. Toxocariasis explains hepatosplenomegaly and cough, but not urticaria, abdominal mass, or hemolysis. No diseases were ruled out.\",\n  \"next_steps\": \"Ask the patient about anaphylactic shock, hemoptysis, and shock because these are symptoms of cystic echinococcosis that were not reported.\"\n}"
+      ],
+      "text": {
+        "summary": "The leading disease is cystic echinococcosis. The result is uncertain because at least one check found a reason for doubt.",
+        "why_this_result": "Cystic echinococcosis explains the patient's urticaria, cough, and abdominal mass. It does not explain hepatosplenomegaly or hemolysis. The patient did not mention shock, hemoptysis, or anaphylactic shock.",
+        "reliability": "The result is uncertain. The reason for doubt is that the patient reported 'abdominal pani', which the system understood as 'abdominal mass', and this may be a misunderstanding. The system also noted that the patient reported 'urtidaria' and 'hemootysis', which were understood as 'urticaria' and 'hemolysis' respectively, and these may be misunderstandings. Additionally, the leading disease does not explain hepatosplenomegaly or hemolysis.",
+        "alternatives": "Paragonimiasis explains hepatosplenomegaly, urticaria, and cough, but not abdominal mass or hemolysis. Intestinal schistosomiasis explains hepatosplenomegaly and cough, but not urticaria, abdominal mass, or hemolysis. Toxocariasis explains hepatosplenomegaly and cough, but not urticaria, abdominal mass, or hemolysis. No diseases were ruled out.",
+        "next_steps": "Ask the patient about anaphylactic shock, hemoptysis, and shock because these are symptoms of cystic echinococcosis that were not reported."
+      },
+      "problems": [],
+      "seconds": 5.092413900070824
+    }
+  ]
+}

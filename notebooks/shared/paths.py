@@ -21,6 +21,7 @@ EXTRACTION_BENCHMARK_DIR = BENCHMARKS_DIR / "symptom-extraction"
 MAPPING_BENCHMARK_DIR = BENCHMARKS_DIR / "semantic-mapping"
 INFERENCE_BENCHMARK_DIR = BENCHMARKS_DIR / "disease-inference"
 UQM_BENCHMARK_DIR = BENCHMARKS_DIR / "uqm"
+EXPLANATION_BENCHMARK_DIR = BENCHMARKS_DIR / "explanation"
 
 
 def relative_to_notebooks(path: Path) -> str:

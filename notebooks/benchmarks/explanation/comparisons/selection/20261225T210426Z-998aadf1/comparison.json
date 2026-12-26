@@ -1,0 +1,3775 @@
+{
+  "schema_version": "explanation-comparison-v1",
+  "run_id": "20261225T210426Z-998aadf1",
+  "created_at": "2026-12-25T21:04:26.026470+00:00",
+  "part": "selection",
+  "cases_sha256": "1e9dd89574a216f8444709a112a82f7c46437e460c716356a3d3d9f404604ce8",
+  "scoring_version": "1",
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 0
+  },
+  "models": [
+    {
+      "model": "gemma4:12b",
+      "run_id": "20261225T201752Z-71358fef",
+      "gpu_share": 1.0,
+      "cases": 60,
+      "outcomes": {
+        "first": 60,
+        "corrected": 0,
+        "failed": 0
+      },
+      "first_interval": [
+        0.9398281469657729,
+        1.0
+      ],
+      "passed": 60,
+      "seconds_per_case": 4.04139670166187,
+      "first_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "final_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "statuses": {
+        "Cannot distinguish": {
+          "cases": 15,
+          "first": 15
+        },
+        "Insufficient evidence": {
+          "cases": 15,
+          "first": 15
+        },
+        "Reliable": {
+          "cases": 15,
+          "first": 15
+        },
+        "Uncertain": {
+          "cases": 15,
+          "first": 15
+        }
+      },
+      "scores": [
+        {
+          "id": "S001",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.3157686999766156,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S002",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.255377799971029,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S003",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.646306000067852,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S004",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.7215111000696197,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S005",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.523794200038537,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S006",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.561714899959043,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S007",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.811907200026326,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S008",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.6004703999497,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S009",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.796883899951354,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S010",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.668160100001842,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S011",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.981340899947099,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S012",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.190930899931118,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S013",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.833424699958414,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S014",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.422252899967134,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S015",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.9510274999774992,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S016",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.8488106000004336,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S017",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.922950000036508,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S018",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.7468854000326246,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S019",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.276377799920738,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S020",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.508977400022559,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S021",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.32253500004299,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S022",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.403237299993634,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S023",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.397846399922855,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S024",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.560278299963102,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S025",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.6417581000132486,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S026",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1235605999827385,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S027",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.8066130999941379,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S028",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.7276754999766126,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S029",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.7725717999273911,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S030",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.511704400065355,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S031",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.171604200033471,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S032",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.891764600062743,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S033",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.7472929999930784,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S034",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.222065699985251,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S035",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.220135600073263,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S036",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.2968851999612525,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S037",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.49928349989932,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S038",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.549046800006181,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S039",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.8383239000104368,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S040",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.2514707000227645,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S041",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.948139499989338,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S042",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.1639503999613225,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S043",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.1287690999452025,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S044",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.625021999934688,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S045",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.285822800011374,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S046",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.780720300041139,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S047",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.349870300036855,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S048",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.074306800030172,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S049",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.758678200072609,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S050",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.844281700090505,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S051",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.714299499988556,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S052",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.344790899893269,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S053",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.263024299987592,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S054",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.364865000010468,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S055",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.9713990000309423,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S056",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.554346799966879,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S057",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.473230700008571,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S058",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.621380399912596,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S059",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.264946300070733,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S060",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 13.41143199999351,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        }
+      ],
+      "behind_first": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "clearly_behind": false
+    },
+    {
+      "model": "medgemma2:e4b",
+      "run_id": "20261225T203737Z-97666ea6",
+      "gpu_share": 1.0,
+      "cases": 60,
+      "outcomes": {
+        "first": 60,
+        "corrected": 0,
+        "failed": 0
+      },
+      "first_interval": [
+        0.9398281469657729,
+        1.0
+      ],
+      "passed": 60,
+      "seconds_per_case": 3.6182239933443876,
+      "first_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "final_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "statuses": {
+        "Cannot distinguish": {
+          "cases": 15,
+          "first": 15
+        },
+        "Insufficient evidence": {
+          "cases": 15,
+          "first": 15
+        },
+        "Reliable": {
+          "cases": 15,
+          "first": 15
+        },
+        "Uncertain": {
+          "cases": 15,
+          "first": 15
+        }
+      },
+      "scores": [
+        {
+          "id": "S001",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.685746700037271,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S002",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.065490000066347,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S003",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.549443399999291,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S004",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.6112173999426886,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S005",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.729606300010346,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S006",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.9374417000217363,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S007",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.250504299998283,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S008",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.810249199974351,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S009",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.528885899926536,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S010",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.8682378000812605,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S011",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.691737800021656,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S012",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.856186900055036,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S013",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.6859798000659794,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S014",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.5579885999904945,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S015",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.4829760999418795,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S016",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.9270202000625432,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S017",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.22448649990838,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S018",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.0227692000335082,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S019",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.3614143000449985,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S020",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.2489836999448016,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S021",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.6734575999435037,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S022",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.134354299982078,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S023",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.2016425000038,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S024",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.895214700023644,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S025",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.388322399929166,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S026",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.03707179997582,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S027",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.9866805999772623,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S028",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.7321835999609903,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S029",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.9589299000799656,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S030",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.3857090999372303,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S031",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.030816199956462,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S032",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.4519777999958023,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S033",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.0894368999870494,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S034",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.6040642000734806,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S035",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.4521238000597805,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S036",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.181288899970241,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S037",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.379088500048965,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S038",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.680767099955119,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S039",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 1.9905529000097886,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S040",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.783218700089492,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S041",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.6749037000117823,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S042",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.37869290006347,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S043",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.259965299977921,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S044",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1371982999844477,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S045",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.15794010006357,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S046",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.6758887000614777,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S047",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.9022651000414044,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S048",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.422761599998921,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S049",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.512103999964893,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S050",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.7007250000024214,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S051",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.1499880000483245,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S052",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.377701900084503,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S053",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.182156600058079,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S054",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.9662585000041872,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S055",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.3781101000495255,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S056",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.9225762001005933,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S057",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.1680627999594435,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S058",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.449613100034185,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S059",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.45084649999626,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S060",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.092413900070824,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        }
+      ],
+      "behind_first": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "clearly_behind": false
+    },
+    {
+      "model": "qwen3.5:9b",
+      "run_id": "20261225T202328Z-5cc63b43",
+      "gpu_share": 1.0,
+      "cases": 60,
+      "outcomes": {
+        "first": 60,
+        "corrected": 0,
+        "failed": 0
+      },
+      "first_interval": [
+        0.9398281469657729,
+        1.0
+      ],
+      "passed": 60,
+      "seconds_per_case": 5.336736629988688,
+      "first_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "final_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "statuses": {
+        "Cannot distinguish": {
+          "cases": 15,
+          "first": 15
+        },
+        "Insufficient evidence": {
+          "cases": 15,
+          "first": 15
+        },
+        "Reliable": {
+          "cases": 15,
+          "first": 15
+        },
+        "Uncertain": {
+          "cases": 15,
+          "first": 15
+        }
+      },
+      "scores": [
+        {
+          "id": "S001",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.055326799978502,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S002",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.072409900021739,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S003",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.299984800047241,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S004",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.700795300072059,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S005",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.546068799914792,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S006",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.161928700050339,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S007",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.547182800015435,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S008",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 9.233091000001878,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S009",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.408833099994808,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S010",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.167075299890712,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S011",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.999498400022276,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S012",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.0475387999322265,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S013",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.764911299920641,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S014",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.7458038999466226,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S015",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.177213200018741,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S016",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1890248999698088,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S017",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.0646041999571025,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S018",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.246995900059119,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S019",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.5044628999894485,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S020",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.442768399952911,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S021",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.673570899991319,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S022",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.047940899967216,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S023",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.531395600060932,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S024",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.216762800002471,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S025",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.8000503999646753,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S026",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.480268400046043,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S027",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1618977999314666,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S028",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.146927100024186,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S029",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.4067856000037864,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S030",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.4192444999935105,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S031",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.24499390006531,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S032",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.703391499933787,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S033",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.104332400020212,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S034",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.0354796999599785,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S035",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.491679099970497,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S036",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.339963400037959,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S037",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.644910299917683,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S038",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.413432599976659,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S039",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1835431999061257,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S040",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.229309599963017,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S041",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.8825820999918506,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S042",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.5628744999412447,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S043",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.744543300010264,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S044",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.832620700006373,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S045",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.863321500015445,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S046",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.97760240000207,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S047",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.9582385999383405,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S048",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.3522617999697104,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S049",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.791203700006008,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S050",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.920595400035381,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S051",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 9.380313600064255,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S052",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1149549999972805,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S053",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.470797899994068,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S054",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.4736956000560895,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S055",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.1627466999925673,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S056",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.579714199993759,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S057",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.997712399926968,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S058",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.394996299990453,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S059",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.387726999935694,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S060",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.7042969999602064,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        }
+      ],
+      "behind_first": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "clearly_behind": false
+    },
+    {
+      "model": "granite4.1:8b",
+      "run_id": "20261225T204232Z-634ce8ce",
+      "gpu_share": 1.0,
+      "cases": 60,
+      "outcomes": {
+        "first": 52,
+        "corrected": 8,
+        "failed": 0
+      },
+      "first_interval": [
+        0.7583484022266194,
+        0.9308589055482808
+      ],
+      "passed": 60,
+      "seconds_per_case": 4.7204258266681185,
+      "first_problems": {
+        "unusable": 8,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "final_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 0,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "statuses": {
+        "Cannot distinguish": {
+          "cases": 15,
+          "first": 15
+        },
+        "Insufficient evidence": {
+          "cases": 15,
+          "first": 7
+        },
+        "Reliable": {
+          "cases": 15,
+          "first": 15
+        },
+        "Uncertain": {
+          "cases": 15,
+          "first": 15
+        }
+      },
+      "scores": [
+        {
+          "id": "S001",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.6675975000252947,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S002",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.776165500050411,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S003",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.583938000025228,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S004",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.428026900044642,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S005",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.669041599961929,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S006",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.03709290002007,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S007",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.88463149999734,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S008",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.824676299933344,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S009",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.095361799933016,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S010",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.273077700054273,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S011",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.412791599985212,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S012",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.142830500029959,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S013",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 2.9145482999738306,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S014",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.488879900076427,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S015",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.7683442000998184,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S016",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 3.789904600009322,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S017",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.652374199940823,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S018",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 4.03397450002376,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S019",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.509522399981506,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S020",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.4831327000865713,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S021",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.0831596000352874,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S022",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.918823099927977,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S023",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.7348415000597015,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S024",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.670507499948144,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S025",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.535256200004369,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S026",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.459781000041403,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S027",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 3.799576499965042,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S028",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.0423480999888852,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S029",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 4.470541400020011,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S030",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.873837999999523,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S031",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.581959199975245,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S032",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.366795100038871,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S033",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.576882500085048,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S034",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.063877200009301,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S035",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 5.172789399977773,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S036",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.652575199957937,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S037",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.7130465999944136,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S038",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.196198399993591,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S039",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 4.012341000023298,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S040",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.458346899948083,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S041",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.7033793999580666,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S042",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.206469299970195,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S043",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 5.487777000060305,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S044",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.778383999946527,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S045",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.067594800028019,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S046",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.031564999953844,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S047",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.856233299942687,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S048",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.226661200053059,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S049",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.111732000019401,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S050",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 4.418413300067186,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S051",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.350097399903461,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S052",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.701670699985698,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S053",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.46911830001045,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S054",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.023462699959055,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S055",
+          "status": "Insufficient evidence",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.305670899921097,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S056",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 3.9966063000028953,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S057",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.585040900041349,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S058",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.49439969996456,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S059",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 5.414387500029989,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S060",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.177488900022581,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        }
+      ],
+      "behind_first": {
+        "mean": 0.13333333333333333,
+        "interval": [
+          0.05,
+          0.23333333333333334
+        ]
+      },
+      "clearly_behind": true
+    },
+    {
+      "model": "ministral-3:14b",
+      "run_id": "20261225T203342Z-a60a45fa",
+      "gpu_share": 1.0,
+      "cases": 60,
+      "outcomes": {
+        "first": 40,
+        "corrected": 19,
+        "failed": 1
+      },
+      "first_interval": [
+        0.5405686635056333,
+        0.7727073854829576
+      ],
+      "passed": 59,
+      "seconds_per_case": 9.912429543334293,
+      "first_problems": {
+        "unusable": 15,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 1,
+        "added": 4,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "final_problems": {
+        "unusable": 0,
+        "status": 0,
+        "leading": 0,
+        "ruled_out": 0,
+        "question": 1,
+        "added": 0,
+        "reversed": 0,
+        "numbers": 0,
+        "rating": 0,
+        "internal": 0
+      },
+      "statuses": {
+        "Cannot distinguish": {
+          "cases": 15,
+          "first": 13
+        },
+        "Insufficient evidence": {
+          "cases": 15,
+          "first": 0
+        },
+        "Reliable": {
+          "cases": 15,
+          "first": 15
+        },
+        "Uncertain": {
+          "cases": 15,
+          "first": 12
+        }
+      },
+      "scores": [
+        {
+          "id": "S001",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.287198100006208,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S002",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 9.056368399993517,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S003",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.017342499922961,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S004",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.370390499942005,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S005",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 11.741589099983685,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S006",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.914127700030804,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S007",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.713067399919964,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S008",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 12.366930200019851,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S009",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 9.96827499999199,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S010",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 11.647658500005491,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S011",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 10.05384760000743,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S012",
+          "status": "Cannot distinguish",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 25.060059200040996,
+          "first_problems": [
+            "These names are not in the input and must be removed: dark urine."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "added"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S013",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 13.591355100041255,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S014",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.233236599946395,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S015",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 7.733618800062686,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S016",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 5.222808900056407,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S017",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 9.711503900005482,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S018",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 5.371577800018713,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S019",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.995704100001603,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S020",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.010825600009412,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S021",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.048768599983305,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S022",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.254984100000001,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S023",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.989248899975792,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S024",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 10.90389590000268,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S025",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 8.096357600064948,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S026",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.296791499946266,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S027",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 8.161313400021754,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S028",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.398984799976461,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S029",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 5.272644600016065,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S030",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.166534399962984,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S031",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 9.72197860002052,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S032",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.516074600047432,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S033",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.599084899993613,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S034",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.048609499935992,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S035",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 11.648779300041497,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S036",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.183681800030172,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S037",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 7.515055500087328,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S038",
+          "status": "Uncertain",
+          "outcome": "failed",
+          "attempts": 3,
+          "seconds": 34.64250349998474,
+          "first_problems": [
+            "The section 'next_steps' must begin with the first question, about: thrombocytopeni."
+          ],
+          "final_problems": [
+            "The section 'next_steps' must begin with the first question, about: thrombocytopeni."
+          ],
+          "first_kinds": [
+            "question"
+          ],
+          "final_kinds": [
+            "question"
+          ]
+        },
+        {
+          "id": "S039",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 8.317306100041606,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S040",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.758766599930823,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S041",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 5.517175299930386,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S042",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 7.832441299920902,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S043",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 7.397394199972041,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S044",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.196242600097321,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S045",
+          "status": "Uncertain",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 15.002416500006802,
+          "first_problems": [
+            "These names are not in the input and must be removed: tachypnea."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "added"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S046",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.331289900001138,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S047",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.389727400033735,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S048",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 12.469726499984972,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S049",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 12.078545200056396,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S050",
+          "status": "Reliable",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.746302800020203,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S051",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 15.910481099970639,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S052",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 10.690536799957044,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S053",
+          "status": "Cannot distinguish",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 21.81758220004849,
+          "first_problems": [
+            "These names are not in the input and must be removed: splenomegaly."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "added"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S054",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 8.679078200017102,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S055",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 3,
+          "seconds": 10.421350999968126,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S056",
+          "status": "Cannot distinguish",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 6.357417899998836,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S057",
+          "status": "Uncertain",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 20.317715600016527,
+          "first_problems": [
+            "These names are not in the input and must be removed: backache, chills, fatigue, malaise."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "added"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S058",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 17.055557399988174,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        },
+        {
+          "id": "S059",
+          "status": "Insufficient evidence",
+          "outcome": "corrected",
+          "attempts": 2,
+          "seconds": 7.267588200047612,
+          "first_problems": [
+            "These sections are missing or empty: why_this_result, alternatives."
+          ],
+          "final_problems": [],
+          "first_kinds": [
+            "unusable"
+          ],
+          "final_kinds": []
+        },
+        {
+          "id": "S060",
+          "status": "Uncertain",
+          "outcome": "first",
+          "attempts": 1,
+          "seconds": 13.65835329995025,
+          "first_problems": [],
+          "final_problems": [],
+          "first_kinds": [],
+          "final_kinds": []
+        }
+      ],
+      "behind_first": {
+        "mean": 0.3333333333333333,
+        "interval": [
+          0.21666666666666667,
+          0.45
+        ]
+      },
+      "clearly_behind": true
+    }
+  ]
+}

@@ -11,13 +11,18 @@ from ..files import sha256_bytes
 from .checks import SECTIONS, find_problems
 
 SCHEMA_VERSION = "case-explanation-v1"
-PROMPT_VERSION = "explanation-prompt-v3"
+PROMPT_VERSION = "explanation-prompt-v4"
 PROMPT_PATH = Path(__file__).resolve().with_name("prompt.md")
 
 
 def load_prompt() -> str:
     """The system prompt."""
     return PROMPT_PATH.read_text(encoding="utf-8")
+
+
+def prompt_sha256() -> str:
+    """Fingerprint of the current text of the system prompt."""
+    return sha256_bytes(load_prompt().encode("utf-8"))
 
 
 def write_explanation(complete: Callable[[list[dict]], str], brief: Mapping, vocabulary: Iterable[str], *,
@@ -36,7 +41,7 @@ def write_explanation(complete: Callable[[list[dict]], str], brief: Mapping, voc
     best = None
     for attempt in range(1, max_attempts + 1):
         answer = complete(messages)
-        text = _parse(answer)
+        text = parse_answer(answer)
         problems = ["The answer is not a JSON object."] if text is None else find_problems(text, brief, vocabulary)
         if best is None or len(problems) < len(best["problems"]) or (best["text"] is None and text is not None):
             best = {"text": text and {name: text.get(name) for name in SECTIONS}, "problems": problems}
@@ -54,7 +59,7 @@ def build_document(result: Mapping, written: Mapping, *, provider: str, model: s
         "schema_version": SCHEMA_VERSION, "case_id": result["case_id"],
         "created_at": datetime.now(timezone.utc).isoformat(), "sources": dict(sources),
         "model": {"provider": provider, "name": model, "prompt_version": PROMPT_VERSION,
-                  "prompt_sha256": sha256_bytes(load_prompt().encode("utf-8"))},
+                  "prompt_sha256": prompt_sha256()},
         "from_uqm": {key: result[key] for key in ("status", "status_label", "leading", "alternatives", "reasons",
                                                   "follow_up")},
         "text": written["text"],
@@ -63,7 +68,7 @@ def build_document(result: Mapping, written: Mapping, *, provider: str, model: s
     }
 
 
-def _parse(answer: str) -> dict | None:
+def parse_answer(answer: str) -> dict | None:
     """The JSON object in the answer, also when the model adds text around it."""
     start, end = answer.find("{"), answer.rfind("}")
     try:

@@ -9,11 +9,12 @@ physician with a large language model (LLM). Used by pipeline notebook
 | Module | Responsibility |
 |---|---|
 | `brief.py` | What the LLM is told: the UQM result and the symptoms of the diseases it names. |
-| `prompt.md` | The system prompt (`explanation-prompt-v3`). Versions 1 and 2 are kept in `pipeline/execution/tests/xai-llm-test/prompts`. |
+| `prompt.md` | The system prompt (`explanation-prompt-v4`). Versions 1 to 3 are kept in `pipeline/execution/tests/xai-llm-test/prompts`. |
 | `generation.py` | Calls the LLM, returns the problems to it and builds the saved document. |
 | `checks.py` | Compares the text with the brief. |
 | `client.py` | Access to a local (Ollama) or cloud (Groq) model. |
 | `report.py` | Reports of notebook 05. |
+| `benchmark/` | Explanation benchmark: building the cases, runs, scoring, comparison and reports. |
 
 ## Who decides what
 
@@ -41,5 +42,5 @@ with its problems and `passed: false`; it is not repaired or replaced.
 - The checks compare names and required points. They do not prove that every
   sentence is true: a wrong statement about the right symptom can pass.
 - Foreign diseases are recognised only if they occur in the inference result.
-- The quality of the text has been inspected on the pipeline example only, not
-  evaluated on a test set.
+- Whether the texts report the conclusions of the UQM faithfully is measured in the
+  [explanation benchmark](../../benchmarks/explanation/README.md).
